@@ -31,7 +31,7 @@ export default function Atlas({points,selected,onPick,focus,region,night,year}){
  for(let q of [...points].sort((a,b)=>Number(b.place===selected)-Number(a.place===selected))){
  const p={...q,lng:q.lng+360*Math.round((lon-q.lng)/360)}
  const x=ox+p.lng*s,y=oy-p.lat*s*ratio
- let g=groups.find(g=>g.items[0].continent===p.continent && Math.hypot((g.x-x)*.85,(g.y-y)*.72)<(s<8?44:37))
+ let g=groups.find(g=>Math.hypot((g.x-x)*.85,(g.y-y)*.72)<(g.items[0].continent!==p.continent?28:s<8?44:37))
  if(g){g.items.push(p);continue}groups.push({x,y,items:[p]})
  }
  useLayoutEffect(()=>{
