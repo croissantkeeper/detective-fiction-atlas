@@ -1,5 +1,5 @@
 import React,{useState,useRef,useLayoutEffect} from 'react'
-import {Plus,Minus,LocateFixed} from 'lucide-react'
+import {Plus,Minus,LocateFixed,Map as MapIcon} from 'lucide-react'
 import data from './geo.json'
 const paths=Object.fromEntries(Object.entries(data).map(([k,v])=>[k,new Path2D(v)]))
 import {glide,calm} from './motion'
@@ -26,7 +26,7 @@ const alive=(y,from=0,to=9999)=>y>=from&&y<=to
 // 每个视野：中心经度、中心纬度、经度跨度、纵向跨度（像素比例按 1.33 拉伸前）
 const presets={全球:[10,-10,372],日本:[137,36,21,14],中国:[107,32,50,33],欧洲:[11,51,72,50],亚洲:[94,29,146,84],非洲:[15,1,78,106],北美洲:[-91,37,112,80],南美洲:[-57,-13,64,74],大洋洲:[163,-13,104,98],南极洲:[-36,-79,110,36]}
 const continent={亚洲:'Asia',欧洲:'Europe',非洲:'Africa',北美洲:'North America',南美洲:'South America',大洋洲:'Oceania',南极洲:'Antarctica'}
-export default function Atlas({points,selected,onPick,focus,region,night,year}){
+export default function Atlas({towns,onEnter,points,selected,onPick,focus,region,night,year}){
  const era=eraOf(year),next=eras[eras.indexOf(era)+1]
  const ref=useRef(),drag=useRef({}),layer=useRef({}),trip=useRef({}),[size,resize]=useState([1000,700]),[cam,set]=useState(null),[hills,raise]=useState(null)
  useLayoutEffect(()=>{let on=true;shade.then(o=>{if(!on||!o)return
@@ -58,6 +58,14 @@ export default function Atlas({points,selected,onPick,focus,region,night,year}){
  }
  // 地名：先放圆点，再依次放国名、线路、海与山、城市，放不下的不标。英文放大后才出现
  const boxes=groups.map(g=>[g.x-34,g.y-20,g.x+34,g.y+(s>9?50:36)]).concat([[w-72,h-190,w,h]],mobile?[[0,0,w,56],[w-150,0,w,110],[0,h-48,w*.65,h]]:[[w-250,h-50,w,h],[w-(isEn?310:230),0,w,88]]),texts=[]
+ // 有街区图的城市，放大后在圆点旁给一个入口：右、左、上等几处里挑最空的
+ const doors=[]
+ if(s>5)for(const g of groups){const p=g.items.find(q=>towns.includes(q.place));if(!p||g.x<left||g.x>w||g.y<60||g.y>h)continue
+ const W=isEn?66:70,H=24,at=[[24,-12],[-24-W,-12],[-W/2,-46],[16,-40],[-16-W,-40],[24,8],[-24-W,8],[-W/2,s>9?52:38]].map(([x,y])=>[g.x+x,g.y+y,g.x+x+W,g.y+y+H])
+ // 按压住的面积比较，压住别的圆点最不划算
+ const over=(o,q)=>Math.max(0,Math.min(o[2],q[2])-Math.max(o[0],q[0]))*Math.max(0,Math.min(o[3],q[3])-Math.max(o[1],q[1]))
+ const busy=o=>(o[0]<left+4||o[2]>w-4||o[1]<4?1e5:0)+boxes.reduce((n,q,i)=>groups[i]===g?n:n+over(o,q),0)+over(o,[g.x-48,g.y+16,g.x+48,g.y+(s>9&&!isEn?50:36)])+groups.reduce((n,q)=>n+20*over(o,[q.x-18,q.y-18,q.x+18,q.y+18]),0),box=at.reduce((a,o)=>busy(o)<busy(a)?o:a)
+ boxes.push(box);doors.push({place:p.place,x:box[0],y:box[1],W})}
  // 英文版只放英文，full 是无论缩放多少都取得到的英文名
  function put(a,b,zh,en,kind,size=12,gap=3,shift=[0,0],full=en){
  if(isEn){zh=full||zh;en=''}
@@ -172,6 +180,7 @@ export default function Atlas({points,selected,onPick,focus,region,night,year}){
  <div className="era">{isEn?era.en:<>{era.name}<i lang="en">{era.en}</i></>}<small>{next?tr(`${era.from}–${next.from-1} 年的地图`,`Map of ${era.from}–${next.from-1}`):tr(`${era.from} 年至今的地图`,`Map since ${era.from}`)}</small></div>
  {groups.map(({x,y,items})=>{let p=items[0],active=p.place===selected,count=new Set(items.flatMap(q=>q.books.map(b=>b.id))).size
  return <button key={p.place} aria-label={items.map(q=>placeName(q.place)).join(tr('、',', '))+' · '+count+tr(' 部',count>1?' works':' work')} className={'pin '+(p.continent==='南极洲'?'voyage ':'')+(active?'chosen':'')} style={{left:x,top:y}} title={items.map(q=>placeName(q.place)).join(tr('、',', '))} onClick={()=>{onPick(p,items);if(items.length>1)fit(items)}}><span>{count}</span><em>{isEn?(items.length>1&&!active&&s<5&&items.length>=3?continent[p.continent]:placeName(p.place)+(items.length>1?' +'+(items.length-1):'')):items.length>1?(!active&&s<5&&items.length>=3?p.continent:p.place+'等'):p.place}{!isEn&&s>9&&p.en&&<i lang="en">{p.en}</i>}</em></button>})}
+ {doors.map(o=><button key={o.place} className="door" style={{left:o.x,top:o.y,width:o.W}} title={tr('打开'+o.place+'街区图',placeName(o.place)+' street map')} aria-label={tr('打开'+o.place+'街区图',placeName(o.place)+' street map')} onClick={()=>onEnter(o.place)}><MapIcon/>{tr('街区图','Streets')}</button>)}
  <div className="zoom"><button title={tr('放大','Zoom in')} onClick={()=>{travel();zoom(1.65)}}><Plus/></button><button title={tr('缩小','Zoom out')} onClick={()=>{travel();zoom(.61)}}><Minus/></button><button title={tr('复位','Reset view')} onClick={()=>{travel();set(null)}}><LocateFixed/></button></div>
  </div>
 }

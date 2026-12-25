@@ -9,12 +9,12 @@ const KEY='mysteryWelcome'
 export const fresh=()=>{try{return !localStorage[KEY]&&!location.hash.startsWith('#shelf=')}catch{return false}}
 const seen=()=>{try{localStorage[KEY]='1'}catch{}}
 const items=[
- [Compass,'看地图','Map','拖动平移，滚轮或双指缩放。圆点是故事发生的地方，数字是作品数，点开就能翻看。伦敦、东京、巴黎、上海还有街区图。'],
+ [Compass,'看地图','Map','拖动平移，滚轮或双指缩放。圆点是故事发生的地方，数字是作品数，点开就能翻看。放大到伦敦、东京、巴黎、上海，点圆点旁的「街区图」能看到街区。'],
  [CalendarDays,'换年代','Timeline','拖动底部的时间轴，地图会换成那个年代的样子，只留下当时已出版的作品。'],
  [Search,'找作品','Search','按书名、作家、侦探或线索检索，也能按风格、经典套路和舞台筛选。'],
  [Layers,'逛专题','Topics','暴风雪山庄、密室这类主题，有导读和推荐书单，可以整组放到地图上看。'],
  [BookMarked,'存书房','My Study','标记想读和已读，写几句笔记。内容只存在你的浏览器里，可以导出备份。']]
-const english=['Drag to pan, scroll or pinch to zoom. Each circle is where a story takes place and shows how many books are set there. Click one to browse. London, Tokyo, Paris and Shanghai also have street maps.','Drag the timeline at the bottom. The map takes on the look of that period and keeps only the books already published.','Search by title, author, detective or clue, or filter by style, classic trope and setting.','Themes such as closed circles and railways, each with an introduction and a reading list you can open on the map.','Mark books to read or already read, and keep notes. Everything stays in your browser, and you can export a backup.']
+const english=['Drag to pan, scroll or pinch to zoom. Each circle is where a story takes place and shows how many books are set there. Click one to browse. Zoom in on London, Tokyo, Paris or Shanghai and click “Streets” to see the districts.','Drag the timeline at the bottom. The map takes on the look of that period and keeps only the books already published.','Search by title, author, detective or clue, or filter by style, classic trope and setting.','Themes such as closed circles and railways, each with an introduction and a reading list you can open on the map.','Mark books to read or already read, and keep notes. Everything stays in your browser, and you can export a backup.']
 export default function Welcome({close}){
  const ref=useRef()
  useLayoutEffect(()=>{const el=ref.current;el.showModal();if(!calm())el.animate([{opacity:0,translate:'0 14px'},{opacity:1,translate:'0 0'}],{duration:300,easing:'cubic-bezier(.22,.8,.3,1)'})},[])
