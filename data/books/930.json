@@ -1,0 +1,33 @@
+{
+  "id": 930,
+  "title": "尸语者",
+  "author": "秦明",
+  "year": 2012,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "法医",
+    "短篇",
+    "刑侦"
+  ],
+  "intro": "法医秦明把亲历的二十个案子写成故事，从浮尸到无名白骨都有。死者不能开口，他只好在解剖台上替他们说话。",
+  "keys": "法医秦明 屍語者",
+  "detective": "秦明",
+  "scenes": [
+    {
+      "place": "scene-930-解剖台",
+      "role": "二十桩案件的起点",
+      "grade": "出版方",
+      "source": "zh-db-36352661",
+      "locator": "尸语者，是解读尸体的语言"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

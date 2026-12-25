@@ -1,0 +1,40 @@
+{
+  "id": 857,
+  "title": "刀锋上的救赎",
+  "author": "指纹",
+  "year": 2011,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "刑警",
+    "犯罪心理",
+    "跨国"
+  ],
+  "intro": "京城接连有人遇害，受害者之间看不出任何联系。刑警赵馨诚请律师韩彬帮忙画像，越接近答案，越觉得哪里不对。",
+  "keys": "指纹 刀锋",
+  "detective": "赵馨诚、韩彬",
+  "scenes": [
+    {
+      "place": "1816670",
+      "role": "连环命案发生地",
+      "grade": "出版方",
+      "source": "zh-db-5980634",
+      "locator": "京城命案频发"
+    },
+    {
+      "place": "scene-857-中越边境",
+      "role": "追捕延伸之处",
+      "grade": "出版方",
+      "source": "zh-db-5980634",
+      "locator": "从中国到越南"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

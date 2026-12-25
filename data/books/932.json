@@ -1,0 +1,33 @@
+{
+  "id": 932,
+  "title": "燃烧的蜂鸟",
+  "author": "秦明",
+  "year": 2022,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "七十年代",
+    "痕迹检验",
+    "刑警"
+  ],
+  "intro": "一九七六年，新警察顾红星第一次出现场，就被血案吓得整夜做噩梦。没有监控和DNA的年代，他从指纹学起。",
+  "keys": "法医秦明 蜂鸟",
+  "detective": "顾红星",
+  "scenes": [
+    {
+      "place": "scene-932-一九七六年的工厂",
+      "role": "女工命案现场",
+      "grade": "出版方",
+      "source": "zh-db-36029727",
+      "locator": "女工被卷入机器碾死的命案"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

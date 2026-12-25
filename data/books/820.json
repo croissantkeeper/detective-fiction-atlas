@@ -1,0 +1,33 @@
+{
+  "id": 820,
+  "title": "李飞探案集",
+  "author": "陆澹安",
+  "year": 1922,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "侦探",
+    "书生",
+    "民国"
+  ],
+  "intro": "书生李飞凭细密的观察介入密码、怪函和古塔囚禁等案。十一则故事保留了民国侦探小说早期的模样。",
+  "keys": "陆澹安 陸澹盦 民国侦探",
+  "detective": "李飞",
+  "scenes": [
+    {
+      "place": "scene-820-古塔",
+      "role": "《古塔孤囚》的场所",
+      "grade": "出版方",
+      "source": "zh-db-35338191",
+      "locator": "古塔孤囚"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

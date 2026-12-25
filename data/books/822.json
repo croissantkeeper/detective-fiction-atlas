@@ -1,0 +1,33 @@
+{
+  "id": 822,
+  "title": "双雄斗智记",
+  "author": "张碧梧",
+  "year": 1921,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "侦探",
+    "侠盗",
+    "民国"
+  ],
+  "intro": "自称东方亚森·罗苹的党魁罗平，向名侦探霍桑发起挑战。两人你来我往，在多回连载里轮流占得上风。",
+  "keys": "张碧梧 張碧梧 罗平 同人小说",
+  "detective": "霍桑",
+  "scenes": [
+    {
+      "place": "scene-822-蓝三星党巢穴",
+      "role": "罗平一方据点",
+      "grade": "出版方",
+      "source": "zh-db-35979463",
+      "locator": "蓝三星党党魁罗平"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

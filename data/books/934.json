@@ -1,0 +1,32 @@
+{
+  "id": 934,
+  "title": "十宗罪",
+  "author": "蜘蛛",
+  "year": 2010,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "特案组",
+    "连环案",
+    "惊悚"
+  ],
+  "intro": "四名各怀本领的警察组成特案组，到各地侦办最棘手的案子。地窖、雨夜和雪人背后，藏着扭曲的动机。",
+  "keys": "蜘蛛 特案组",
+  "scenes": [
+    {
+      "place": "scene-934-地窖",
+      "role": "《地窖囚奴》案发处",
+      "grade": "出版方",
+      "source": "zh-db-5383916",
+      "locator": "地窖囚奴"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 854,
+  "title": "扫鼠岭",
+  "author": "呼延云",
+  "year": 2020,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "旧案",
+    "社会派",
+    "地铁"
+  ],
+  "intro": "废弃地铁站的风亭起火，消防员在底部找到多具尸体。物证指向刚刑满出狱的周立平，而他十年前的案子本就存疑。",
+  "keys": "呼延雲 周立平 林香茗",
+  "detective": "呼延云",
+  "scenes": [
+    {
+      "place": "scene-854-扫鼠岭",
+      "role": "废弃地铁站风亭",
+      "grade": "出版方",
+      "source": "zh-db-35082103",
+      "locator": "深夜的扫鼠岭上"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

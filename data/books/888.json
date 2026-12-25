@@ -1,0 +1,40 @@
+{
+  "id": 888,
+  "title": "昆仑海",
+  "author": "海飞",
+  "year": 2023,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "明代",
+    "谍战",
+    "海防"
+  ],
+  "intro": "锦衣卫昆仑赴台州接头，却因一场大火失手。为找回海防图，他独自潜入琉球，发现身边的人未必站在自己这边。",
+  "keys": "海飞 锦衣卫 琉球",
+  "detective": "昆仑",
+  "scenes": [
+    {
+      "place": "8400694",
+      "role": "接头失败之地",
+      "grade": "出版方",
+      "source": "zh-db-36545454",
+      "locator": "前往台州与暗桩接头"
+    },
+    {
+      "place": "scene-888-琉球国",
+      "role": "潜伏寻找海防图",
+      "grade": "出版方",
+      "source": "zh-db-36545454",
+      "locator": "大海彼岸的琉球国"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

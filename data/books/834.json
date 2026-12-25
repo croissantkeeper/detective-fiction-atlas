@@ -1,0 +1,33 @@
+{
+  "id": 834,
+  "title": "玉观音",
+  "author": "海岩",
+  "year": 2000,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "缉毒",
+    "女警",
+    "爱情"
+  ],
+  "intro": "缉毒女警安心的一次感情越界，把身边人都卷进毒贩的报复。她不断换地方生活，过去却始终追在身后。",
+  "keys": "海岩 缉毒警",
+  "detective": "安心",
+  "scenes": [
+    {
+      "place": "scene-834-缉毒前线",
+      "role": "安心执行任务处",
+      "grade": "出版方",
+      "source": "zh-db-1025533",
+      "locator": "极其艰苦、危险的缉毒工作"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

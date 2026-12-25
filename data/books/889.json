@@ -1,0 +1,33 @@
+{
+  "id": 889,
+  "title": "风尘里",
+  "author": "海飞",
+  "year": 2020,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "明代",
+    "谍战",
+    "锦衣卫"
+  ],
+  "intro": "打更人田小七白天平平无奇，夜里却是劫狱高手，还替锦衣卫办事。使团回京的路上怪案频发，一场阅兵阴谋渐渐露头。",
+  "keys": "海飞 锦衣英雄",
+  "detective": "田小七",
+  "scenes": [
+    {
+      "place": "scene-889-风尘里",
+      "role": "打更人的据点",
+      "grade": "出版方",
+      "source": "zh-db-34950272",
+      "locator": "首部作品《风尘里》"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 862,
+  "title": "凛冬之刃",
+  "author": "于小千",
+  "year": 2023,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "旧案",
+    "东北",
+    "工厂"
+  ],
+  "intro": "桦城的一起肇事逃逸，牵出二十年前钢铁厂的碎尸案。当年的火车司机王响，在大雪里等来与仇人最后的较量。",
+  "keys": "于小千 漫长的季节 东北",
+  "detective": "王响",
+  "scenes": [
+    {
+      "place": "scene-862-桦城",
+      "role": "钢铁厂碎尸旧案",
+      "grade": "出版方",
+      "source": "zh-db-36282772",
+      "locator": "东北桦城"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

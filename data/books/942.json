@@ -1,0 +1,33 @@
+{
+  "id": 942,
+  "title": "金色麦田",
+  "author": "葵田谷",
+  "year": 2019,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "短篇",
+    "警察",
+    "亲情"
+  ],
+  "intro": "人气女作家死在家中，嫌疑人却有不在场证明。年轻警察杜学弧很快抓到人，随后才发现案子刚刚开始。",
+  "keys": "葵田谷 金色麥田",
+  "detective": "杜学弧",
+  "scenes": [
+    {
+      "place": "scene-942-女作家住宅",
+      "role": "《她的死》案发处",
+      "grade": "出版方",
+      "source": "zh-db-33404959",
+      "locator": "人气女作家朱凤儿被勒毙家中"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

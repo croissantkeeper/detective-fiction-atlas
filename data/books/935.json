@@ -1,0 +1,33 @@
+{
+  "id": 935,
+  "title": "碎脸",
+  "author": "鬼古女",
+  "year": 2005,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "校园",
+    "惊悚",
+    "旧案"
+  ],
+  "intro": "江京医学院的一间寝室，每年同一天都有女生坠楼。新住进来的叶馨不想成为下一个，只好去查旧事的源头。",
+  "keys": "鬼古女 405谋杀案",
+  "detective": "叶馨",
+  "scenes": [
+    {
+      "place": "scene-935-江京医学院",
+      "role": "13号楼405室",
+      "grade": "出版方",
+      "source": "zh-db-1079629",
+      "locator": "故事发生在江京医学院"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

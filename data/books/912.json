@@ -1,0 +1,33 @@
+{
+  "id": 912,
+  "title": "死愿塔",
+  "author": "青稞",
+  "year": 2019,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "校园",
+    "霸凌",
+    "密室"
+  ],
+  "intro": "女高中生自杀后，欺负过她的人也相继死在密室里。传说有人曾在塔上许下杀人的愿望，班上的怪人陈默思决定去查。",
+  "keys": "青稞 死願塔 陳默思",
+  "detective": "陈默思",
+  "scenes": [
+    {
+      "place": "scene-912-许愿塔",
+      "role": "传说中的诅咒之地",
+      "grade": "出版方",
+      "source": "zh-db-34814213",
+      "locator": "在這座塔上許下了願望"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}
