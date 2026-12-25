@@ -1,0 +1,32 @@
+{
+  "id": 410,
+  "title": "Every Bitter Thing",
+  "author": "Leighton Gage",
+  "year": 2010,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "外交官",
+    "刑警",
+    "公寓"
+  ],
+  "intro": "外交部长的儿子死在巴西首都的一所公寓。席尔瓦探长接手调查，一宗看来简单的案件渐渐变得复杂。",
+  "keys": "巴西",
+  "scenes": [
+    {
+      "place": "3469058",
+      "role": "公寓现场",
+      "grade": "出版方",
+      "source": "global-every-bitter-thing",
+      "locator": "apartment in Brasília"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "巴西利亚",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

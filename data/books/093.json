@@ -1,0 +1,33 @@
+{
+  "id": 93,
+  "title": "蓝宝石案",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1892,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "伦敦",
+    "福尔摩斯",
+    "经典"
+  ],
+  "intro": "圣诞节的一只鹅，嗉囊里藏着伯爵夫人失窃的蓝宝石。福尔摩斯凭一顶旧帽子找到失主，再沿着鹅的来路往回追查。",
+  "keys": "The Adventure of the Blue Carbuncle",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "贝克街",
+      "grade": "原著",
+      "source": "v2_D",
+      "locator": "found myself in Baker Street · L6245"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q84 倫敦",
+    "wikidata": "Q1140678",
+    "openlibrary": ""
+  }
+}

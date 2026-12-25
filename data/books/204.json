@@ -1,0 +1,32 @@
+{
+  "id": 204,
+  "title": "古书堂事件手帖 3",
+  "author": "三上延",
+  "year": 2012,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "旧书",
+    "羁绊",
+    "日常"
+  ],
+  "intro": "镰仓的旧书店迎来各色访客，几本辗转流传的书，牵起几段看似早已断开的关系。",
+  "keys": "",
+  "scenes": [
+    {
+      "place": "1860672",
+      "role": "古书店",
+      "grade": "出版方",
+      "source": "plusbib3",
+      "locator": "鎌倉の片隅"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "出版社简介",
+    "hint": "镰仓",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

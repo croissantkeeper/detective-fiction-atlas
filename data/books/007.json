@@ -1,0 +1,32 @@
+{
+  "id": 7,
+  "title": "斜屋犯罪",
+  "author": "岛田庄司",
+  "year": 1982,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "暴风雪",
+    "建筑",
+    "密室"
+  ],
+  "intro": "日本北端的海崖上，一栋洋房向一侧倾斜。圣诞聚会后，客人们得先弄懂这所房子的构造，才有望解释房里的命案。",
+  "keys": "御手洗洁 倾斜的房子 雪地 流冰",
+  "scenes": [
+    {
+      "place": "7-日本北端",
+      "role": "海崖上的宅邸",
+      "grade": "出版方",
+      "source": "P7",
+      "locator": "northern tip of Japan"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "北海道",
+    "wikidata": "Q15905369",
+    "openlibrary": ""
+  }
+}

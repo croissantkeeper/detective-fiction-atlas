@@ -1,0 +1,32 @@
+{
+  "id": 41,
+  "title": "黄色房间的秘密",
+  "author": "加斯通·勒鲁",
+  "year": 1907,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "密室",
+    "庄园",
+    "记者"
+  ],
+  "intro": "黄房间的门从里面锁着，窗户装有铁栏。人们听见呼救后破门而入，年轻记者却更关心门外的人当时站在哪里。",
+  "keys": "鲁尔塔比耶 密室 黄屋奇案",
+  "scenes": [
+    {
+      "place": "41-格朗迪埃庄园",
+      "role": "城堡",
+      "grade": "原著",
+      "source": "GB7",
+      "locator": "Château du Glandier · L138"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "格朗迪埃庄园（待核）",
+    "wikidata": "Q2563691",
+    "openlibrary": "/works/OL29962187W"
+  }
+}

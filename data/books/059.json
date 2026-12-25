@@ -1,0 +1,32 @@
+{
+  "id": 59,
+  "title": "漂浮的海军上将",
+  "author": "侦探俱乐部合著（含阿加莎·克里斯蒂）",
+  "year": 1931,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "Whynmouth",
+    "推理",
+    "经典"
+  ],
+  "intro": "老水手在河上发现一条漂流的小船，船里躺着胸口中刀的死者。十余位侦探作家轮流执笔，各自续写前一位留下的难题。",
+  "keys": "The Floating Admiral",
+  "scenes": [
+    {
+      "place": "scene-59-Whynmouth",
+      "role": "合著作品中的海滨小镇",
+      "grade": "出版方",
+      "source": "v2_AG6",
+      "locator": "seaside town of Whynmouth"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q21 英格兰",
+    "wikidata": "Q265042",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 47,
+  "title": "莫格街凶杀案",
+  "author": "埃德加·爱伦·坡",
+  "year": 1841,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "密室",
+    "巴黎",
+    "短篇"
+  ],
+  "intro": "巴黎莫格街的一间楼上寓所传出尖叫。邻居们都听见了说话声，却没人认得那种语言，杜宾决定亲自看看现场。",
+  "keys": "杜宾 密室 毛格街血案 短篇",
+  "scenes": [
+    {
+      "place": "2988507",
+      "role": "故事所在城市",
+      "grade": "原著",
+      "source": "GB5",
+      "locator": "Residing in Paris during · L5179"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "巴黎",
+    "wikidata": "Q459667",
+    "openlibrary": "/works/OL41072W"
+  }
+}

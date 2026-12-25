@@ -1,0 +1,33 @@
+{
+  "id": 87,
+  "title": "斑点带子案",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1892,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "伦敦",
+    "福尔摩斯",
+    "经典"
+  ],
+  "intro": "海伦的姐姐在婚期将近时离奇死去，临终只说出“斑点带子”。如今海伦也要结婚，又在夜里听见了同样的口哨声。",
+  "keys": "The Adventure of the Speckled Band",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "贝克街住所",
+      "grade": "原著",
+      "source": "v2_D",
+      "locator": "as bachelors in Baker Street · L6796"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q84 倫敦",
+    "wikidata": "Q1060471",
+    "openlibrary": ""
+  }
+}

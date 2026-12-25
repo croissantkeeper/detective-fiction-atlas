@@ -1,0 +1,32 @@
+{
+  "id": 76,
+  "title": "巴格达风云",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1951,
+  "region": "世界",
+  "continent": "亚洲",
+  "country": "伊拉克",
+  "tags": [
+    "巴格达",
+    "推理",
+    "经典"
+  ],
+  "intro": "维多利亚为一时心动追到巴格达，却有个受伤的特工死在她的旅馆房间里。他留下三个词，牵动着一场秘密峰会。",
+  "keys": "They Came to Baghdad",
+  "scenes": [
+    {
+      "place": "98182",
+      "role": "峰会地点",
+      "grade": "出版方",
+      "source": "v2_AG23",
+      "locator": "Baghdad is the chosen location"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q796 伊拉克",
+    "wikidata": "Q1247314",
+    "openlibrary": ""
+  }
+}

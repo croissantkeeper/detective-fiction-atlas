@@ -1,0 +1,32 @@
+{
+  "id": 46,
+  "title": "无脸的杀手",
+  "author": "亨宁·曼凯尔",
+  "year": 1991,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "农舍",
+    "北欧",
+    "刑警"
+  ],
+  "intro": "斯科讷乡间一座偏僻农舍里，一对老夫妇遭人袭击。维兰德警探要追查留下的只言片语，还得应付迅速扩散的流言。",
+  "keys": "维兰德 瑞典 农场 Faceless Killers",
+  "scenes": [
+    {
+      "place": "scene-46-伦纳普附近农舍",
+      "role": "斯科讷乡间，区分警员工作地",
+      "grade": "二手",
+      "source": "v2_W46",
+      "locator": "farmhouse in Lunnarp"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "于斯塔德",
+    "wikidata": "Q1958087",
+    "openlibrary": "/works/OL26734618W"
+  }
+}

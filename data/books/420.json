@@ -1,0 +1,32 @@
+{
+  "id": 420,
+  "title": "The Dragon Man",
+  "author": "Garry Disher",
+  "year": 1999,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "半岛",
+    "夏日",
+    "刑侦"
+  ],
+  "intro": "酷热的夏天，游客涌入莫宁顿半岛。度假季的热闹掩盖不了当地警方接连收到的危险信号。",
+  "keys": "澳大利亚",
+  "scenes": [
+    {
+      "place": "2158177",
+      "role": "附近的莫宁顿半岛，按邻近城市示意",
+      "grade": "出版方",
+      "source": "global-the-dragon-man",
+      "locator": "Peninsula near Melbourne"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "墨尔本",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

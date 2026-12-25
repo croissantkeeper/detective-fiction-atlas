@@ -1,0 +1,32 @@
+{
+  "id": 428,
+  "title": "August Snow",
+  "author": "Stephen Mack Jones",
+  "year": 2017,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "前警察",
+    "工业城",
+    "社会派"
+  ],
+  "intro": "前警察奥古斯特回到底特律。一桩可疑死亡让他在富裕郊区和衰败的旧厂房间来回追索。",
+  "keys": "美国",
+  "scenes": [
+    {
+      "place": "4990729",
+      "role": "工业区与富裕郊区",
+      "grade": "出版方",
+      "source": "global-august-snow",
+      "locator": "Detroit’s bankrupt factory districts"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "底特律",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

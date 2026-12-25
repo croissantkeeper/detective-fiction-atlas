@@ -1,0 +1,33 @@
+{
+  "id": 35,
+  "title": "东方快车谋杀案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1934,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "列车",
+    "暴风雪",
+    "群像"
+  ],
+  "intro": "东方快车在深夜陷入积雪。车厢里有人遇害，乘客各有说法，波洛得把一夜之间的脚步声、铃声和钟表读数拼在一起。",
+  "keys": "波洛 列车 暴雪 出发地 跨国",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "35-东方快车",
+      "role": "无具体车站证据",
+      "grade": "出版方",
+      "source": "Christie",
+      "locator": "snowdrift stops the Orient Express"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "伊斯坦布尔",
+    "wikidata": "Q845889",
+    "openlibrary": "/works/OL471576W"
+  }
+}

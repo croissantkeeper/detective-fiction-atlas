@@ -1,0 +1,32 @@
+{
+  "id": 417,
+  "title": "双轮马车之谜",
+  "author": "Fergus Hume",
+  "year": 1886,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "马车",
+    "古典",
+    "维多利亚时代"
+  ],
+  "intro": "一辆深夜马车到达目的地，乘客却已身亡。车夫的证词把读者带回十九世纪的墨尔本街头。",
+  "keys": "The Mystery of a Hansom Cab 澳洲 澳大利亚",
+  "scenes": [
+    {
+      "place": "2158177",
+      "role": "马车在东墨尔本行驶",
+      "grade": "原著",
+      "source": "global-aus",
+      "locator": "Powlett Street, East Melbourne"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "墨尔本",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

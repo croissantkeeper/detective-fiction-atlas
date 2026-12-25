@@ -1,0 +1,33 @@
+{
+  "id": 77,
+  "title": "怪钟疑案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1963,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "威尔布拉厄姆新月街19号",
+    "推理",
+    "经典"
+  ],
+  "intro": "速记员希拉应约来到新月街19号，在客厅里发现一具无名男尸。屋里几座钟都停在四点十三分，屋主却说那些钟不是她的。",
+  "keys": "The Clocks",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-77-威尔布拉厄姆新月街19号",
+      "role": "小说地址不匹配现实门牌",
+      "grade": "出版方",
+      "source": "v2_AG24",
+      "locator": "19 Wilbraham Crescent"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q23346 萨塞克斯郡",
+    "wikidata": "Q759467",
+    "openlibrary": ""
+  }
+}

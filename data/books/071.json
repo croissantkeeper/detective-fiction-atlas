@@ -1,0 +1,33 @@
+{
+  "id": 71,
+  "title": "阳光下的罪恶",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1941,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "德文郡",
+    "推理",
+    "经典"
+  ],
+  "intro": "德文郡的度假海岛上，引人注目的阿琳娜被人勒死在海滩。同住旅馆的波洛发现，看似最有动机的人都有不在场证明。",
+  "keys": "Evil Under the Sun",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-71-德文郡",
+      "role": "海滨度假地",
+      "grade": "出版方",
+      "source": "v2_AG18",
+      "locator": "sees him in Devon"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q23156 德文郡",
+    "wikidata": "Q741033",
+    "openlibrary": ""
+  }
+}

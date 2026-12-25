@@ -1,0 +1,33 @@
+{
+  "id": 69,
+  "title": "命运之门",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1973,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "英格兰村庄",
+    "推理",
+    "经典"
+  ],
+  "intro": "汤米与塔彭丝搬进乡村老宅，在旧书里发现一串划线的字母。拼起来是一句话：玛丽·乔丹并非自然死亡。",
+  "keys": "Postern of Fate",
+  "detective": "汤米与塔彭丝",
+  "scenes": [
+    {
+      "place": "scene-69-英格兰村庄",
+      "role": "汤米与塔彭丝的新居",
+      "grade": "出版方",
+      "source": "v2_AG16",
+      "locator": "old house in an English village"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q21 英格兰",
+    "wikidata": "Q438276",
+    "openlibrary": ""
+  }
+}

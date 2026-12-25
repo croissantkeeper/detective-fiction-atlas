@@ -1,0 +1,40 @@
+{
+  "id": 88,
+  "title": "黑彼得",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1904,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "伦敦",
+    "福尔摩斯",
+    "经典"
+  ],
+  "intro": "绰号“黑彼得”的老船长死在自家小屋，被一柄鱼叉钉在墙上。桌上摆着酒和两只杯子，还有一个不知属于谁的烟袋。",
+  "keys": "The Adventure of Black Peter",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "贝克街收信",
+      "grade": "原著",
+      "source": "v2_R",
+      "locator": "waiting for Holmes at Baker Street · L6282"
+    },
+    {
+      "place": "scene-88-萨塞克斯",
+      "role": "森林村附近",
+      "grade": "原著",
+      "source": "v2_R",
+      "locator": "near Forest Row, in Sussex · L5751"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q2298322 威爾德地區",
+    "wikidata": "Q2092914",
+    "openlibrary": ""
+  }
+}

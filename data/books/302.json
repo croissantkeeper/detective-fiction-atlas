@@ -1,0 +1,32 @@
+{
+  "id": 302,
+  "title": "Incensed",
+  "author": "Ed Lin",
+  "year": 2016,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国台湾",
+  "tags": [
+    "中秋",
+    "夜市",
+    "犯罪"
+  ],
+  "intro": "中秋节的台北，夜市摊主接下照顾一名少女的差事。一次看似简单的帮忙，逐渐失去控制。",
+  "keys": "",
+  "scenes": [
+    {
+      "place": "1668341",
+      "role": "中秋节",
+      "grade": "出版方",
+      "source": "plusib",
+      "locator": "set in Taipei"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "出版社简介",
+    "hint": "台北",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

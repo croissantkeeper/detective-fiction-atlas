@@ -1,0 +1,33 @@
+{
+  "id": 55,
+  "title": "捕获刻耳柏洛斯",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1947,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "地铁扶梯",
+    "推理",
+    "短篇"
+  ],
+  "intro": "地铁扶梯上，波洛与多年前倾心的罗萨科夫伯爵夫人擦肩而过。她只留下一句约定，把他引向一家名叫“地狱”的夜总会。",
+  "keys": "The Capture of Cerberus",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-55-地铁扶梯",
+      "role": "相遇地点",
+      "grade": "出版方",
+      "source": "v2_AG2",
+      "locator": "Underground escalator"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q84 倫敦",
+    "wikidata": "Q17175596",
+    "openlibrary": ""
+  }
+}

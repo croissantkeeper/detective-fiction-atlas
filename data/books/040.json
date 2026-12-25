@@ -1,0 +1,32 @@
+{
+  "id": 40,
+  "title": "空心岩柱",
+  "author": "莫里斯·勒布朗",
+  "year": 1909,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "怪盗",
+    "宝藏",
+    "海岸"
+  ],
+  "intro": "一桩庄园失窃案勾起中学生博特勒的好奇心。他与怪盗罗宾展开较量，追着一纸难解的文字来到诺曼底的白崖边。",
+  "keys": "亚森·罗宾 怪盗 象鼻山 空心针",
+  "scenes": [
+    {
+      "place": "Q290936",
+      "role": "海岸城镇",
+      "grade": "原著",
+      "source": "GB6",
+      "locator": "Étretat folk · L6936"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "埃特勒塔",
+    "wikidata": "Q3082586",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 416,
+  "title": "The Body Snatcher",
+  "author": "Patrícia Melo",
+  "year": 2010,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "犯罪",
+    "湿地",
+    "飞机"
+  ],
+  "intro": "一架飞机坠落在巴西湿地。目击者做了一个看似有利可图的选择，从此再也无法抽身。",
+  "keys": "巴西",
+  "scenes": [
+    {
+      "place": "area416",
+      "role": "巴西低地",
+      "grade": "出版方",
+      "source": "global-the-body-snatcher",
+      "locator": "set in the Pantanal"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "潘塔纳尔湿地",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

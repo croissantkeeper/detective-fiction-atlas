@@ -1,0 +1,32 @@
+{
+  "id": 429,
+  "title": "Entanglement",
+  "author": "Zygmunt Miłoszewski",
+  "year": 2007,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "波兰",
+  "tags": [
+    "团体治疗",
+    "检察官",
+    "历史"
+  ],
+  "intro": "一次团体心理治疗结束后，一名参与者被发现死在修道院。检察官着手梳理众人之间的关系。",
+  "keys": "波兰 纠缠",
+  "scenes": [
+    {
+      "place": "756135",
+      "role": "修道院",
+      "grade": "出版方",
+      "source": "global-entanglement",
+      "locator": "Warsaw monastery"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "华沙",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 111,
+  "title": "The Mao Case",
+  "author": "裘小龙",
+  "year": 2009,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "中国",
+    "推理",
+    "经典"
+  ],
+  "intro": "一名年轻女画家突然变得富有，上级要陈超秘密查清钱从何来。他隐去来意走进她的社交圈，追索她外祖母留下的旧事。",
+  "keys": "The Mao Case",
+  "scenes": [
+    {
+      "place": "scene-111-中国",
+      "role": "书评仅支持国家背景，警员所属地不视为案址",
+      "grade": "二手",
+      "source": "v2_M58a",
+      "locator": "over contemporary China"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q148 中华人民共和国",
+    "wikidata": "Q20635441",
+    "openlibrary": ""
+  }
+}

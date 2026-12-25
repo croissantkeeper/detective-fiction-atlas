@@ -1,0 +1,33 @@
+{
+  "id": 48,
+  "title": "尼罗河上的惨案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1937,
+  "region": "世界",
+  "continent": "非洲",
+  "country": "埃及",
+  "tags": [
+    "游轮",
+    "埃及",
+    "蜜月"
+  ],
+  "intro": "尼罗河上的游轮载着一对新婚夫妇，也载着一位他们急于避开的人。波洛在甲板上观察着几位乘客之间微妙的距离。",
+  "keys": "波洛 埃及 游轮 尼罗河谋杀案",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "48-埃及",
+      "role": "游轮行程",
+      "grade": "出版方",
+      "source": "AG48",
+      "locator": "Egyptian adventure"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "阿斯旺",
+    "wikidata": "Q381756",
+    "openlibrary": "/works/OL471724W"
+  }
+}

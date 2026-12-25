@@ -1,0 +1,32 @@
+{
+  "id": 407,
+  "title": "Random Violence",
+  "author": "Jassy Mackenzie",
+  "year": 2008,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "南非",
+  "tags": [
+    "女侦探",
+    "劫车",
+    "都市"
+  ],
+  "intro": "私家侦探杰德把一桩谋杀和几起劫车案摆到一起。看似随机的暴力事件中，一种规律逐渐浮现。",
+  "keys": "南非",
+  "scenes": [
+    {
+      "place": "993800",
+      "role": "劫车案调查",
+      "grade": "出版方",
+      "source": "global-random-violence",
+      "locator": "prosperous Johannesburg"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "约翰内斯堡",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

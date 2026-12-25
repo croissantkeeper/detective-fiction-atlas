@@ -1,0 +1,33 @@
+{
+  "id": 63,
+  "title": "沉默的证人",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1937,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "乡间住宅",
+    "推理",
+    "经典"
+  ],
+  "intro": "老小姐艾米莉从楼梯上摔下，人人都怪小狗乱丢的皮球。她写信向波洛求助，信寄到时，她已去世近两个月。",
+  "keys": "Dumb Witness",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-63-乡间住宅",
+      "role": "乡间宅邸",
+      "grade": "出版方",
+      "source": "v2_AG10",
+      "locator": "in her country home"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q23220 伯克郡",
+    "wikidata": "Q337944",
+    "openlibrary": ""
+  }
+}

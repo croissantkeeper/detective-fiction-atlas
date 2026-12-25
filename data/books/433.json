@@ -1,0 +1,32 @@
+{
+  "id": 433,
+  "title": "Jade Lady Burning",
+  "author": "Martin Limón",
+  "year": 1992,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "韩国",
+  "tags": [
+    "历史",
+    "军警",
+    "夜生活"
+  ],
+  "intro": "两名调查员在上世纪七十年代的首尔街头追查一桩命案。酒吧与街巷里，人人都各有顾虑。",
+  "keys": "韩国 汉城",
+  "scenes": [
+    {
+      "place": "1835848",
+      "role": "七十年代的街区",
+      "grade": "出版方",
+      "source": "global-jade-lady-burning",
+      "locator": "district of Seoul"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "首尔",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

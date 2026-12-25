@@ -1,0 +1,32 @@
+{
+  "id": 418,
+  "title": "Death on Demand",
+  "author": "Paul Thomas",
+  "year": 2012,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "新西兰",
+  "tags": [
+    "警探",
+    "旧案",
+    "都市"
+  ],
+  "intro": "不按常理办事的伊哈卡被召回奥克兰。一桩多年前的旧案重新露出线索，他又有了追问的机会。",
+  "keys": "新西兰",
+  "scenes": [
+    {
+      "place": "2193733",
+      "role": "伊哈卡重返警局",
+      "grade": "出版方",
+      "source": "global-death-on-demand",
+      "locator": "Auckland Central"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "奥克兰",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

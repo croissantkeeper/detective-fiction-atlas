@@ -1,0 +1,33 @@
+{
+  "id": 79,
+  "title": "煦阳岭的疑云",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1968,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "养老院",
+    "推理",
+    "经典"
+  ],
+  "intro": "养老院里，一位老妇人忽然问塔彭丝：壁炉后面的，是你可怜的孩子吗？不久老妇人被人接走，只留下一幅画着小屋的油画。",
+  "keys": "By the Pricking of My Thumbs",
+  "detective": "汤米与塔彭丝",
+  "scenes": [
+    {
+      "place": "scene-79-养老院",
+      "role": "探望亲人",
+      "grade": "出版方",
+      "source": "v2_AG26",
+      "locator": "gothic nursing home"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q21 英格兰",
+    "wikidata": "Q1789161",
+    "openlibrary": ""
+  }
+}

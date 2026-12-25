@@ -1,0 +1,32 @@
+{
+  "id": 415,
+  "title": "All Yours",
+  "author": "Claudia Piñeiro",
+  "year": 2005,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "婚姻",
+    "跟踪",
+    "黑色幽默"
+  ],
+  "intro": "一张暧昧的字条让伊内斯起了疑心。雨夜，她尾随丈夫来到公园，撞见了意想不到的一幕。",
+  "keys": "阿根廷 Tuya",
+  "scenes": [
+    {
+      "place": "3435910",
+      "role": "雨夜公园",
+      "grade": "出版方",
+      "source": "global-all-yours",
+      "locator": "park in Buenos Aires"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "布宜诺斯艾利斯",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

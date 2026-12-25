@@ -1,0 +1,33 @@
+{
+  "id": 65,
+  "title": "斯泰尔斯庄园奇案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1920,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "埃塞克斯郡",
+    "推理",
+    "经典"
+  ],
+  "intro": "黑斯廷斯在斯泰尔斯庄园养伤，女主人深夜在反锁的卧室里中毒身亡。他想起一位避居附近的比利时旧识，名叫波洛。",
+  "keys": "The Mysterious Affair at Styles",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-65-埃塞克斯郡",
+      "role": "斯泰尔斯庄园",
+      "grade": "原著",
+      "source": "v2_S",
+      "locator": "mother’s place in Essex · L77"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q23240 埃塞克斯郡",
+    "wikidata": "Q472228",
+    "openlibrary": ""
+  }
+}

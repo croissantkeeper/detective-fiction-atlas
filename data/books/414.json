@@ -1,0 +1,32 @@
+{
+  "id": 414,
+  "title": "The Fragility of Bodies",
+  "author": "Sergio Olguín",
+  "year": 2012,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "铁路",
+    "记者",
+    "社会派"
+  ],
+  "intro": "火车司机留下的一封信引起了记者维罗妮卡的好奇。顺着铁轨走，她发现城市的两个世界在此交汇。",
+  "keys": "阿根廷",
+  "scenes": [
+    {
+      "place": "3435910",
+      "role": "记者追访的铁路沿线",
+      "grade": "出版方",
+      "source": "global-the-fragility-of-bodies",
+      "locator": "set in Buenos-Aires"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "布宜诺斯艾利斯",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

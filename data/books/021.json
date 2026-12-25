@@ -1,0 +1,32 @@
+{
+  "id": 21,
+  "title": "网内人",
+  "author": "陈浩基",
+  "year": 2017,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国香港",
+  "tags": [
+    "网络",
+    "校园",
+    "姐妹"
+  ],
+  "intro": "妹妹去世后，阿怡沿着她留下的网络足迹寻找答案。神秘的阿涅让她看见，屏幕上的一句闲话如何穿过香港的大街小巷。",
+  "keys": "阿涅 网络 校园 姐妹",
+  "scenes": [
+    {
+      "place": "1819729",
+      "role": "城市与网络空间",
+      "grade": "出版方",
+      "source": "P21",
+      "locator": "through the city of Hong Kong"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "香港",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

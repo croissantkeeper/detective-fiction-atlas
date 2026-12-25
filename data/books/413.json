@@ -1,0 +1,32 @@
+{
+  "id": 413,
+  "title": "Needle in a Haystack",
+  "author": "Ernesto Mallo",
+  "year": 2006,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "历史",
+    "社会派",
+    "刑侦"
+  ],
+  "intro": "上世纪七十年代末，警探拉斯卡诺被派去查看几具遗体。他发现有一桩死亡与其他几桩截然不同。",
+  "keys": "阿根廷",
+  "scenes": [
+    {
+      "place": "3435910",
+      "role": "军政府时期的街头",
+      "grade": "出版方",
+      "source": "global-needle-in-a-haystack",
+      "locator": "military rule in Buenos Aires"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "布宜诺斯艾利斯",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 408,
+  "title": "Tears of the Giraffe",
+  "author": "Alexander McCall Smith",
+  "year": 2000,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "博茨瓦纳",
+  "tags": [
+    "失踪",
+    "旧案",
+    "女侦探"
+  ],
+  "intro": "一位母亲请拉莫茨韦寻找多年前失踪的儿子。侦探社里，各种小小的家庭烦恼也在等着她。",
+  "keys": "长颈鹿的眼泪 博茨瓦纳 第一女子侦探事务所",
+  "scenes": [
+    {
+      "place": "933773",
+      "role": "女子侦探社的日常",
+      "grade": "出版方",
+      "source": "global-wick",
+      "locator": "life in Gaborone"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "哈博罗内",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

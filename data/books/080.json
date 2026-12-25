@@ -1,0 +1,33 @@
+{
+  "id": 80,
+  "title": "悬崖山庄奇案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1932,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "海岸小径",
+    "推理",
+    "经典"
+  ],
+  "intro": "尼克小姐接连遇险：刹车失灵，巨石滚落，帽子上还多了一个弹孔。波洛决心赶在凶手得逞之前，查出是谁想要她的命。",
+  "keys": "Peril at End House",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-80-海岸小径",
+      "role": "海滨场景",
+      "grade": "出版方",
+      "source": "v2_AG27",
+      "locator": "on a coastal path"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q23148 康沃爾郡",
+    "wikidata": "Q957248",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 404,
+  "title": "Last Seen in Lapaz",
+  "author": "Kwei Quartey",
+  "year": 2023,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "加纳",
+  "tags": [
+    "失踪",
+    "卧底",
+    "艾玛"
+  ],
+  "intro": "一段仓促的恋情过后，一名尼日利亚女子失踪。艾玛不得不换个身份，在阿克拉追寻她的行踪。",
+  "keys": "加纳 拉帕兹",
+  "scenes": [
+    {
+      "place": "2306104",
+      "role": "卧底调查",
+      "grade": "出版方",
+      "source": "global-last-seen-in-lapaz",
+      "locator": "track her down in Accra"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "阿克拉",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

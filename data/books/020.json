@@ -1,0 +1,39 @@
+{
+  "id": 20,
+  "title": "13·67",
+  "author": "陈浩基",
+  "year": 2014,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国香港",
+  "tags": [
+    "香港",
+    "倒叙",
+    "警察"
+  ],
+  "intro": "病床前，一位刑警向老师关振铎请教棘手案件。六个故事逆着时间展开，香港街头的景物和警察的处境也随之改变。",
+  "keys": "关振铎 骆小明 六个故事 倒叙 警察 1367",
+  "scenes": [
+    {
+      "place": "1819729",
+      "role": "警察生涯与城市变迁",
+      "grade": "出版方",
+      "source": "P20",
+      "locator": "Hong Kong police detective"
+    },
+    {
+      "place": "1819729",
+      "role": "跨年代故事",
+      "grade": "二手",
+      "source": "20",
+      "locator": "香港風起雲湧"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "排除同名误匹配",
+    "hint": "香港",
+    "wikidata": "Q56272521",
+    "openlibrary": ""
+  }
+}

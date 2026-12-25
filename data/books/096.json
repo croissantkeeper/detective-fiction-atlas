@@ -1,0 +1,40 @@
+{
+  "id": 96,
+  "title": "铜山毛榉案",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1892,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "温彻斯特",
+    "福尔摩斯",
+    "经典"
+  ],
+  "intro": "亨特小姐得到一份高薪家教，条件是剪短头发，还要穿上指定的蓝裙坐在窗前。宅子里有一侧房间，从不许她进去。",
+  "keys": "The Adventure of the Copper Beeches",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2633858",
+      "role": "旅馆会面",
+      "grade": "原著",
+      "source": "v2_D",
+      "locator": "Black Swan Hotel at Winchester · L11277"
+    },
+    {
+      "place": "2643743",
+      "role": "贝克街",
+      "grade": "原著",
+      "source": "v2_D",
+      "locator": "old room at Baker Street · L10914"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q84 倫敦",
+    "wikidata": "Q1201451",
+    "openlibrary": ""
+  }
+}

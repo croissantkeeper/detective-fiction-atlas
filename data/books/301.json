@@ -1,0 +1,32 @@
+{
+  "id": 301,
+  "title": "Ghost Month",
+  "author": "Ed Lin",
+  "year": 2014,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国台湾",
+  "tags": [
+    "夜市",
+    "旧爱",
+    "鬼月"
+  ],
+  "intro": "鬼月来临，夜市摊主得知旧日恋人身亡。他沿着她最后的足迹，走进台北街头的另一个世界。",
+  "keys": "",
+  "scenes": [
+    {
+      "place": "1668341",
+      "role": "夜市摊位",
+      "grade": "出版方",
+      "source": "plusgh",
+      "locator": "food stand in Taipei"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "出版社简介",
+    "hint": "台北",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

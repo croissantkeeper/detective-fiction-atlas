@@ -1,0 +1,32 @@
+{
+  "id": 426,
+  "title": "Death Comes in through the Kitchen",
+  "author": "Teresa Dovalpage",
+  "year": 2018,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "古巴",
+  "tags": [
+    "美食",
+    "博客",
+    "都市"
+  ],
+  "intro": "一名美国人带着结婚的打算来到哈瓦那，等他的却是一场命案。食谱和文字成了理解未婚妻的线索。",
+  "keys": "古巴",
+  "scenes": [
+    {
+      "place": "3553478",
+      "role": "厨房与美食博客",
+      "grade": "出版方",
+      "source": "global-death-comes-in-through-the-kitchen",
+      "locator": "Set in Havana"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "哈瓦那",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

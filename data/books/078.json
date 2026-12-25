@@ -1,0 +1,33 @@
+{
+  "id": 78,
+  "title": "弄假成真",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1956,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "德文郡",
+    "推理",
+    "经典"
+  ],
+  "intro": "侦探作家奥利弗夫人受邀为乡间游园会设计寻凶游戏，总觉得有人在暗中摆布她。波洛赶到后，扮演尸体的女孩真的死了。",
+  "keys": "Dead Man's Folly",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-78-德文郡",
+      "role": "乡间活动",
+      "grade": "出版方",
+      "source": "v2_AG25",
+      "locator": "game at a Devon house"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q23156 德文郡",
+    "wikidata": "Q1130299",
+    "openlibrary": ""
+  }
+}

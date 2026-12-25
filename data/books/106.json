@@ -1,0 +1,33 @@
+{
+  "id": 106,
+  "title": "革律翁的牛群",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1940,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "德文郡",
+    "推理",
+    "短篇"
+  ],
+  "intro": "卡纳比小姐担心友人迷上了一位教派领袖，而几名富有的女信徒都在立下遗嘱后去世。她请波洛出手，自己潜入教派。",
+  "keys": "The Flock of Geryon",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-106-德文郡",
+      "role": "静修地",
+      "grade": "二手",
+      "source": "v2_P53",
+      "locator": "a retreat in Devon"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q23156 德文郡",
+    "wikidata": "Q17633240",
+    "openlibrary": ""
+  }
+}

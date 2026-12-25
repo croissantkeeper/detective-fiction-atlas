@@ -1,0 +1,40 @@
+{
+  "id": 103,
+  "title": "五个橘核",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1891,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "伦敦",
+    "福尔摩斯",
+    "经典"
+  ],
+  "intro": "奥彭肖的伯父和父亲先后收到装着五颗橘核的信封，随后相继身亡。如今，同样的信寄到了他自己手里。",
+  "keys": "The Five Orange Pips",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "贝克街",
+      "grade": "原著",
+      "source": "v2_D",
+      "locator": "old quarters at Baker Street · L4026"
+    },
+    {
+      "place": "2646557",
+      "role": "附近庄园，城镇示意",
+      "grade": "原著",
+      "source": "v2_D",
+      "locator": "estate in Sussex, near Horsham · L4132"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q84 倫敦",
+    "wikidata": "Q1193379",
+    "openlibrary": ""
+  }
+}

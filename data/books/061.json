@@ -1,0 +1,33 @@
+{
+  "id": 61,
+  "title": "四大魔头",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1927,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "德文郡",
+    "推理",
+    "经典"
+  ],
+  "intro": "一个满身尘土的陌生人闯进波洛的住处，在纸上反复写下数字“4”。这个数字背后，是四名首脑操纵的国际犯罪组织。",
+  "keys": "The Big Four",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-61-德文郡",
+      "role": "霍帕顿村",
+      "grade": "二手",
+      "source": "v2_P8",
+      "locator": "village of Hoppaton, Devon"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q90 巴黎 / Q84 倫敦",
+    "wikidata": "Q734675",
+    "openlibrary": ""
+  }
+}

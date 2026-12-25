@@ -1,0 +1,33 @@
+{
+  "id": 84,
+  "title": "贵族单身汉案",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1892,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "伦敦",
+    "福尔摩斯",
+    "经典"
+  ],
+  "intro": "圣西蒙勋爵刚举行完婚礼，美国新娘便从喜宴上离席失踪。她的礼服在湖里被捞起，福尔摩斯却不急着找尸体。",
+  "keys": "The Adventure of the Noble Bachelor",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "贝克街住所",
+      "grade": "原著",
+      "source": "v2_D",
+      "locator": "sharing rooms with Holmes · L8845"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q84 倫敦",
+    "wikidata": "Q1115266",
+    "openlibrary": ""
+  }
+}

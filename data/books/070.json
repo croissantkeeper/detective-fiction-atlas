@@ -1,0 +1,33 @@
+{
+  "id": 70,
+  "title": "加勒比海之谜",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1964,
+  "region": "世界",
+  "continent": "北美洲",
+  "country": "",
+  "tags": [
+    "加勒比地区",
+    "推理",
+    "经典"
+  ],
+  "intro": "马普尔小姐在加勒比海岛度假，听一位少校讲起凶手的旧事。他正要拿出照片，却突然改口，不久便死在房中。",
+  "keys": "A Caribbean Mystery",
+  "detective": "马普尔小姐",
+  "scenes": [
+    {
+      "place": "scene-70-加勒比地区",
+      "role": "马普尔小姐度假地",
+      "grade": "出版方",
+      "source": "v2_AG17",
+      "locator": "Caribbean sunshine"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q664609 加勒比地区",
+    "wikidata": "Q729812",
+    "openlibrary": ""
+  }
+}

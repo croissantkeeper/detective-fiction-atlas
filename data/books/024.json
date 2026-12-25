@@ -1,0 +1,33 @@
+{
+  "id": 24,
+  "title": "底牌",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1936,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "桥牌",
+    "心理",
+    "聚会"
+  ],
+  "intro": "四名客人围坐牌桌，主人死在近旁。波洛想知道那晚每个人怎样叫牌，又有谁还记得自己打过哪一手牌。",
+  "keys": "波洛 桥牌 牌局",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-24-桥牌聚会厅",
+      "role": "聚会场景，城市待核",
+      "grade": "出版方",
+      "source": "v2_M24",
+      "locator": "roomful of bridge players"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "伦敦",
+    "wikidata": "Q733639",
+    "openlibrary": "/works/OL471637W"
+  }
+}

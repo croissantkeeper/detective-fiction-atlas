@@ -1,0 +1,40 @@
+{
+  "id": 94,
+  "title": "金边夹鼻眼镜",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1904,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "伦敦",
+    "福尔摩斯",
+    "经典"
+  ],
+  "intro": "老教授的秘书在书房遇刺，手里攥着一副金边夹鼻眼镜。福尔摩斯只看镜片，便描述出了眼镜主人的样貌。",
+  "keys": "The Adventure of the Golden Pince-Nez",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "贝克街",
+      "grade": "原著",
+      "source": "v2_R",
+      "locator": "wind howled down Baker Street · L9200"
+    },
+    {
+      "place": "scene-94-肯特郡",
+      "role": "距查塔姆七英里",
+      "grade": "原著",
+      "source": "v2_R",
+      "locator": "seven miles from Chatham · L9258"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q729006 查塔姆",
+    "wikidata": "Q2728818",
+    "openlibrary": ""
+  }
+}

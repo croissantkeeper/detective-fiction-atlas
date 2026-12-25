@@ -1,0 +1,32 @@
+{
+  "id": 53,
+  "title": "The Dry",
+  "author": "简·哈珀",
+  "year": 2016,
+  "region": "世界",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "干旱",
+    "小镇",
+    "旧案"
+  ],
+  "intro": "久旱无雨的农镇发生一家人的惨案。警察福克回来参加旧友的葬礼，镇上的人却仍记得他多年前离开的缘由。",
+  "keys": "澳大利亚 干旱 The Dry",
+  "scenes": [
+    {
+      "place": "53-基瓦拉",
+      "role": "小镇，排除电影取景地",
+      "grade": "出版方",
+      "source": "P53",
+      "locator": "community of Kiewarra"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "基瓦拉（虚构）",
+    "wikidata": "Q28524515",
+    "openlibrary": "/works/OL20052676W"
+  }
+}

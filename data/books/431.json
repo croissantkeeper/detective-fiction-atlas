@@ -1,0 +1,32 @@
+{
+  "id": 431,
+  "title": "The Final Silence",
+  "author": "Stuart Neville",
+  "year": 2014,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "北爱尔兰",
+    "家族",
+    "旧案"
+  ],
+  "intro": "贝尔法斯特一座房子里的隐秘收藏，迫使一位女子重新认识家族的过去与这座城市的伤痕。",
+  "keys": "英国",
+  "scenes": [
+    {
+      "place": "2655984",
+      "role": "城市旧事",
+      "grade": "出版方",
+      "source": "global-the-final-silence",
+      "locator": "In Belfast, Northern Ireland"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "贝尔法斯特",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 424,
+  "title": "Havana Blue",
+  "author": "Leonardo Padura",
+  "year": 1991,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "古巴",
+  "tags": [
+    "失踪",
+    "旧友",
+    "警探"
+  ],
+  "intro": "新年前夜的宿醉还没散，马里奥就被叫去调查一名旧识的失踪。追查的路上，他又遇到了年少时的心事。",
+  "keys": "古巴 哈瓦那蓝",
+  "scenes": [
+    {
+      "place": "3553478",
+      "role": "城市里的失踪调查",
+      "grade": "出版方",
+      "source": "global-havana-blue",
+      "locator": "adored Havana"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "哈瓦那",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

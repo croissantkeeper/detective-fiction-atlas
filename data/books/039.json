@@ -1,0 +1,32 @@
+{
+  "id": 39,
+  "title": "时间的女儿",
+  "author": "约瑟芬·铁伊",
+  "year": 1951,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "医院",
+    "历史",
+    "旧案"
+  ],
+  "intro": "卧床养伤的格兰特探长接过一幅国王肖像。他请人找来史料，从病床上重查几百年前伦敦塔里两位王子的下落。",
+  "keys": "格兰特 医院 理查三世 历史",
+  "scenes": [
+    {
+      "place": "scene-39-医院病房",
+      "role": "格兰特休养处",
+      "grade": "二手",
+      "source": "v2_W39",
+      "locator": "confined to bed in hospital"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "伦敦",
+    "wikidata": "Q3231843",
+    "openlibrary": "/works/OL80947W"
+  }
+}

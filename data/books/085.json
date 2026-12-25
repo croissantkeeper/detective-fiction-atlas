@@ -1,0 +1,33 @@
+{
+  "id": 85,
+  "title": "诺伍德的建筑师",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1903,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "伦敦",
+    "福尔摩斯",
+    "经典"
+  ],
+  "intro": "年轻律师麦克法兰冲进贝克街，说自己马上要因谋杀被捕。昨夜遇害的建筑师，刚刚立遗嘱把全部财产留给了他。",
+  "keys": "The Adventure of the Norwood Builder",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "贝克街住所",
+      "grade": "原著",
+      "source": "v2_R",
+      "locator": "old quarters in Baker Street · L1006"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q1992196 貝克街221B號 / Q2265962 南諾伍德 / Q880861 布萊克希斯",
+    "wikidata": "Q2089920",
+    "openlibrary": ""
+  }
+}

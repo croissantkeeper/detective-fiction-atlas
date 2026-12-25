@@ -1,0 +1,40 @@
+{
+  "id": 60,
+  "title": "云中命案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1935,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "伦敦",
+    "推理",
+    "经典"
+  ],
+  "intro": "往来伦敦与巴黎的航班上，一名女乘客死在座位里，波洛就坐在同一间机舱。凶手只能是同机的人，却没人看见他动手。",
+  "keys": "Death in the Clouds",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "航线端点，方向未核",
+      "grade": "出版方",
+      "source": "v2_AG7",
+      "locator": "flight from London to Paris"
+    },
+    {
+      "place": "2988507",
+      "role": "航线端点，方向未核",
+      "grade": "出版方",
+      "source": "v2_AG7",
+      "locator": "flight from London to Paris"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q90 巴黎",
+    "wikidata": "Q604922",
+    "openlibrary": ""
+  }
+}

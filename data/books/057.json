@@ -1,0 +1,33 @@
+{
+  "id": 57,
+  "title": "阿卡狄亚的鹿",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1940,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "英格兰村庄",
+    "推理",
+    "短篇"
+  ],
+  "intro": "波洛的车抛锚在英格兰小村，年轻的修车工求他寻找一位不辞而别的女仆。除了她的美貌，小伙子几乎什么也说不出来。",
+  "keys": "The Arcadian Deer",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-57-英格兰村庄",
+      "role": "寻找失踪者的起点",
+      "grade": "出版方",
+      "source": "v2_AG4",
+      "locator": "sleepy English village"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q46 欧洲",
+    "wikidata": "Q17174871",
+    "openlibrary": ""
+  }
+}

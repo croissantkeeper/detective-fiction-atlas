@@ -1,0 +1,47 @@
+{
+  "id": 58,
+  "title": "ABC谋杀案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1936,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "贝克斯希尔",
+    "推理",
+    "经典"
+  ],
+  "intro": "凶手按字母顺序挑选地点和死者，每次动手前都寄信向波洛挑战。安多弗、贝克斯希尔之后，下一个字母已经写在信上。",
+  "keys": "The A.B.C. Murders",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "2655777",
+      "role": "字母 B",
+      "grade": "出版方",
+      "source": "v2_AG5",
+      "locator": "Barnard in Bexhill"
+    },
+    {
+      "place": "2657324",
+      "role": "字母 A",
+      "grade": "出版方",
+      "source": "v2_AG5",
+      "locator": "Mrs Ascher in Andover"
+    },
+    {
+      "place": "scene-58-彻斯顿",
+      "role": "字母 C，具体范围待核",
+      "grade": "出版方",
+      "source": "v2_AG5",
+      "locator": "Clarke in Churston"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q21 英格兰",
+    "wikidata": "Q727861",
+    "openlibrary": ""
+  }
+}

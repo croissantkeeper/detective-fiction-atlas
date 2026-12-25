@@ -1,0 +1,32 @@
+{
+  "id": 36,
+  "title": "无人生还",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1939,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "孤岛",
+    "童谣",
+    "封闭空间"
+  ],
+  "intro": "十位来客因不同的邀约登上士兵岛，主人迟迟没有露面。晚餐过后，一个陌生声音逐一念出了他们的名字。",
+  "keys": "And Then There Were None 孤岛 童谣 十个小兵  And Then There Were None",
+  "scenes": [
+    {
+      "place": "36-士兵岛",
+      "role": "德文郡近海",
+      "grade": "出版方",
+      "source": "AG36",
+      "locator": "Soldier Island"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "士兵岛（虚构）",
+    "wikidata": "Q214132",
+    "openlibrary": "/works/OL471565W"
+  }
+}

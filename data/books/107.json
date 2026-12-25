@@ -1,0 +1,33 @@
+{
+  "id": 107,
+  "title": "厄律曼托斯的野猪",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1940,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "瑞士山区",
+    "推理",
+    "短篇"
+  ],
+  "intro": "波洛在瑞士乘缆车上山，收到警方悄悄递来的字条：在逃的凶徒马拉斯科就在山顶旅馆。随后，下山的路断了。",
+  "keys": "The Erymanthian Boar",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-107-瑞士山区",
+      "role": "山地追踪",
+      "grade": "出版方",
+      "source": "v2_AG54",
+      "locator": "the Swiss mountains"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q39 瑞士",
+    "wikidata": "Q17632835",
+    "openlibrary": ""
+  }
+}

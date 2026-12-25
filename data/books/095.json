@@ -1,0 +1,40 @@
+{
+  "id": 95,
+  "title": "工程师大拇指案",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1892,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "雷丁",
+    "福尔摩斯",
+    "经典"
+  ],
+  "intro": "水力工程师哈瑟利接下一份酬金高得可疑的夜间差事，只需检修一台压机。第二天清晨他来到诊所，已经少了一根拇指。",
+  "keys": "The Adventure of the Engineer's Thumb",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2639577",
+      "role": "工程师换乘",
+      "grade": "原著",
+      "source": "v2_D",
+      "locator": "At Reading I had to change · L8316"
+    },
+    {
+      "place": "2643743",
+      "role": "帕丁顿站附近",
+      "grade": "原著",
+      "source": "v2_D",
+      "locator": "distance from Paddington Station · L7949"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q84 倫敦",
+    "wikidata": "Q1192552",
+    "openlibrary": ""
+  }
+}

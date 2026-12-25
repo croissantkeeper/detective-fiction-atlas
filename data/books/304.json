@@ -1,0 +1,32 @@
+{
+  "id": 304,
+  "title": "The Fourth Sacrifice",
+  "author": "Peter May",
+  "year": 2000,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "法医",
+    "刑侦",
+    "连环案件"
+  ],
+  "intro": "接连发生的命案给北京警方留下相似的谜题，第四名死者的身份让调查走向意想不到的方向。",
+  "keys": "",
+  "scenes": [
+    {
+      "place": "1816670",
+      "role": "刑警调查",
+      "grade": "出版方",
+      "source": "plusfourth",
+      "locator": "taken place in Beijing"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "出版社简介",
+    "hint": "北京",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

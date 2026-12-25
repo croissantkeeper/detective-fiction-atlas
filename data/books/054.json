@@ -1,0 +1,33 @@
+{
+  "id": 54,
+  "title": "希波吕忒的腰带",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1939,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "巴黎",
+    "推理",
+    "短篇"
+  ],
+  "intro": "画廊主请波洛追查一幅失窃的鲁本斯小画，他却更在意一名失踪的女学生。两条线索都指向巴黎的一所女子精修学校。",
+  "keys": "The Girdle of Hyppolita",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "2988507",
+      "role": "学校线索",
+      "grade": "出版方",
+      "source": "v2_AG1b",
+      "locator": "finishing school in Paris"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q90 巴黎",
+    "wikidata": "Q17175753",
+    "openlibrary": ""
+  }
+}

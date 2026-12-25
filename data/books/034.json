@@ -1,0 +1,33 @@
+{
+  "id": 34,
+  "title": "最后一案",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1893,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "瑞士",
+  "tags": [
+    "追踪",
+    "旅行",
+    "宿敌"
+  ],
+  "intro": "福尔摩斯突然请华生陪他离开英国，连去车站的路都安排得极其周密。远赴瑞士的旅途中，两人仍在提防一个对手。",
+  "keys": "The Final Problem 福尔摩斯 莫里亚蒂 瑞士 莱辛巴赫瀑布",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "Q64123",
+      "role": "旅途停留",
+      "grade": "原著",
+      "source": "GB3",
+      "locator": "to Meiringen · L11189"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "迈林根",
+    "wikidata": "Q228119",
+    "openlibrary": ""
+  }
+}

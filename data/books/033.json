@@ -1,0 +1,40 @@
+{
+  "id": 33,
+  "title": "巴斯克维尔的猎犬",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1901,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "荒原",
+    "传说",
+    "庄园"
+  ],
+  "intro": "家族传说里有一头出没于荒原的恶犬。华生陪同年轻的继承人前往达特穆尔，入夜后，荒原上真的传来奇异的叫声。",
+  "keys": "The Hound of the Baskervilles 福尔摩斯 华生 沼泽 庄园 恶犬",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "贝克街所在城市",
+      "grade": "原著",
+      "source": "GB2",
+      "locator": "Baker Street · L1820"
+    },
+    {
+      "place": "33-达特穆尔",
+      "role": "荒原",
+      "grade": "原著",
+      "source": "GB2",
+      "locator": "Dartmoor, Devon · L239"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "达特穆尔",
+    "wikidata": "Q45192",
+    "openlibrary": "/works/OL262454W"
+  }
+}

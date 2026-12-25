@@ -1,0 +1,33 @@
+{
+  "id": 32,
+  "title": "血字的研究",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1887,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "贝克街",
+    "初遇",
+    "公寓"
+  ],
+  "intro": "华生从战场归来，为了分担房租与一位古怪的化学实验爱好者合住。很快，一间空屋墙上的血字让他见识了新室友的本领。",
+  "keys": "A Study in Scarlet 福尔摩斯 华生 贝克街 初遇 A Study in Scarlet",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "贝克街所在城市",
+      "grade": "原著",
+      "source": "Gutenberg",
+      "locator": "221B, Baker Street · L412"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "伦敦",
+    "wikidata": "Q223131",
+    "openlibrary": "/works/OL262496W"
+  }
+}

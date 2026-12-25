@@ -1,0 +1,32 @@
+{
+  "id": 49,
+  "title": "长眠不醒",
+  "author": "雷蒙德·钱德勒",
+  "year": 1939,
+  "region": "世界",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "硬汉",
+    "洛杉矶",
+    "勒索"
+  ],
+  "intro": "一位年迈的将军在温室里接见私家侦探马洛，请他处理一桩勒索。马洛从一家书店查起，沿途遇到的人却都各有打算。",
+  "keys": "马洛 硬汉 大眠 The Big Sleep",
+  "scenes": [
+    {
+      "place": "5368361",
+      "role": "侦探活动城市",
+      "grade": "目录",
+      "source": "w49",
+      "locator": "operates in Los Angeles"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "洛杉矶",
+    "wikidata": "Q1649862",
+    "openlibrary": "/works/OL15400582W"
+  }
+}

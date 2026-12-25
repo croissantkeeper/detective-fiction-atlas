@@ -1,0 +1,32 @@
+{
+  "id": 52,
+  "title": "八百万种死法",
+  "author": "劳伦斯·布洛克",
+  "year": 1982,
+  "region": "世界",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "纽约",
+    "私家侦探",
+    "都市"
+  ],
+  "intro": "斯卡德替一名女子传达她想离开原来生活的决定。本以为只要说几句话的差事，却让他踏上遍访纽约街头的寻人之路。",
+  "keys": "马修·斯卡德 酒精 私家侦探",
+  "scenes": [
+    {
+      "place": "5128581",
+      "role": "滨水码头所在城市",
+      "grade": "出版方",
+      "source": "P52",
+      "locator": "New York City waterfront pier"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "纽约",
+    "wikidata": "",
+    "openlibrary": "/works/OL38064328W"
+  }
+}

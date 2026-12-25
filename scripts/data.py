@@ -1,0 +1,207 @@
+#!/usr/bin/env python3
+"""数据校验与导出，仅用标准库。
+
+  python scripts/data.py check   校验 data/
+  python scripts/data.py build   校验，并生成 src/books.json 与 exports/
+
+data/ 是唯一数据源；生成的文件不要手改，也不提交。
+"""
+import csv
+import json
+import sqlite3
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA, OUT = ROOT / 'data', ROOT / 'exports'
+CONTINENTS = {'亚洲', '欧洲', '非洲', '北美洲', '南美洲', '大洋洲', '南极洲'}
+REGIONS = CONTINENTS | {'日本', '中国', '世界'}
+GRADES = {'原著', '出版方', '目录', '二手'}
+MAPPED = {'原著', '出版方'}  # 默认上图的来源等级
+YEARS = (1840, 2025)  # 与 src/main.jsx 的年代滑块一致
+TYPES = {'id': int, 'title': str, 'author': str, 'year': int, 'region': str, 'continent': str,
+         'country': str, 'tags': list, 'intro': str, 'keys': str, 'scenes': list, 'meta': dict}
+OPTIONAL = {'detective', 'editions'}
+
+
+def unique(pairs):
+    out = {}
+    for k, v in pairs:
+        if k in out:
+            raise ValueError(f'重复的键：{k}')
+        out[k] = v
+    return out
+
+
+def load():
+    errors, books = [], []
+
+    def read(path):
+        try:
+            return json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=unique)
+        except ValueError as e:
+            errors.append(f'{path.relative_to(ROOT).as_posix()}：{e}')
+            return {}
+
+    places, sources, aliases = (read(DATA / f'{n}.json') for n in ('places', 'sources', 'aliases'))
+    for path in sorted(DATA.glob('books/*.json')):
+        b = read(path)
+        if b:
+            books.append(b)
+            errors += [f'{path.name}：{e}' for e in check_book(b, path.stem, places, sources, aliases)]
+    for field in ('id', 'title'):
+        seen = set()
+        for b in books:
+            v = b.get(field)
+            if v in seen:
+                errors.append(f'{field} 重复：{v}')
+            seen.add(v)
+    used = {s.get('place') for b in books for s in b.get('scenes', [])}
+    refs = {s.get('source') for b in books for s in b.get('scenes', []) + b.get('editions', [])}
+    errors += [f'places.json：{k} 没有作品使用' for k in places if k not in used]
+    errors += [f'sources.json：{k} 没有作品使用' for k in sources if k not in refs]
+    spots = {}
+    for k, p in places.items():
+        lng, lat = p.get('lng'), p.get('lat')
+        if not p.get('name') or not p.get('kind'):
+            errors.append(f'places.json：{k} 缺少 name 或 kind')
+        if (lng is None) != (lat is None):
+            errors.append(f'places.json：{k} 经纬度必须同时填写或同时为 null')
+        elif lng is not None:
+            if not (-180 <= lng <= 180 and -90 <= lat <= 90):
+                errors.append(f'places.json：{k} 经纬度超出范围')
+            if not str(p.get('geo', '')).startswith('https://'):
+                errors.append(f'places.json：{k} 有坐标但缺少坐标出处')
+            if spots.setdefault(p.get('name'), (lng, lat)) != (lng, lat):
+                errors.append(f'places.json：同名地点“{p.get("name")}”坐标不一致，网页会把它们合并')
+    for k, s in sources.items():
+        if not str(s.get('url', '')).startswith('https://'):
+            errors.append(f'sources.json：{k} 需要 https 链接')
+    authors = {b.get('author') for b in books}
+    errors += [f'aliases.json：没有作家“{a}”' for a in aliases.get('authors', {}) if a not in authors]
+    if errors:
+        print('\n'.join('✗ ' + e for e in errors), file=sys.stderr)
+        sys.exit(f'共 {len(errors)} 处问题，未生成任何文件')
+    return sorted(books, key=lambda b: b['id']), places, sources
+
+
+def check_book(b, stem, places, sources, aliases):
+    bad = [f'{k} 缺失或类型不对' for k, t in TYPES.items() if type(b.get(k)) is not t]
+    bad += [f'未知字段 {k}' for k in b if k not in TYPES and k not in OPTIONAL]
+    if bad:
+        return bad
+    if stem != f'{b["id"]:03}':
+        bad.append(f'文件名应为 {b["id"]:03}.json')
+    if not b['title'].strip() or not b['author'].strip():
+        bad.append('书名和作家不能为空')
+    if b['continent'] not in CONTINENTS or b['region'] not in REGIONS:
+        bad.append('continent 或 region 不在允许范围内')
+    if not YEARS[0] <= b['year'] <= YEARS[1]:
+        bad.append(f'年份应在 {YEARS[0]}–{YEARS[1]}；要放宽请同时改 src/main.jsx 的滑块')
+    if not 25 <= len(b['intro']) <= 90:
+        bad.append(f'简介应为 25–90 字，现为 {len(b["intro"])} 字')
+    if not b['tags'] or not b['scenes']:
+        bad.append('至少需要一个标签和一个场景')
+    if 'detective' in b and b['detective'] not in aliases.get('detectives', {}):
+        bad.append(f'aliases.json 里没有侦探“{b["detective"]}”')
+    seen = set()
+    for s in b['scenes']:
+        key = (s.get('place'), s.get('source'))
+        if key in seen:
+            bad.append(f'场景重复：{key}')
+        seen.add(key)
+        if s.get('place') not in places:
+            bad.append(f'places.json 里没有 {s.get("place")}')
+        if s.get('grade') not in GRADES:
+            bad.append(f'来源等级 {s.get("grade")} 不在允许范围内')
+        if not s.get('role'):
+            bad.append('场景缺少 role')
+    for s in b['scenes'] + b.get('editions', []):
+        if s.get('source') not in sources:
+            bad.append(f'sources.json 里没有 {s.get("source")}')
+    return bad
+
+
+def write_json(path, value, **kw):
+    path.write_text(json.dumps(value, ensure_ascii=False, **kw) + '\n', encoding='utf-8', newline='\n')
+
+
+def write_csv(path, head, rows):
+    with path.open('w', encoding='utf-8-sig', newline='') as f:
+        w = csv.writer(f)
+        w.writerow(head)
+        w.writerows(rows)
+
+
+def build(books, places, sources):
+    OUT.mkdir(exist_ok=True)
+    web, points, evidence = [], [], []
+    for b in books:
+        scenes, seen = [], set()
+        for s in b['scenes']:
+            p, url = places[s['place']], sources[s['source']]['url']
+            scenes.append({'place': p['name'], 'kind': p['kind'], 'lng': p['lng'], 'lat': p['lat'],
+                           'role': s['role'], 'grade': s['grade'], 'url': url, 'geo': p['geo']})
+            evidence.append([b['id'], b['title'], b['author'], b['year'], b['continent'], b['country'], p['name'], p['kind'],
+                             s['role'], s['grade'], s['locator'], url, p['lng'], p['lat'], p['geo'], b['meta']['batch']])
+            if p['lng'] is not None and s['grade'] in MAPPED and s['place'] not in seen:
+                seen.add(s['place'])
+                points.append({'type': 'Feature', 'properties': {
+                    'id': b['id'], 'title': b['title'], 'author': b['author'], 'name': p['name'], 'grade': s['grade'],
+                    'role': s['role'], 'url': url, 'locator': s['locator'], 'geo_url': p['geo'], 'continent': b['continent'],
+                    'country': b['country'], 'batch': b['meta']['batch'], 'kind': p['kind']},
+                    'geometry': {'type': 'Point', 'coordinates': [p['lng'], p['lat']]}})
+        web.append({k: v for k, v in b.items() if k not in ('scenes', 'editions', 'meta')} | {'scenes': scenes})
+    mapped = {f['properties']['id'] for f in points}
+    write_json(ROOT / 'src/books.json', web, separators=(',', ':'))
+    write_json(OUT / '七洲地图.geojson', {'type': 'FeatureCollection', 'features': points})
+    write_csv(OUT / '全部书目.csv', ['编号', '作品', '作家', '参考年', '大洲', '国家或地区', '批次', '场景', '进入主图', '简介'],
+              [[b['id'], b['title'], b['author'], b['year'], b['continent'], b['country'], b['meta']['batch'],
+                ' / '.join(dict.fromkeys(places[s['place']]['name'] for s in b['scenes'])),
+                '是' if b['id'] in mapped else '否', b['intro']] for b in books])
+    write_csv(OUT / '作品与证据.csv', ['编号', '作品', '作家', '参考年', '大洲', '国家或地区', '场景', '定位方式', '说明', '来源等级',
+                                  '证据定位', '来源', '经度', '纬度', '坐标出处', '批次'], evidence)
+    write_db(OUT / 'atlas.sqlite', books, places, sources)
+    print(f'✓ {len(books)} 部作品，{len(mapped)} 部上图，{len({f["properties"]["name"] for f in points})} 个地点，{len(points)} 条地图记录')
+
+
+def write_db(path, books, places, sources):
+    path.unlink(missing_ok=True)
+    db = sqlite3.connect(path)
+    db.execute('PRAGMA foreign_keys=ON')
+    db.executescript('''
+      CREATE TABLE works(id INTEGER PRIMARY KEY, title TEXT NOT NULL UNIQUE, author TEXT NOT NULL, year INTEGER NOT NULL,
+        region TEXT NOT NULL, continent TEXT NOT NULL, country TEXT NOT NULL, tags TEXT NOT NULL, intro TEXT NOT NULL,
+        keys TEXT NOT NULL, detective TEXT, batch TEXT, review TEXT, hint TEXT, wikidata TEXT, openlibrary TEXT);
+      CREATE TABLE places(id TEXT PRIMARY KEY, name TEXT NOT NULL, kind TEXT NOT NULL, lng REAL, lat REAL, geo TEXT);
+      CREATE TABLE sources(id TEXT PRIMARY KEY, url TEXT NOT NULL, status INTEGER, sha256 TEXT, observed TEXT);
+      CREATE TABLE evidence(work INTEGER NOT NULL REFERENCES works, place TEXT NOT NULL REFERENCES places,
+        source TEXT NOT NULL REFERENCES sources, role TEXT NOT NULL, grade TEXT NOT NULL, locator TEXT,
+        PRIMARY KEY(work, place, source));
+      CREATE TABLE editions(work INTEGER NOT NULL REFERENCES works, source TEXT NOT NULL REFERENCES sources, isbn TEXT, note TEXT);
+      CREATE VIEW atlas_points AS SELECT w.id, w.title, w.author, w.continent, w.country, p.name, p.kind, p.lng, p.lat,
+        e.grade, e.role, e.locator, s.url, p.geo FROM evidence e JOIN works w ON w.id=e.work JOIN places p ON p.id=e.place
+        JOIN sources s ON s.id=e.source WHERE p.lng IS NOT NULL AND e.grade IN ('原著','出版方');
+    ''')
+    meta = ('batch', 'review', 'hint', 'wikidata', 'openlibrary')
+    db.executemany(f'INSERT INTO works VALUES({",".join("?" * 16)})', [
+        (b['id'], b['title'], b['author'], b['year'], b['region'], b['continent'], b['country'], ' '.join(b['tags']),
+         b['intro'], b['keys'], b.get('detective'), *(b['meta'].get(k, '') for k in meta)) for b in books])
+    db.executemany('INSERT INTO places VALUES(?,?,?,?,?,?)', [(k, p['name'], p['kind'], p['lng'], p['lat'], p['geo']) for k, p in places.items()])
+    db.executemany('INSERT INTO sources VALUES(?,?,?,?,?)', [(k, s['url'], s.get('status'), s.get('sha256'), s.get('observed')) for k, s in sources.items()])
+    db.executemany('INSERT INTO evidence VALUES(?,?,?,?,?,?)', [(b['id'], s['place'], s['source'], s['role'], s['grade'], s['locator']) for b in books for s in b['scenes']])
+    db.executemany('INSERT INTO editions VALUES(?,?,?,?)', [(b['id'], e['source'], e['isbn'], e['note']) for b in books for e in b.get('editions', [])])
+    db.commit()
+    db.close()
+
+
+if __name__ == '__main__':
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding='utf-8')
+    if sys.argv[1:] not in (['check'], ['build']):
+        sys.exit(__doc__)
+    data = load()
+    if sys.argv[1] == 'build':
+        build(*data)
+    else:
+        print(f'✓ {len(data[0])} 部作品校验通过')

@@ -1,0 +1,32 @@
+{
+  "id": 411,
+  "title": "Buried Strangers",
+  "author": "Leighton Gage",
+  "year": 2009,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "失踪",
+    "森林",
+    "刑侦"
+  ],
+  "intro": "一只狗在圣保罗郊外刨出一截人骨。赶来的探员发现，这片树林里的秘密远比预想中多。",
+  "keys": "巴西",
+  "scenes": [
+    {
+      "place": "3448439",
+      "role": "市郊树林",
+      "grade": "出版方",
+      "source": "global-buried-strangers",
+      "locator": "outskirts of São Paulo"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "圣保罗",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

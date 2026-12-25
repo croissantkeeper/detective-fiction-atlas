@@ -1,0 +1,33 @@
+{
+  "id": 64,
+  "title": "葬礼之后",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1953,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "维多利亚式大宅",
+    "推理",
+    "经典"
+  ],
+  "intro": "理查德的葬礼刚结束，妹妹科拉便脱口而出：“他是被谋杀的，不是吗？”第二天，她自己也遇害了。",
+  "keys": "After the Funeral",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-64-维多利亚式大宅",
+      "role": "家族宅邸",
+      "grade": "出版方",
+      "source": "v2_AG11",
+      "locator": "Victorian mansion"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q21 英格兰",
+    "wikidata": "Q426600",
+    "openlibrary": ""
+  }
+}

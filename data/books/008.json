@@ -1,0 +1,32 @@
+{
+  "id": 8,
+  "title": "十角馆事件",
+  "author": "绫辻行人",
+  "year": 1987,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "孤岛",
+    "建筑",
+    "推理社"
+  ],
+  "intro": "大学推理社的七名成员登上角岛，住进十边形的奇屋。海峡另一端，一封寄给留守社员的信让往事重新浮现。",
+  "keys": "孤岛 建筑 大学推理社 馆系列 十角馆杀人预告",
+  "scenes": [
+    {
+      "place": "8-角岛",
+      "role": "避免误配同名岛屿",
+      "grade": "出版方",
+      "source": "P8",
+      "locator": "island of Tsunojima"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "角岛（虚构）",
+    "wikidata": "Q11255509",
+    "openlibrary": "/works/OL17864335W"
+  }
+}

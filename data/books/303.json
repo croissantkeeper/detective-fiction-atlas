@@ -1,0 +1,32 @@
+{
+  "id": 303,
+  "title": "99 Ways to Die",
+  "author": "Ed Lin",
+  "year": 2018,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国台湾",
+  "tags": [
+    "绑架",
+    "夜市",
+    "都市"
+  ],
+  "intro": "一起绑架案打破夜市的日常。街坊和旧识交织成的关系网，成了寻找失踪者的线索。",
+  "keys": "",
+  "scenes": [
+    {
+      "place": "1668341",
+      "role": "绑架风波",
+      "grade": "出版方",
+      "source": "plusgt",
+      "locator": "In Taipei, Taiwan"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "出版社简介",
+    "hint": "台北",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 434,
+  "title": "Rock Paper Tiger",
+  "author": "Lisa Brackmann",
+  "year": 2010,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "追踪",
+    "艺术",
+    "悬疑"
+  ],
+  "intro": "在北京生活的退伍军人埃莉因一次偶遇陷入险境。她熟悉的艺术圈里，有人在悄悄追踪她的行踪。",
+  "keys": "中国",
+  "scenes": [
+    {
+      "place": "1816670",
+      "role": "退伍军人的住处",
+      "grade": "出版方",
+      "source": "global-rock-paper-tiger",
+      "locator": "living in Beijing"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "北京",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 201,
+  "title": "黑牢城",
+  "author": "米泽穗信",
+  "year": 2021,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "历史",
+    "围城",
+    "军师"
+  ],
+  "intro": "战国寒冬，荒木村重困守有冈城。城中谜案接连发生，他只得走进地牢，请教自己囚禁的军师。",
+  "keys": "",
+  "scenes": [
+    {
+      "place": "fic201",
+      "role": "城内谜案",
+      "grade": "出版方",
+      "source": "pluscastle",
+      "locator": "有岡城に立て籠った"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "出版社简介",
+    "hint": "有冈城",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

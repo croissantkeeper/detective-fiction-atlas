@@ -1,0 +1,32 @@
+{
+  "id": 202,
+  "title": "古书堂事件手帖",
+  "author": "三上延",
+  "year": 2011,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "旧书",
+    "书店",
+    "日常"
+  ],
+  "intro": "栞子在镰仓一隅经营旧书店。顾客带来的每一本旧书，都藏有一段未曾写在纸上的故事。",
+  "keys": "",
+  "scenes": [
+    {
+      "place": "1860672",
+      "role": "古书店",
+      "grade": "出版方",
+      "source": "plusbib1",
+      "locator": "鎌倉の片隅"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "出版社简介",
+    "hint": "镰仓",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

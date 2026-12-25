@@ -1,0 +1,32 @@
+{
+  "id": 51,
+  "title": "罗马帽子之谜",
+  "author": "埃勒里·奎因",
+  "year": 1929,
+  "region": "世界",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "剧院",
+    "礼帽",
+    "本格"
+  ],
+  "intro": "纽约的剧院里，一名观众死在后排座位上。奎因父子在拥挤的剧场里找来找去，最想找到的竟是死者戴来的礼帽。",
+  "keys": "剧院 礼帽 国名系列",
+  "scenes": [
+    {
+      "place": "5128581",
+      "role": "目录地名与 Wikidata 城市项一致",
+      "grade": "目录",
+      "source": "w51",
+      "locator": "New York"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "纽约",
+    "wikidata": "Q1147884",
+    "openlibrary": "/works/OL14857732W"
+  }
+}

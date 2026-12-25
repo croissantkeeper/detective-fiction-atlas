@@ -1,0 +1,32 @@
+{
+  "id": 27,
+  "title": "Death of a Red Heroine",
+  "author": "裘小龙",
+  "year": 2000,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "上海",
+    "刑警",
+    "社会派"
+  ],
+  "intro": "一位劳动模范的遗体在上海水道中被发现。会写诗的陈探长走访她的同事和邻居，渐渐拼出报纸之外的另一种生活。",
+  "keys": "Death of a Red Heroine 陈超 诗人 警察 Death of a Red Heroine",
+  "scenes": [
+    {
+      "place": "1796236",
+      "role": "城市水道",
+      "grade": "出版方",
+      "source": "P27",
+      "locator": "Shanghai canal"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "上海",
+    "wikidata": "Q3823169",
+    "openlibrary": "/works/OL8546308W"
+  }
+}

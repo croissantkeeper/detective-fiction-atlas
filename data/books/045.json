@@ -1,0 +1,32 @@
+{
+  "id": 45,
+  "title": "雪人",
+  "author": "尤·奈斯博",
+  "year": 2007,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "挪威",
+  "tags": [
+    "雪地",
+    "连环案",
+    "刑警"
+  ],
+  "intro": "初雪过后，男孩发现母亲不见了，她的围巾正围在院子里的雪人身上。奥斯陆的警探哈利想起一封奇怪的来信。",
+  "keys": "哈利·霍勒 北欧 雪地",
+  "scenes": [
+    {
+      "place": "3143244",
+      "role": "城市及周边，非精确案址",
+      "grade": "二手",
+      "source": "v2_W45",
+      "locator": "murders of women around Oslo"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "奥斯陆",
+    "wikidata": "Q2247404",
+    "openlibrary": ""
+  }
+}

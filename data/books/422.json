@@ -1,0 +1,32 @@
+{
+  "id": 422,
+  "title": "The Survivors",
+  "author": "Jane Harper",
+  "year": 2020,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "海岸",
+    "小镇",
+    "旧事"
+  ],
+  "intro": "基兰带着家人回到故乡。海滩上的一次发现让小镇不得不再次面对多年前的风暴。",
+  "keys": "澳大利亚 幸存者",
+  "scenes": [
+    {
+      "place": "area422",
+      "role": "海滨小镇",
+      "grade": "出版方",
+      "source": "global-jane",
+      "locator": "Tasmanian coast"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "塔斯马尼亚海岸",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

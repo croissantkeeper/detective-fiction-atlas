@@ -1,0 +1,33 @@
+{
+  "id": 37,
+  "title": "牧师公馆谋杀案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1930,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "村庄",
+    "牧师",
+    "马普尔"
+  ],
+  "intro": "圣玛丽米德村里人人都对上校有意见。上校倒在牧师的书房之后，邻居马普尔小姐开始细数窗外那些来来往往的人。",
+  "keys": "马普尔小姐 英国乡村 寓所谜案",
+  "detective": "马普尔小姐",
+  "scenes": [
+    {
+      "place": "37-圣玛丽米德",
+      "role": "村庄",
+      "grade": "出版方",
+      "source": "AG37",
+      "locator": "village of St Mary Mead"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "圣玛丽米德（虚构）",
+    "wikidata": "Q693559",
+    "openlibrary": "/works/OL471895W"
+  }
+}

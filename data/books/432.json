@@ -1,0 +1,32 @@
+{
+  "id": 432,
+  "title": "A Cut-Like Wound",
+  "author": "Anita Nair",
+  "year": 2012,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "印度",
+  "tags": [
+    "节日",
+    "刑侦",
+    "都市"
+  ],
+  "intro": "斋月伊始，炎热的班加罗尔出现命案。夜晚出没的陌生人与几起看似孤立的事件逐渐连在一起。",
+  "keys": "印度",
+  "scenes": [
+    {
+      "place": "1277333",
+      "role": "斋月第一天",
+      "grade": "出版方",
+      "source": "global-a-cut-like-wound",
+      "locator": "heat-soaked Bangalore"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "班加罗尔",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

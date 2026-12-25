@@ -1,0 +1,33 @@
+{
+  "id": 119,
+  "title": "红发会",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1891,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "伦敦",
+    "福尔摩斯",
+    "经典"
+  ],
+  "intro": "红发的当铺老板靠抄写百科全书领取高薪，八周后，这家“红发会”忽然宣告解散。福尔摩斯最感兴趣的，却是店里的伙计。",
+  "keys": "The Adventure of the Red-Headed League",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "奥尔德斯门地铁站",
+      "grade": "原著",
+      "source": "v2_D",
+      "locator": "Underground as far as Aldersgate · L1728"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q84 倫敦",
+    "wikidata": "Q461026",
+    "openlibrary": ""
+  }
+}

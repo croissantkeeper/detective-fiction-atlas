@@ -1,0 +1,32 @@
+{
+  "id": 405,
+  "title": "Death by His Grace",
+  "author": "Kwei Quartey",
+  "year": 2017,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "加纳",
+  "tags": [
+    "刑警",
+    "家庭",
+    "宗教"
+  ],
+  "intro": "一场曾轰动阿克拉上流社会的婚礼，最终引出一起命案。警探道森开始调查婚姻里的隐情。",
+  "keys": "加纳",
+  "scenes": [
+    {
+      "place": "2306104",
+      "role": "城市里的婚姻谜案",
+      "grade": "出版方",
+      "source": "global-death-by-his-grace",
+      "locator": "set in Accra, Ghana"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "阿克拉",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 430,
+  "title": "The Sound of One Hand Killing",
+  "author": "Teresa Solana",
+  "year": 2011,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "西班牙",
+  "tags": [
+    "兄弟",
+    "侦探",
+    "喜剧"
+  ],
+  "intro": "受作家委托，两兄弟走进巴塞罗那的另类疗法世界，原本的资料调查意外变成了命案调查。",
+  "keys": "西班牙",
+  "scenes": [
+    {
+      "place": "3128760",
+      "role": "调查另类疗法的场所",
+      "grade": "出版方",
+      "source": "global-the-sound-of-one-hand-killing",
+      "locator": "part of Barcelona"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "巴塞罗那",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

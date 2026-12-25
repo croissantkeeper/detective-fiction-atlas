@@ -1,0 +1,32 @@
+{
+  "id": 42,
+  "title": "蒙马特尔的梅格雷",
+  "author": "乔治·西默农",
+  "year": 1951,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "巴黎",
+    "夜总会",
+    "警察"
+  ],
+  "intro": "蒙马特夜总会的舞女到警局讲述一段偷听来的谈话，随后又改了口。梅格雷决定走进她每晚工作的地方，等夜幕降临。",
+  "keys": "麦格雷 梅格雷 夜总会 Maigret au Picratt’s",
+  "scenes": [
+    {
+      "place": "2988507",
+      "role": "蒙马特街区所在城市",
+      "grade": "出版方",
+      "source": "P42",
+      "locator": "streets of Montmartre"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "巴黎",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

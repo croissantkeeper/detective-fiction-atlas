@@ -1,0 +1,32 @@
+{
+  "id": 43,
+  "title": "玫瑰的名字",
+  "author": "翁贝托·埃科",
+  "year": 1980,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "中世纪",
+    "修道院",
+    "图书馆"
+  ],
+  "intro": "威廉和学徒阿德索抵达意大利北部的一座修道院。会谈尚未开始，修士的死亡已把他们引向一座严格限制出入的图书馆。",
+  "keys": "修道院 图书馆 中世纪 威廉 玫瑰之名",
+  "scenes": [
+    {
+      "place": "scene-43-意大利北部",
+      "role": "修道院",
+      "grade": "二手",
+      "source": "v2_W43",
+      "locator": "Benedictine abbey in Northern Italy"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "意大利北部",
+    "wikidata": "Q172850",
+    "openlibrary": ""
+  }
+}

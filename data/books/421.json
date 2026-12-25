@@ -1,0 +1,32 @@
+{
+  "id": 421,
+  "title": "Under the Cold Bright Lights",
+  "author": "Garry Disher",
+  "year": 2017,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "冷案",
+    "郊外",
+    "刑警"
+  ],
+  "intro": "十月的一个早晨，墨尔本东南的乡间出现新的发现。一名专查悬案的警探重新捡起过去的线索。",
+  "keys": "澳大利亚",
+  "scenes": [
+    {
+      "place": "2158177",
+      "role": "墨尔本东南近郊，按邻近城市示意",
+      "grade": "出版方",
+      "source": "global-under-the-cold-bright-lights",
+      "locator": "near Pearcedale, southeast of Melbourne"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "墨尔本",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

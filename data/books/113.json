@@ -1,0 +1,32 @@
+{
+  "id": 113,
+  "title": "A Case of Two Cities",
+  "author": "裘小龙",
+  "year": 2006,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "美国",
+    "推理",
+    "经典"
+  ],
+  "intro": "福建专案组负责人离奇遇害，生前正在调查一名逃往美国的富商。陈超接手追查，牵扯出的关系从上海一直延伸到大洋彼岸。",
+  "keys": "A Case of Two Cities",
+  "scenes": [
+    {
+      "place": "scene-113-美国",
+      "role": "跨国调查",
+      "grade": "二手",
+      "source": "v2_C60",
+      "locator": "takes him to the U.S."
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q30 美國 / Q148 中华人民共和国",
+    "wikidata": "Q14981122",
+    "openlibrary": ""
+  }
+}

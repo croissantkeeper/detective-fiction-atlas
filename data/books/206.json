@@ -1,0 +1,32 @@
+{
+  "id": 206,
+  "title": "本阵杀人事件",
+  "author": "横沟正史",
+  "year": 1946,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "金田一耕助",
+    "密室",
+    "婚礼"
+  ],
+  "intro": "村里正忙着筹办一场婚礼，陌生人的出现与夜里的琴声，让喜庆的宅院蒙上一层阴影。",
+  "keys": "",
+  "scenes": [
+    {
+      "place": "fic206",
+      "role": "婚礼宅邸",
+      "grade": "出版方",
+      "source": "plusthe-honjin-murders",
+      "locator": "village of Okamura"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "出版社简介",
+    "hint": "冈村",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 67,
+  "title": "伯特伦旅馆之谜",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1965,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "伦敦",
+    "推理",
+    "经典"
+  ],
+  "intro": "马普尔小姐重访伦敦的老旅馆，这里的茶点、陈设和客人仿佛几十年未变。一切都太像从前了，反倒让她起了疑心。",
+  "keys": "At Bertram's Hotel",
+  "detective": "马普尔小姐",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "马普尔小姐下榻的旅馆",
+      "grade": "出版方",
+      "source": "v2_AG14",
+      "locator": "old-fashioned London Hotel"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q84 倫敦",
+    "wikidata": "Q582509",
+    "openlibrary": ""
+  }
+}

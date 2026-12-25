@@ -1,0 +1,32 @@
+{
+  "id": 38,
+  "title": "俗丽之夜",
+  "author": "多萝西·L.塞耶斯",
+  "year": 1935,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "牛津",
+    "校园",
+    "匿名信"
+  ],
+  "intro": "哈丽雅特回到牛津参加校友聚会，发现母校正受匿名信和恶作剧困扰。她得在熟悉的庭院与书桌之间悄悄调查。",
+  "keys": "彼得·温西 哈丽雅特 女子学院 Gaudy Night",
+  "scenes": [
+    {
+      "place": "2640729",
+      "role": "校友聚会",
+      "grade": "目录",
+      "source": "w38",
+      "locator": "reunion) at Oxford"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "牛津",
+    "wikidata": "Q2464821",
+    "openlibrary": "/works/OL2234851W"
+  }
+}

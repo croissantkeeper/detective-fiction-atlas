@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "title": "死亡通知单",
+  "author": "周浩晖",
+  "year": 2008,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "预告信",
+    "网络",
+    "刑侦"
+  ],
+  "intro": "一张征集死亡名单的帖子在网上流传。罗飞认出了署名，那是一个与十八年前的爆炸案紧紧相连的名字。",
+  "keys": "罗飞 Eumenides 暗黑者",
+  "scenes": [
+    {
+      "place": "scene-23-网络征集帖",
+      "role": "线上事件，实体地点待补",
+      "grade": "目录",
+      "source": "v2_F23",
+      "locator": "现身网络"
+    }
+  ],
+  "editions": [
+    {
+      "source": "v2_F23",
+      "isbn": "9787801738998",
+      "note": "抽查版"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "版本已核，场景见证据",
+    "hint": "省城（待核）",
+    "wikidata": "",
+    "openlibrary": "/works/OL44236505W"
+  }
+}

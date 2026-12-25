@@ -1,0 +1,32 @@
+{
+  "id": 205,
+  "title": "京都寺町三条商店街的福尔摩斯",
+  "author": "望月麻衣",
+  "year": 2015,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "古董",
+    "鉴定",
+    "日常"
+  ],
+  "intro": "少女真城葵带着祖父的卷轴来到古董店。一次鉴定，让她成了店里年轻鉴定师的帮手。",
+  "keys": "",
+  "scenes": [
+    {
+      "place": "1857910",
+      "role": "寺町三条商店街",
+      "grade": "出版方",
+      "source": "pluskyoto",
+      "locator": "Kyoto’s Teramachi"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "出版社简介",
+    "hint": "京都",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

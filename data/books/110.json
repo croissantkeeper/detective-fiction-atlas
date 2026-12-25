@@ -1,0 +1,32 @@
+{
+  "id": 110,
+  "title": "A Loyal Character Dancer",
+  "author": "裘小龙",
+  "year": 2002,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "上海",
+    "推理",
+    "经典"
+  ],
+  "intro": "陈超奉命陪同美国女法警，接一名重要证人的妻子赴美。那女子却从福建的村里失踪了，上海外滩公园又出了一桩命案。",
+  "keys": "A Loyal Character Dancer",
+  "scenes": [
+    {
+      "place": "1796236",
+      "role": "外滩公园",
+      "grade": "出版方",
+      "source": "v2_Q57",
+      "locator": "Shanghai’s beautiful Bund Park"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q148 中华人民共和国",
+    "wikidata": "Q4657995",
+    "openlibrary": ""
+  }
+}

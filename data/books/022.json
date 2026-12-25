@@ -1,0 +1,39 @@
+{
+  "id": 22,
+  "title": "心理罪之画像",
+  "author": "雷米",
+  "year": 2007,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "犯罪心理",
+    "模仿",
+    "校园"
+  ],
+  "intro": "C市接连发生案件，每一桩都像在重演某个著名罪犯的手法。方木越熟悉其中的典故，就越难置身事外。",
+  "keys": "方木 大学 犯罪心理 画像",
+  "scenes": [
+    {
+      "place": "scene-22-C市",
+      "role": "画像单卷，保留代称",
+      "grade": "目录",
+      "source": "v2_F22",
+      "locator": "在C市连续"
+    }
+  ],
+  "editions": [
+    {
+      "source": "v2_F22",
+      "isbn": "9787229034528",
+      "note": "抽查版"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "版本已核，场景见证据",
+    "hint": "C市（代称）",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

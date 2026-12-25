@@ -1,0 +1,32 @@
+{
+  "id": 401,
+  "title": "冰斯芬克斯",
+  "author": "Jules Verne",
+  "year": 1897,
+  "region": "南极洲",
+  "continent": "南极洲",
+  "country": "",
+  "tags": [
+    "极地",
+    "航海",
+    "探险悬疑"
+  ],
+  "intro": "船长坚信失踪的探险队仍有人生还。循着一本航海故事留下的线索，帆船驶向地图上几乎空白的南方。",
+  "keys": "An Antarctic Mystery Le Sphinx des glaces 冰原怪兽 南极之谜 儒勒·凡尔纳",
+  "scenes": [
+    {
+      "place": "ship401",
+      "role": "南纬 88°55′，西经 39°12′",
+      "grade": "原著",
+      "source": "global-antarctica",
+      "locator": "South latitude: 88° 55'. / West longitude: 39° 12'."
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "南极航迹",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

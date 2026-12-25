@@ -1,0 +1,32 @@
+{
+  "id": 31,
+  "title": "大唐狄公案·黄金案",
+  "author": "高罗佩",
+  "year": 1959,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "唐代",
+    "县衙",
+    "历史"
+  ],
+  "intro": "狄仁杰初到蓬莱做县令，案头就摆着前任留下的难题。他必须在陌生的县衙里，查清究竟是谁杀了上一任县令。",
+  "keys": "狄仁杰 唐代 黄金案 The Chinese Gold Murders",
+  "scenes": [
+    {
+      "place": "31-蓬莱",
+      "role": "不套用现代行政区",
+      "grade": "目录",
+      "source": "w31",
+      "locator": "district of Peng-lai"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "蓬莱（历史地名待核）",
+    "wikidata": "Q3536442",
+    "openlibrary": "/works/OL346776W"
+  }
+}

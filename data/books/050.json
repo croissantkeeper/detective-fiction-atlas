@@ -1,0 +1,32 @@
+{
+  "id": 50,
+  "title": "马耳他之鹰",
+  "author": "达希尔·哈米特",
+  "year": 1929,
+  "region": "世界",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "硬汉",
+    "旧金山",
+    "雕像"
+  ],
+  "intro": "一名女子走进斯佩德的事务所，声称要寻找妹妹。随着各路人物在旧金山碰头，一尊黑色猎鹰成了人人都想得到的东西。",
+  "keys": "斯佩德 黑色电影 马耳他之隼",
+  "scenes": [
+    {
+      "place": "5391959",
+      "role": "目录地名与 Wikidata 一致",
+      "grade": "目录",
+      "source": "w50",
+      "locator": "San Francisco (Calif.)"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "旧金山",
+    "wikidata": "Q870551",
+    "openlibrary": "/works/OL47266W"
+  }
+}

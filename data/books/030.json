@@ -1,0 +1,39 @@
+{
+  "id": 30,
+  "title": "请把门锁好",
+  "author": "既晴",
+  "year": 2002,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "密室",
+    "惊悚",
+    "刑警"
+  ],
+  "intro": "一位退休护士报警，说她捉到了一只吃过尸体的老鼠。吴剑循着这条古怪线索进屋，注意到一扇紧闭的铁门。",
+  "keys": "恐怖 悬疑",
+  "scenes": [
+    {
+      "place": "scene-30-住宅密室",
+      "role": "吴剑的调查现场",
+      "grade": "目录",
+      "source": "v2_F30",
+      "locator": "有一间可疑的密室"
+    }
+  ],
+  "editions": [
+    {
+      "source": "v2_F30",
+      "isbn": "9787506335447",
+      "note": "抽查版"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "版本已核，场景见证据",
+    "hint": "待核",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

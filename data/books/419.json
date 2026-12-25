@@ -1,0 +1,32 @@
+{
+  "id": 419,
+  "title": "Port Vila Blues",
+  "author": "Garry Disher",
+  "year": 1995,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "珠宝",
+    "盗窃",
+    "追逐"
+  ],
+  "intro": "怀亚特顺利躲过警报和警察，回到霍巴特的藏身处。但一枚镶钻胸针让他的计划开始失控。",
+  "keys": "澳大利亚 塔斯马尼亚",
+  "scenes": [
+    {
+      "place": "2163355",
+      "role": "窃贼的藏身地",
+      "grade": "出版方",
+      "source": "global-port-vila-blues",
+      "locator": "hideout in Hobart"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "霍巴特",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

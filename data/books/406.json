@@ -1,0 +1,32 @@
+{
+  "id": 406,
+  "title": "Murder at Cape Three Points",
+  "author": "Kwei Quartey",
+  "year": 2014,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "加纳",
+  "tags": [
+    "港口",
+    "双重谋杀",
+    "刑侦"
+  ],
+  "intro": "加纳海岸出了双重命案。道森离开首都重回熟悉的港城，海上的线索逐渐牵扯出岸上的利益。",
+  "keys": "加纳 三角角",
+  "scenes": [
+    {
+      "place": "2294915",
+      "role": "海岸调查途经的港城",
+      "grade": "出版方",
+      "source": "global-murder-at-cape-three-points",
+      "locator": "back to Takoradi"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "塔科拉迪",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

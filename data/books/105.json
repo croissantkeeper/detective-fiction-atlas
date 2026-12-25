@@ -1,0 +1,33 @@
+{
+  "id": 105,
+  "title": "斯廷法利斯湖怪鸟",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1939,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "Herzoslovakia",
+    "推理",
+    "短篇"
+  ],
+  "intro": "哈罗德在异国湖畔度假，对两名形如猛禽的女客心生不安。他想替一对英国母女解围，却发现自己也陷入了麻烦。",
+  "keys": "The Stymphalean Birds",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-105-Herzoslovakia",
+      "role": "虚构国度",
+      "grade": "出版方",
+      "source": "v2_AG52",
+      "locator": "on holiday in Herzoslovakia"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q27509 中欧",
+    "wikidata": "Q17633160",
+    "openlibrary": ""
+  }
+}

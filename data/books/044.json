@@ -1,0 +1,32 @@
+{
+  "id": 44,
+  "title": "龙文身的女孩",
+  "author": "斯蒂格·拉森",
+  "year": 2005,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "瑞典",
+  "tags": [
+    "旧案",
+    "家族",
+    "记者"
+  ],
+  "intro": "记者布隆维斯特受托追查一名少女多年前的失踪案。家族相册和旧报纸里，也许还藏着当年调查者没看见的细节。",
+  "keys": "千禧年 黑客 记者 龙纹身的女孩 莎兰德",
+  "scenes": [
+    {
+      "place": "2673730",
+      "role": "杂志社所在城市",
+      "grade": "二手",
+      "source": "v2_W44",
+      "locator": "magazine Millennium in Stockholm"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "斯德哥尔摩",
+    "wikidata": "Q678288",
+    "openlibrary": ""
+  }
+}

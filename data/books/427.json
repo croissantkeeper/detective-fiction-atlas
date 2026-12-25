@@ -1,0 +1,32 @@
+{
+  "id": 427,
+  "title": "Tequila Blue",
+  "author": "Rolo Diez",
+  "year": 1992,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "墨西哥",
+  "tags": [
+    "黑色幽默",
+    "警探",
+    "都市"
+  ],
+  "intro": "卡洛斯在墨西哥城当警察。办案、家庭和秘密关系交错在一起，城市的荒诞一面也随之显露。",
+  "keys": "墨西哥",
+  "scenes": [
+    {
+      "place": "3530597",
+      "role": "警探的日常",
+      "grade": "出版方",
+      "source": "global-tequila-blue",
+      "locator": "cop in Mexico City"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "墨西哥城",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

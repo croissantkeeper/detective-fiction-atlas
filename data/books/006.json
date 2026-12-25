@@ -1,0 +1,32 @@
+{
+  "id": 6,
+  "title": "占星术杀人魔法",
+  "author": "岛田庄司",
+  "year": 1981,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "星座",
+    "密室",
+    "手记"
+  ],
+  "intro": "画家把匪夷所思的计划写进手记，随后死在反锁的画室。四十多年后，御手洗洁和石冈试着重新排列旧案的碎片。",
+  "keys": "御手洗洁 星座 画家 阿索德",
+  "scenes": [
+    {
+      "place": "scene-6-画家密室",
+      "role": "画家工作室，书名不足以确认城市",
+      "grade": "出版方",
+      "source": "P6",
+      "locator": "room locked from the inside"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "东京",
+    "wikidata": "Q10909686",
+    "openlibrary": ""
+  }
+}

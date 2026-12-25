@@ -1,0 +1,33 @@
+{
+  "id": 68,
+  "title": "帷幕",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1975,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "斯泰尔斯庄园",
+    "推理",
+    "经典"
+  ],
+  "intro": "年老病重的波洛把黑斯廷斯叫回斯泰尔斯庄园。他说房客中藏着一名牵涉数起命案的凶手，却只肯称那人为X。",
+  "keys": "Curtain",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-68-斯泰尔斯庄园",
+      "role": "重返庄园",
+      "grade": "出版方",
+      "source": "v2_AG15b",
+      "locator": "full circle at Styles"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q23240 埃塞克斯郡",
+    "wikidata": "Q731626",
+    "openlibrary": ""
+  }
+}

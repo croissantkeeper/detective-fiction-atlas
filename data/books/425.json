@@ -1,0 +1,32 @@
+{
+  "id": 425,
+  "title": "Last Seen in Havana",
+  "author": "Teresa Dovalpage",
+  "year": 2024,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "古巴",
+  "tags": [
+    "老宅",
+    "母女",
+    "失踪"
+  ],
+  "intro": "一位女子回到哈瓦那，试图修复一座日渐倾颓的老宅。寻找母亲下落的过程，慢慢揭开了家族的另一面。",
+  "keys": "古巴",
+  "scenes": [
+    {
+      "place": "3553478",
+      "role": "老宅修复",
+      "grade": "出版方",
+      "source": "global-last-seen-in-havana",
+      "locator": "heart of Havana"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "哈瓦那",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

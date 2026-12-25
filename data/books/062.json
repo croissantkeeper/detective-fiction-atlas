@@ -1,0 +1,33 @@
+{
+  "id": 62,
+  "title": "美索不达米亚谋杀案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1936,
+  "region": "世界",
+  "continent": "亚洲",
+  "country": "伊拉克",
+  "tags": [
+    "伊拉克沙漠",
+    "推理",
+    "经典"
+  ],
+  "intro": "护士莱瑟兰来到伊拉克的考古营地，照顾考古学家终日惊恐的妻子。恐惧很快成真，而能接近死者房间的只有营地里的人。",
+  "keys": "Murder in Mesopotamia",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-62-伊拉克沙漠",
+      "role": "考古遗址",
+      "grade": "出版方",
+      "source": "v2_AG9",
+      "locator": "ancient site in the Iraqi desert"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q796 伊拉克",
+    "wikidata": "Q642911",
+    "openlibrary": ""
+  }
+}

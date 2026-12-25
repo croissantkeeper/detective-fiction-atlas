@@ -1,0 +1,32 @@
+{
+  "id": 409,
+  "title": "Hotel Brasil",
+  "author": "Frei Betto",
+  "year": 1999,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "旅馆",
+    "群像",
+    "密闭空间"
+  ],
+  "intro": "里约的一家家庭旅馆突发命案。住客们各有一段不愿透露的过去，走廊两侧的房门背后藏着什么？",
+  "keys": "巴西",
+  "scenes": [
+    {
+      "place": "3451190",
+      "role": "家庭旅馆",
+      "grade": "出版方",
+      "source": "global-hotel-brasil",
+      "locator": "Rio de Janeiro family hotel"
+    }
+  ],
+  "meta": {
+    "batch": "七洲扩充",
+    "review": "已核出处中的场景",
+    "hint": "里约热内卢",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

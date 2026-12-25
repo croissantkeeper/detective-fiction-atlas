@@ -1,0 +1,32 @@
+{
+  "id": 73,
+  "title": "西塔福特之谜",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1931,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "",
+  "tags": [
+    "达特穆尔",
+    "推理",
+    "经典"
+  ],
+  "intro": "大雪封路，达特穆尔的一场降灵游戏拼出了特里维廉上校被害的消息。友人步行六英里赶去，发现他真的死了。",
+  "keys": "The Sittaford Mystery",
+  "scenes": [
+    {
+      "place": "scene-73-达特穆尔",
+      "role": "荒原上的住宅",
+      "grade": "出版方",
+      "source": "v2_AG20",
+      "locator": "middle of Dartmoor"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "已核场景，译名仅供检索",
+    "hint": "Q23156 德文郡",
+    "wikidata": "Q571244",
+    "openlibrary": ""
+  }
+}

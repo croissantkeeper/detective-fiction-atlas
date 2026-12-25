@@ -1,0 +1,32 @@
+{
+  "id": 18,
+  "title": "坏小孩",
+  "author": "紫金陈",
+  "year": 2014,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "童年",
+    "相机",
+    "心理"
+  ],
+  "intro": "三个孩子上山玩耍时，意外拍到一段危险的画面。如何处置这段录像，成了他们要一起作出的第一个决定。",
+  "keys": "朱朝阳 相机 山顶 隐秘的角落 原著",
+  "scenes": [
+    {
+      "place": "18-偏远山地",
+      "role": "简介没有支持城市定位",
+      "grade": "出版方",
+      "source": "P18",
+      "locator": "remote mountain"
+    }
+  ],
+  "meta": {
+    "batch": "原书库",
+    "review": "作品候选",
+    "hint": "宁城（虚构）",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}
