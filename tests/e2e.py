@@ -46,7 +46,8 @@ def check_search(t):
     t.locator('.search').click()
     detectives = lambda name: sum(b.get('detective') == name for b in BOOKS)
     cases = {'波洛': detectives('波洛'), 'Poirot': detectives('波洛'), '马普尔': detectives('马普尔小姐'),
-             '柯南道尔': sum('柯南' in b['author'] for b in BOOKS), '不存在的书': 0}
+             '柯南道尔': sum('柯南' in b['author'] for b in BOOKS), '不存在的书': 0,
+             'Orient Express': 1, 'Gaston Leroux': 1}
     for query, least in cases.items():
         t.locator('.field').fill(query)
         t.wait_for_timeout(80)
@@ -62,6 +63,23 @@ def check_search(t):
     assert '嫌疑人X' in t.locator('section h1').inner_text()
     t.keyboard.press('Escape')
     t.keyboard.press('Escape')
+
+
+def check_english(t):
+    # 外国作品带英文书名和作者名；标题字体已打进网页；手机上卡片不显示作者英文
+    t.locator('.search').click()
+    t.locator('.field').fill('Orient Express')
+    row = t.locator('.result', has_text='东方快车谋杀案')
+    assert row.locator('.en').inner_text() == 'Murder on the Orient Express'
+    row.click()
+    assert t.locator('section h1 .en').inner_text() == 'Murder on the Orient Express'
+    assert 'Agatha Christie' in t.locator('section').inner_text()
+    t.keyboard.press('Escape')
+    t.locator('.field').fill('')
+    assert t.locator('.chips button', has_text='密室').first.locator('.en').inner_text() == 'Locked Room'
+    t.keyboard.press('Escape')
+    assert t.evaluate("document.fonts.load('600 20px Title', '推理').then(f => f.length === 1 && f[0].status === 'loaded')")
+    assert t.locator('nav .en').count() == 5
 
 
 def total(t):
@@ -124,7 +142,7 @@ def check_backup(t, base):
     books = json.loads(Path(saved).read_text(encoding='utf-8'))['books']
     assert [v.get('note') for v in books.values()] == ['笔记/一'], books
     key = next(iter(books))
-    other = t.context.browser.new_context(viewport={'width': 1400, 'height': 900}).new_page()
+    other = t.context.browser.new_context(viewport={'width': 1400, 'height': 900}, reduced_motion='reduce').new_page()
     other.goto(base)
     open_tab(other, '我的书房')
     pick = other.locator('.file input')
@@ -133,7 +151,7 @@ def check_backup(t, base):
     pick.set_input_files({'name': 'b.json', 'mimeType': 'application/json', 'buffer': Path(saved).read_bytes()})
     other.locator('section .result').wait_for()
     assert other.evaluate('localStorage.mystery') == t.evaluate('localStorage.mystery')
-    third = t.context.browser.new_context(viewport={'width': 1400, 'height': 900}).new_page()
+    third = t.context.browser.new_context(viewport={'width': 1400, 'height': 900}, reduced_motion='reduce').new_page()
     code = ''
     n = int(key)
     while n:
@@ -162,7 +180,12 @@ def check_shelf(t):
     slider = t.locator('.slider')
     assert abs(slider.locator('div').bounding_box()['width'] - slider.bounding_box()['width']) < 2
     t.locator('.dice').click()
-    assert t.locator('article h1').inner_text()
+    # 同一地点有多部作品时，卡片写的是这一部自己的场景
+    for _ in range(12):
+        t.locator('.meta button[title=下一案]').click()
+        b = next(b for b in BOOKS if b['id'] == int(t.locator('aside .meta span').first.inner_text().split()[-1]))
+        shown = t.locator('.place').inner_text()
+        assert any(s['role'].removesuffix('所在城市') in shown for s in b['scenes']), (b['title'], shown)
 
 
 def check_eras(t):
@@ -180,6 +203,30 @@ def check_eras(t):
     t.locator('.slider input').press('End')
 
 
+def check_motion(t):
+    # 其余检查都关掉动画；这里打开，确认转场走完后不留残影，返回列表停在原处
+    t.emulate_media(reduced_motion='no-preference')
+    t.locator('.logo').click()
+    for _ in range(3):
+        t.locator('.meta button[title=下一案]').click()
+    assert t.evaluate('document.getAnimations().length')
+    t.locator('.zoom button').last.click()
+    t.locator('.search').click()
+    t.locator('section').evaluate('s => s.scrollTop = 1500')
+    t.wait_for_timeout(400)
+    was = t.locator('section').evaluate('s => s.scrollTop')
+    t.evaluate("[...document.querySelectorAll('.result')].find(r => r.getBoundingClientRect().top > 200).click()")
+    t.locator('section h1').wait_for()
+    assert t.locator('section').evaluate('s => s.scrollTop') == 0
+    t.keyboard.press('Escape')
+    t.wait_for_timeout(400)
+    assert abs(t.locator('section').evaluate('s => s.scrollTop') - was) < 2
+    t.keyboard.press('Escape')
+    t.wait_for_timeout(900)
+    assert t.locator('.shade, .shot').count() == 0
+    t.emulate_media(reduced_motion='reduce')
+
+
 def main():
     handler = functools.partial(Quiet, directory=str(ROOT / 'dist'))
     server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), handler)
@@ -187,7 +234,7 @@ def main():
     with sync_playwright() as p:
         browser = p.chromium.launch()
         for width, height in [(1400, 900), (1024, 768), (390, 844)]:
-            t = browser.new_context(viewport={'width': width, 'height': height}).new_page()
+            t = browser.new_context(viewport={'width': width, 'height': height}, reduced_motion='reduce').new_page()
             t.set_default_timeout(5000)
             errors = []
             t.on('pageerror', lambda e: errors.append(str(e)))
@@ -195,6 +242,7 @@ def main():
             t.locator('aside h1').wait_for()
             check_continents(t)
             check_search(t)
+            check_english(t)
             check_filters(t)
             check_topics(t)
             if width > 760:
@@ -202,6 +250,7 @@ def main():
                 t.locator('.logo').click()
                 check_backup(t, f'http://127.0.0.1:{server.server_port}/')
             check_eras(t)
+            check_motion(t)
             assert t.evaluate('document.body.scrollWidth') <= width
             assert not errors, errors
             print(f'✓ {width}×{height}')

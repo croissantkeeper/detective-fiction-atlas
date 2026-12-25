@@ -22,7 +22,7 @@ header{gap:26px;border-bottom:1px solid var(--line)}
 .logo small{font-size:12px;font-weight:500;letter-spacing:.3px;margin-left:4px}
 nav{margin:auto;gap:clamp(22px,3vw,55px);height:100%}
 nav button{height:100%;color:var(--muted);letter-spacing:1px;font-size:15px}
-nav .active{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px}
+nav .active{color:var(--ink);font-weight:600;background:linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}
 .search{color:var(--muted);font-size:13px;padding:9px 14px;border-radius:20px;background:var(--soft)}
 kbd{margin-left:16px;font-family:inherit}
 .mobile,output{display:none}
@@ -58,8 +58,6 @@ aside{z-index:3;width:clamp(322px,26vw,360px);left:30px;top:86px;max-height:calc
 .meta{height:54px;font-size:12px;letter-spacing:1.6px;font-variant-numeric:tabular-nums;color:var(--muted)}
 .meta div button{width:30px;height:32px;color:var(--ink)}
 .meta div button:hover{color:var(--accent)}
-article{animation:enter .22s}
-@keyframes enter{from{opacity:.55;transform:translateY(3px)}}
 .art{width:100%;height:auto;display:block;stroke-width:1.45}
 .title{margin:16px 0 5px;gap:6px}
 h1{font-size:26px;letter-spacing:.5px;line-height:1.35;margin:0}
@@ -176,3 +174,24 @@ textarea{font:inherit;color:inherit;display:block;width:100%;margin-top:6px;padd
 .toast .primary{width:auto;padding:0 18px;height:34px;flex:none}.toast>button{flex:none}
 @media(max-width:760px){.tools>.scope{position:absolute;top:calc(100% + 7px);left:0;height:30px;max-width:calc(100% - 110px);padding:0 10px}.tools>.scope svg{display:block}section{padding:0 20px 30px}}
 @media(max-width:1160px){nav{gap:clamp(12px,2vw,30px)}}
+@font-face{font-family:Title;src:url(./title.woff) format("woff");font-weight:100 900;font-display:swap}
+.app{--serif:Title,"Source Han Serif SC","Noto Serif SC","Songti SC",Georgia,serif}
+.logo,h1,h2,h3,.lead,.geo,.result strong,.topic strong,.era-note strong{font-family:var(--serif);font-weight:600}
+.logo small{font-family:system-ui,sans-serif}
+.era-note strong{font-size:16px}section h3{font-size:18px}
+.en{font:italic 400 13px/1.4 Georgia,"Times New Roman",serif;color:var(--muted);letter-spacing:0}
+h1 .en{display:block;font-size:15px;margin-top:3px}
+.result .en,.topic strong .en{display:block;margin-top:3px}.topic h1 .en{font-size:16px}
+.by .en,summary .en,section button:not(.result) span .en,h2 .en{margin-left:7px}
+.chips .en{font-size:12px}.chips .sel .en{color:inherit;opacity:.75}
+nav button>span{display:grid;justify-items:center;line-height:1.25}nav .en{font-size:11px}
+@media(max-width:760px){.by .en{display:none}article h1{min-width:0}article h1 .en{font-size:12px;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+header{position:relative}
+.ridge{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;stroke:none;fill:var(--ink);fill-opacity:.03}
+.ridge circle{fill:var(--accent);fill-opacity:.28}
+.ridge .edge{fill:none;stroke:var(--ink);stroke-opacity:.13;stroke-width:1;stroke-linejoin:round;stroke-linecap:round}
+nav button>svg{width:17px;height:17px}
+.filters summary svg{width:16px;height:16px;margin:0 7px 0 4px;vertical-align:-3px;color:var(--muted)}
+.result>span{flex:1}
+@media(max-width:900px){nav button>svg,.ridge circle{display:none}}
+.shot{position:absolute;inset:0;pointer-events:none}.shade{overflow:hidden}

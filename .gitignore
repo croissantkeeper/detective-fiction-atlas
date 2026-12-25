@@ -4,4 +4,5 @@ dist/
 exports/
 src/books.json
 src/topics.json
+src/title.woff
 __pycache__/

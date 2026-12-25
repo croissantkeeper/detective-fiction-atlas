@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "data": "python3 scripts/data.py build || python scripts/data.py build",
+    "data": "(python3 scripts/data.py build && python3 scripts/font.py) || (python scripts/data.py build && python scripts/font.py)",
     "predev": "npm run data",
     "dev": "vite",
     "prebuild": "npm run data",

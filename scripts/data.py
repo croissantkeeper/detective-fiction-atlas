@@ -21,7 +21,11 @@ MAPPED = {'原著', '出版方'}  # 默认上图的来源等级
 YEARS = (1820, 2025)  # 与 src/main.jsx 的年代滑块一致
 TYPES = {'id': int, 'title': str, 'author': str, 'year': int, 'region': str, 'continent': str,
          'country': str, 'tags': list, 'intro': str, 'keys': str, 'scenes': list, 'meta': dict}
-OPTIONAL = {'detective', 'editions'}
+OPTIONAL = {'detective', 'editions', 'en'}  # en 是通行英文书名
+
+
+def latin(s):
+    return isinstance(s, str) and s == s.strip() != '' and not any('\u3000' <= c <= '\u9fff' for c in s)
 
 
 def unique(pairs):
@@ -43,7 +47,7 @@ def load():
             errors.append(f'{path.relative_to(ROOT).as_posix()}：{e}')
             return {}
 
-    places, sources, aliases = (read(DATA / f'{n}.json') for n in ('places', 'sources', 'aliases'))
+    places, sources, aliases, names = (read(DATA / f'{n}.json') for n in ('places', 'sources', 'aliases', 'names'))
     for path in sorted(DATA.glob('books/*.json')):
         b = read(path)
         if b:
@@ -85,6 +89,8 @@ def load():
             errors += [f'topics/{path.name}：{e}' for e in check_topic(t, path.stem, ids)]
     authors = {b.get('author') for b in books}
     errors += [f'aliases.json：没有作家“{a}”' for a in aliases.get('authors', {}) if a not in authors]
+    errors += [f'names.json：没有作家“{a}”' for a in names if a not in authors]
+    errors += [f'names.json：{a} 的西文名不对' for a, v in names.items() if not latin(v)]
     if errors:
         print('\n'.join('✗ ' + e for e in errors), file=sys.stderr)
         sys.exit(f'共 {len(errors)} 处问题，未生成任何文件')
@@ -92,7 +98,7 @@ def load():
 
 
 def check_topic(t, stem, ids):
-    kinds = {'id': str, 'title': str, 'lead': str, 'year': int, 'region': str, 'cover': str, 'order': int,
+    kinds = {'id': str, 'title': str, 'en': str, 'lead': str, 'year': int, 'region': str, 'cover': str, 'order': int,
              'text': list, 'scenes': list, 'books': list}
     bad = [f'{k} 缺失或类型不对' for k, v in kinds.items() if type(t.get(k)) is not v]
     bad += [f'未知字段 {k}' for k in t if k not in kinds]
@@ -104,6 +110,8 @@ def check_topic(t, stem, ids):
         bad.append('year 或 region 不在允许范围内')
     if not t['text'] or not t['scenes'] or not t['books']:
         bad.append('text、scenes、books 都不能为空')
+    if not latin(t['en']):
+        bad.append('en 应为英文标题')
     seen = set()
     for x in t['books']:
         if x.get('id') not in ids:
@@ -140,6 +148,8 @@ def check_book(b, stem, places, sources, aliases):
         bad.append('至少需要一个标签和一个场景')
     if 'detective' in b and b['detective'] not in aliases.get('detectives', {}):
         bad.append(f'aliases.json 里没有侦探“{b["detective"]}”')
+    if 'en' in b and (not latin(b['en']) or b['en'] == b['title']):
+        bad.append('en 应为与 title 不同的英文书名')
     seen = set()
     for s in b['scenes']:
         key = (s.get('place'), s.get('source'))
@@ -192,8 +202,8 @@ def build(books, places, sources, topics):
     write_json(ROOT / 'src/books.json', web, separators=(',', ':'))
     write_json(ROOT / 'src/topics.json', topics, separators=(',', ':'))
     write_json(OUT / '七洲地图.geojson', {'type': 'FeatureCollection', 'features': points})
-    write_csv(OUT / '全部书目.csv', ['编号', '作品', '作家', '参考年', '大洲', '国家或地区', '批次', '场景', '进入主图', '简介'],
-              [[b['id'], b['title'], b['author'], b['year'], b['continent'], b['country'], b['meta']['batch'],
+    write_csv(OUT / '全部书目.csv', ['编号', '作品', '英文书名', '作家', '参考年', '大洲', '国家或地区', '批次', '场景', '进入主图', '简介'],
+              [[b['id'], b['title'], b.get('en', ''), b['author'], b['year'], b['continent'], b['country'], b['meta']['batch'],
                 ' / '.join(dict.fromkeys(places[s['place']]['name'] for s in b['scenes'])),
                 '是' if b['id'] in mapped else '否', b['intro']] for b in books])
     write_csv(OUT / '作品与证据.csv', ['编号', '作品', '作家', '参考年', '大洲', '国家或地区', '场景', '定位方式', '说明', '来源等级',
@@ -209,7 +219,7 @@ def write_db(path, books, places, sources):
     db.executescript('''
       CREATE TABLE works(id INTEGER PRIMARY KEY, title TEXT NOT NULL UNIQUE, author TEXT NOT NULL, year INTEGER NOT NULL,
         region TEXT NOT NULL, continent TEXT NOT NULL, country TEXT NOT NULL, tags TEXT NOT NULL, intro TEXT NOT NULL,
-        keys TEXT NOT NULL, detective TEXT, batch TEXT, review TEXT, hint TEXT, wikidata TEXT, openlibrary TEXT);
+        keys TEXT NOT NULL, detective TEXT, batch TEXT, review TEXT, hint TEXT, wikidata TEXT, openlibrary TEXT, en TEXT);
       CREATE TABLE places(id TEXT PRIMARY KEY, name TEXT NOT NULL, kind TEXT NOT NULL, lng REAL, lat REAL, geo TEXT);
       CREATE TABLE sources(id TEXT PRIMARY KEY, url TEXT NOT NULL, status INTEGER, sha256 TEXT, observed TEXT);
       CREATE TABLE evidence(work INTEGER NOT NULL REFERENCES works, place TEXT NOT NULL REFERENCES places,
@@ -221,9 +231,9 @@ def write_db(path, books, places, sources):
         JOIN sources s ON s.id=e.source WHERE p.lng IS NOT NULL AND e.grade IN ('原著','出版方');
     ''')
     meta = ('batch', 'review', 'hint', 'wikidata', 'openlibrary')
-    db.executemany(f'INSERT INTO works VALUES({",".join("?" * 16)})', [
+    db.executemany(f'INSERT INTO works VALUES({",".join("?" * 17)})', [
         (b['id'], b['title'], b['author'], b['year'], b['region'], b['continent'], b['country'], ' '.join(b['tags']),
-         b['intro'], b['keys'], b.get('detective'), *(b['meta'].get(k, '') for k in meta)) for b in books])
+         b['intro'], b['keys'], b.get('detective'), *(b['meta'].get(k, '') for k in meta), b.get('en')) for b in books])
     db.executemany('INSERT INTO places VALUES(?,?,?,?,?,?)', [(k, p['name'], p['kind'], p['lng'], p['lat'], p['geo']) for k, p in places.items()])
     db.executemany('INSERT INTO sources VALUES(?,?,?,?,?)', [(k, s['url'], s.get('status'), s.get('sha256'), s.get('observed')) for k, s in sources.items()])
     db.executemany('INSERT INTO evidence VALUES(?,?,?,?,?,?)', [(b['id'], s['place'], s['source'], s['role'], s['grade'], s['locator']) for b in books for s in b['scenes']])

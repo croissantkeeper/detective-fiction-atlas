@@ -2,6 +2,7 @@ import React,{useState,useRef,useLayoutEffect} from 'react'
 import {Plus,Minus,LocateFixed} from 'lucide-react'
 import data from './geo.json'
 const paths=Object.fromEntries(Object.entries(data).map(([k,v])=>[k,new Path2D(v)]))
+import {glide,calm} from './motion'
 import terrain from './terrain.json'
 import {eraOf,labels,routes,vignettes} from './eras'
 const icons=vignettes.map(([a,b,d,from=0,to=9999])=>({a,b,from,to,d:new Path2D(d)}))
@@ -15,18 +16,21 @@ const alive=(y,from=0,to=9999)=>y>=from&&y<=to
 const presets={全球:[10,-10,372],日本:[137,36,21,14],中国:[107,32,50,33],欧洲:[11,51,72,50],亚洲:[94,29,146,84],非洲:[15,1,78,106],北美洲:[-91,37,112,80],南美洲:[-57,-13,64,74],大洋洲:[163,-13,104,98],南极洲:[-36,-79,110,36]}
 export default function Atlas({points,selected,onPick,focus,region,night,year}){
  const era=eraOf(year)
- const ref=useRef(),drag=useRef({}),layer=useRef({}),[size,resize]=useState([1000,700]),[cam,set]=useState(null)
+ const ref=useRef(),drag=useRef({}),layer=useRef({}),trip=useRef({}),[size,resize]=useState([1000,700]),[cam,set]=useState(null)
  const [w,h]=size,mobile=w<=760,left=mobile?0:Math.max(360,Math.min(w*.3,396)),[cx,cy,span,tall]=presets[region]
  const global=region==='全球'
  const base=[cx,cy,Math.min((w-left)/span,global?(h-155)/198:(h-130)/tall)]
  const ratio=global?Math.min(1.45,(h-155)/(150*base[2])):1.33
  const [lon,lat,s]=cam||base,ox=(w+left)/2-lon*s,oy=h*.5+lat*s*ratio
+ // 接下来这一次视野变化用推镜头；拖动和滚轮跟手，不用
+ const travel=()=>{trip.current.go=performance.now()}
+ const halt=()=>{trip.current.go=0;trip.current.run?.stop()}
  function zoom(f,x=(w+left)/2,y=h/2){
  let ns=Math.min(240,Math.max(Math.min(w/490,base[2]),s*f))
  set([lon+(x-(w+left)/2)*(1/s-1/ns),lat-(y-h/2)*(1/s-1/ns)/ratio,ns])
  }
  useLayoutEffect(()=>{let ro=new ResizeObserver(([e])=>resize([e.contentRect.width,e.contentRect.height]));ro.observe(ref.current);return()=>ro.disconnect()},[])
- useLayoutEffect(()=>{set(focus?[focus.lng,focus.lat,Math.max(12,(w-left)/17)]:null)},[focus,region,w])
+ useLayoutEffect(()=>{travel();set(focus?[focus.lng,focus.lat,Math.max(12,(w-left)/17)]:null)},[focus,region,w])
  let groups=[]
  for(let q of [...points].sort((a,b)=>Number(b.place===selected)-Number(a.place===selected))){
  const p={...q,lng:q.lng+360*Math.round((lon-q.lng)/360)}
@@ -38,6 +42,14 @@ export default function Atlas({points,selected,onPick,focus,region,night,year}){
  }
  useLayoutEffect(()=>{
  const canvas=ref.current,d=Math.min(2,window.devicePixelRatio)
+ const view={ox,oy,sx:s,sy:-s*ratio,w,h},t=trip.current,now=performance.now(),moved=t.view&&['ox','oy','sx','sy'].some(k=>t.view[k]!==view[k])
+ let from
+ if(moved&&now-t.go<80&&t.view.w===w&&t.view.h===h&&!calm()){
+ // 同一次操作里连续换了两次视野时，仍从用户看到的那一帧出发
+ if(t.from&&now-t.at<30){t.run.stop();from=t.from}
+ else{t.run?.stop();const shot=document.createElement('canvas');shot.className='shot';shot.width=canvas.width;shot.height=canvas.height;shot.getContext('2d').drawImage(canvas,0,0);from={shot,view:t.view};t.at=now}
+ t.from=from}
+ t.view=view
  canvas.width=w*d;canvas.height=h*d;const c=canvas.getContext('2d')
  const ink=night?'#a39f97':era.ink,land=night?'#2d2c2a':era.land,sea=night?'#191919':era.sea
  const X=a=>ox+a*s,Y=b=>oy-b*s*ratio
@@ -98,24 +110,26 @@ export default function Atlas({points,selected,onPick,focus,region,night,year}){
  c.save();c.globalAlpha=.72;c.translate(x,y);c.scale(k,k);c.lineWidth=1.1/k;c.stroke(v.d);c.restore()}
  if(year<1870){const x=X(-32),y=Y(-6);c.globalAlpha=.7;c.lineWidth=1;c.beginPath();c.arc(x,y,13,0,7);for(let i=0;i<8;i++){const r=i*Math.PI/4,k=i%2?8:17,e=.32;c.moveTo(x+Math.cos(r-e)*4,y+Math.sin(r-e)*4);c.lineTo(x+Math.cos(r)*k,y+Math.sin(r)*k);c.lineTo(x+Math.cos(r+e)*4,y+Math.sin(r+e)*4)}c.stroke()}
  c.globalAlpha=1
+ if(from)t.run=glide(canvas,from.shot,from.view,view)
  },[w,h,s,ox,oy,night,ratio,year,points.length])
  // 缩放到能同时看见圆点内全部地点
  function fit(items){
+ travel()
  const xs=items.map(q=>q.lng),ys=items.map(q=>q.lat),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys)
  set([(x0+x1)/2,(y0+y1)/2,Math.min(225,Math.max(s*1.5,Math.min((w-left)*.6/Math.max(.01,x1-x0),h*.5/ratio/Math.max(.01,y1-y0))))])
  }
- function down(e){e.currentTarget.setPointerCapture(e.pointerId);drag.current[e.pointerId]=[e.clientX,e.clientY]}
+ function down(e){halt();e.currentTarget.setPointerCapture(e.pointerId);drag.current[e.pointerId]=[e.clientX,e.clientY]}
  function move(e){let old=drag.current[e.pointerId];if(!old)return
  const [x,y]=old,other=Object.values(drag.current).find(a=>a!==old)
  if(other)zoom(Math.hypot(other[0]-e.clientX,other[1]-e.clientY)/Math.max(1,Math.hypot(other[0]-x,other[1]-y)))
  else set([Math.max(-180,Math.min(180,lon-(e.clientX-x)/s)),Math.min(85,Math.max(-90,lat+(e.clientY-y)/s/ratio)),s])
  drag.current[e.pointerId]=[e.clientX,e.clientY]}
- return <div className="atlas" data-era={era.from} style={night?undefined:{'--sea':era.sea}} onWheel={e=>zoom(e.deltaY<0?1.22:.82,e.clientX,e.clientY-ref.current.getBoundingClientRect().top)}>
- <canvas ref={ref} onPointerDown={down} onPointerMove={move} onLostPointerCapture={e=>delete drag.current[e.pointerId]} onDoubleClick={e=>zoom(2,e.clientX,e.nativeEvent.offsetY)}/>
+ return <div className="atlas" data-era={era.from} style={night?undefined:{'--sea':era.sea}} onWheel={e=>{halt();zoom(e.deltaY<0?1.22:.82,e.clientX,e.clientY-ref.current.getBoundingClientRect().top)}}>
+ <canvas ref={ref} onPointerDown={down} onPointerMove={move} onLostPointerCapture={e=>delete drag.current[e.pointerId]} onDoubleClick={e=>{travel();zoom(2,e.clientX,e.nativeEvent.offsetY)}}/>
  {labels.map(([a,b,n,from,to])=>{let x=ox+(a+360*Math.round((lon-a)/360))*s,y=oy-b*s*ratio,big=n.includes(' ');return alive(year,from,to)&&(!mobile||s>3)&&(s>7||big||s>2&&/帝国|大清|民国|苏联|英属|^俄|^中国$/.test(n))&&!groups.some(g=>Math.abs(x-g.x)<53&&Math.abs(y-g.y)<37)&&<span key={n+from} className={'geo '+(big?'big':'')} style={{left:x,top:y}}>{n}</span>})}
  <span className="era">{era.name}</span>
  {groups.map(({x,y,items})=>{let p=items[0],active=p.place===selected,count=new Set(items.flatMap(q=>q.books.map(b=>b.id))).size
  return <button key={p.place} aria-label={items.map(q=>q.place).join('、')+' · '+count+' 部'} className={'pin '+(p.continent==='南极洲'?'voyage ':'')+(active?'chosen':'')} style={{left:x,top:y}} title={items.map(t=>t.place).join('、')} onClick={()=>{onPick(p,items);if(items.length>1)fit(items)}}><span>{count}</span><em>{items.length>1?(!active&&s<5&&items.length>=3?p.continent:p.place+'等'):p.place}</em></button>})}
- <div className="zoom"><button title="放大" onClick={()=>zoom(1.65)}><Plus/></button><button title="缩小" onClick={()=>zoom(.61)}><Minus/></button><button title="复位" onClick={()=>set(null)}><LocateFixed/></button></div>
+ <div className="zoom"><button title="放大" onClick={()=>{travel();zoom(1.65)}}><Plus/></button><button title="缩小" onClick={()=>{travel();zoom(.61)}}><Minus/></button><button title="复位" onClick={()=>{travel();set(null)}}><LocateFixed/></button></div>
  </div>
 }
