@@ -2,9 +2,11 @@
 
 按故事发生地在世界地图上浏览推理小说。单页网站，可离线打开；使用 React、Vite 和 Canvas，没有后端。
 
+**在线使用：<https://croissantkeeper.github.io/detective-fiction-atlas/>**
+
 ## 获取成品
 
-每次推送后，GitHub Actions 会校验数据、构建并测试。在 Actions 里打开最近一次成功的运行，下载 `detective-fiction-atlas`：
+每次推送后，GitHub Actions 会校验数据、构建并测试；main 分支通过后自动发布到上面的网址。需要离线版或数据文件时，在 Actions 里打开最近一次成功的运行，下载 `detective-fiction-atlas`：
 
 - `dist/index.html`：直接打开即可浏览
 - `exports/`：`atlas.sqlite`、`全部书目.csv`、`作品与证据.csv`、`七洲地图.geojson`
