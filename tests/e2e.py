@@ -110,9 +110,9 @@ def check_labels(t):
     assert t.locator('.geo.sea').count() and t.locator('.geo.city').count() >= 3
     assert t.locator('.geo.sea i').count()
     hits = t.evaluate('''() => {
-        const r = [...document.querySelectorAll('.geo')].map(e => e.getBoundingClientRect())
-        return r.flatMap((a, i) => r.slice(i + 1).filter(b => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 6 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 6)).length}''')
-    assert hits == 0, hits
+        const r = [...document.querySelectorAll('.geo')].map(e => Object.assign(e.getBoundingClientRect(), {name: e.textContent}))
+        return r.flatMap((a, i) => r.slice(i + 1).filter(b => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 6 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 6).map(b => a.name + ' × ' + b.name))}''')
+    assert not hits, hits
     names = json.loads((ROOT / 'src/gazetteer.json').read_text(encoding='utf-8'))
     for c in names['cities']:
         assert len(c) == 6 or c[5] <= c[6], c

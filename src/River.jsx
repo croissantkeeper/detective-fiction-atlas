@@ -15,7 +15,7 @@ const water='M'+bank[0]+'L'+line([...years].reverse(),half)+'Z'
 // 河面上几段顺流的水纹
 const ripples=[[1893,1903,-.3],[1922,1937,.3],[1931,1941,-.35],[1957,1968,.1],[1984,1999,-.4],[1991,2008,.35],[2004,2019,-.05]]
  .map(([a,b,k])=>'M'+line(years.slice(a-from,b-from+1),i=>half(i)*k)).join('')
-const Stream=props=><svg className="river" viewBox={`0 0 1000 ${H}`} preserveAspectRatio="none" aria-hidden="true" {...props}><path className="water" d={water}/><path className="edge" d={'M'+bank[0]+'M'+bank[1]}/><path className="ripple" d={ripples}/></svg>
+const Stream=props=><svg className="stream" viewBox={`0 0 1000 ${H}`} preserveAspectRatio="none" aria-hidden="true" {...props}><path className="water" d={water}/><path className="edge" d={'M'+bank[0]+'M'+bank[1]}/><path className="ripple" d={ripples}/></svg>
 export default function River({until}){
  const part=(until-from)/(to-from)*100
  return <><Stream/><div style={{width:part+'%'}}>{part>0&&<Stream style={{width:1e4/part+'%'}}/>}</div></>
