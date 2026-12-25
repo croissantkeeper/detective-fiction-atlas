@@ -471,5 +471,6 @@
 "scene-945-封闭校园": {"name": "封闭校园", "kind": "虚构学校", "lng": null, "lat": null, "geo": ""},
 "scene-946-花提港": {"name": "花提港", "kind": "虚构城市", "lng": null, "lat": null, "geo": ""},
 "scene-947-易理希的窗边": {"name": "易理希的窗边", "kind": "虚构建筑", "lng": null, "lat": null, "geo": ""},
-"scene-948-季警官的辖区": {"name": "季警官的辖区", "kind": "虚构场所", "lng": null, "lat": null, "geo": ""}
+"scene-948-季警官的辖区": {"name": "季警官的辖区", "kind": "虚构场所", "lng": null, "lat": null, "geo": ""},
+"scene-873-伦敦甲骨拍卖会": {"name": "伦敦甲骨拍卖会", "kind": "虚构活动", "lng": null, "lat": null, "geo": ""}
 }
