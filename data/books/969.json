@@ -1,0 +1,33 @@
+{
+  "id": 969,
+  "title": "人偶馆事件",
+  "author": "绫辻行人",
+  "year": 1989,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "建筑",
+    "本格",
+    "匿名信"
+  ],
+  "intro": "飞龙想一搬进父亲留下的老宅，屋里到处是姿态诡异的人偶。匿名信一封接一封，附近也开始有人死去。",
+  "keys": "中村青司 馆系列 飞龙想一",
+  "detective": "岛田洁",
+  "scenes": [
+    {
+      "place": "scene-969-人偶馆",
+      "role": "飞龙想一的祖宅",
+      "grade": "出版方",
+      "source": "zh-db-26771724",
+      "locator": "偶人馆"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 957,
+  "title": "伽利略的苦恼",
+  "author": "东野圭吾",
+  "year": 2008,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "本格",
+    "短篇",
+    "数学家"
+  ],
+  "intro": "汤川学不想再替警方查案，案子却找上了他的恩师。老人瘫痪在床，汤川越往下推算，心里越不安。",
+  "keys": "神探伽利略 物理学家 草薙",
+  "detective": "汤川学",
+  "scenes": [
+    {
+      "place": "scene-957-恩师的宅邸",
+      "role": "短篇中的案发地",
+      "grade": "出版方",
+      "source": "zh-db-27041318",
+      "locator": "汤川学的恩师"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

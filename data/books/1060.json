@@ -1,0 +1,33 @@
+{
+  "id": 1060,
+  "title": "盛夏的方程式",
+  "author": "东野圭吾",
+  "year": 2011,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "海边",
+    "旧案",
+    "少年"
+  ],
+  "intro": "汤川学到日渐萧条的海边小镇工作，结识了来过暑假的小学生恭平。旅馆里一位客人意外身亡，牵出十六年前的事。",
+  "keys": "恭平 绿岩庄 玻璃浦",
+  "detective": "汤川学",
+  "scenes": [
+    {
+      "place": "scene-1060-海边小镇",
+      "role": "旅馆绿岩庄所在",
+      "grade": "出版方",
+      "source": "zh-db-17724327",
+      "locator": "海边小镇"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

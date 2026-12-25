@@ -1,0 +1,33 @@
+{
+  "id": 1062,
+  "title": "沉默的巡游",
+  "author": "东野圭吾",
+  "year": 2018,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "社会派",
+    "小镇",
+    "复仇"
+  ],
+  "intro": "失踪三年的女孩等来的是遇害的消息，嫌疑人却被释放了。镇上的人打算自己动手，计划落空那天，他真的死了。",
+  "keys": "佐织 并木 草薙",
+  "detective": "汤川学",
+  "scenes": [
+    {
+      "place": "scene-1062-佐织的小镇",
+      "role": "巡游与命案之地",
+      "grade": "出版方",
+      "source": "zh-db-34786086",
+      "locator": "我们小镇"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

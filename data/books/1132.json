@@ -1,0 +1,33 @@
+{
+  "id": 1132,
+  "title": "空中飞马",
+  "author": "北村薰",
+  "year": 1989,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "日常",
+    "短篇",
+    "大学"
+  ],
+  "intro": "爱读书的女大学生结识了落语大师圆紫。有人往红茶里拼命加糖，木马一夜不见又回来，他听完便笑着给出答案。",
+  "keys": "落语 文学部",
+  "detective": "春樱亭圆紫",
+  "scenes": [
+    {
+      "place": "scene-1132-红茶馆",
+      "role": "日常之谜发生处",
+      "grade": "出版方",
+      "source": "zh-db-37183417",
+      "locator": "落语大师"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

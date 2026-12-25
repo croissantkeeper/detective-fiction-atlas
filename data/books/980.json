@@ -1,0 +1,33 @@
+{
+  "id": 980,
+  "title": "月光游戏",
+  "author": "有栖川有栖",
+  "year": 1989,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "本格",
+    "暴风雪山庄",
+    "推理社"
+  ],
+  "intro": "推理社的学生上山露营，火山突然喷发，几队游客被困在营地。同伴一个个死去，现场留下一个字母“Y”。",
+  "keys": "英都大学 矢吹山 Y的悲剧",
+  "detective": "江神二郎",
+  "scenes": [
+    {
+      "place": "scene-980-矢吹山",
+      "role": "被火山围困的营地",
+      "grade": "出版方",
+      "source": "zh-db-6731187",
+      "locator": "矢吹山"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

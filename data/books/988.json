@@ -1,0 +1,33 @@
+{
+  "id": 988,
+  "title": "玻璃之锤",
+  "author": "贵志祐介",
+  "year": 2004,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "密室",
+    "本格",
+    "律师"
+  ],
+  "intro": "周日的写字楼十二层，社长死在防弹玻璃围住的办公室里。电梯要密码，楼梯上了锁，摄像头也一直开着。",
+  "keys": "青砥纯子 防盗 密室",
+  "detective": "榎本径",
+  "scenes": [
+    {
+      "place": "scene-988-月桂叶公司",
+      "role": "十二楼的办公室",
+      "grade": "出版方",
+      "source": "zh-db-36462589",
+      "locator": "月桂叶公司"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

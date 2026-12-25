@@ -1,0 +1,33 @@
+{
+  "id": 1012,
+  "title": "亚爱一郎的狼狈",
+  "author": "泡坂妻夫",
+  "year": 1978,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "短篇",
+    "幽默",
+    "本格"
+  ],
+  "intro": "亚爱一郎相貌出众，举止却笨手笨脚。他每到一处几乎都会撞上命案，又常在别人摸不着头脑时先看懂了门道。",
+  "keys": "DL2号机事件 摄影师",
+  "detective": "亚爱一郎",
+  "scenes": [
+    {
+      "place": "scene-1012-DL2号机",
+      "role": "首篇中的飞机",
+      "grade": "出版方",
+      "source": "zh-db-25933913",
+      "locator": "ＤＬ２号机事件"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

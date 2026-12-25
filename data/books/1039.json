@@ -1,0 +1,33 @@
+{
+  "id": 1039,
+  "title": "水晶金字塔",
+  "author": "岛田庄司",
+  "year": 1991,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "密室",
+    "建筑",
+    "本格"
+  ],
+  "intro": "剧组来到玻璃金字塔拍戏，暴风雨中有人看见狗头怪物。金字塔的主人死在离地三十米的密室里，竟是溺水。",
+  "keys": "玲王奈 阿努比斯",
+  "detective": "御手洗洁",
+  "scenes": [
+    {
+      "place": "scene-1039-埃及岛的金字塔",
+      "role": "剧组取景之处",
+      "grade": "出版方",
+      "source": "zh-db-24753871",
+      "locator": "埃及岛上"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

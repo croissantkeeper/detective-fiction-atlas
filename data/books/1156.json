@@ -1,0 +1,32 @@
+{
+  "id": 1156,
+  "title": "为了N",
+  "author": "凑佳苗",
+  "year": 2010,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "情感",
+    "多视角",
+    "都市"
+  ],
+  "intro": "高层公寓里一对夫妇身亡，在场的四个年轻人各说了一套证词。每个人都想保护某个人，那人的名字里都有N。",
+  "keys": "杉下希美 野口夫妇",
+  "scenes": [
+    {
+      "place": "scene-1156-野口夫妇的公寓",
+      "role": "命案现场",
+      "grade": "出版方",
+      "source": "zh-db-37118736",
+      "locator": "野口夫妇"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1123,
+  "title": "解体诸因",
+  "author": "西泽保彦",
+  "year": 1995,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "短篇",
+    "本格",
+    "幽默"
+  ],
+  "intro": "九桩案子，死者全被人拆得七零八落，有的装了六个箱子，有的只在电梯里待了十六秒。匠千晓想弄清凶手何必如此。",
+  "keys": "分尸 安乐椅",
+  "detective": "匠千晓",
+  "scenes": [
+    {
+      "place": "scene-1123-电梯",
+      "role": "短篇中的案发地",
+      "grade": "出版方",
+      "source": "apple-849628794",
+      "locator": "エレベーターで16秒間"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

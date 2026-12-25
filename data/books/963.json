@@ -1,0 +1,33 @@
+{
+  "id": 963,
+  "title": "恶魔吹着笛子来",
+  "author": "横沟正史",
+  "year": 1951,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "本格",
+    "家族",
+    "战后"
+  ],
+  "intro": "子爵留下一支阴森的长笛曲后离世。可家人总说又看见了他，笛声每响一次，老宅里就有人出事。",
+  "keys": "椿英辅 子爵 笛声",
+  "detective": "金田一耕助",
+  "scenes": [
+    {
+      "place": "scene-963-椿家宅邸",
+      "role": "笛声响起之处",
+      "grade": "出版方",
+      "source": "zh-db-11597271",
+      "locator": "椿英辅"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

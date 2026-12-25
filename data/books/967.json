@@ -1,0 +1,33 @@
+{
+  "id": 967,
+  "title": "迷宫馆事件",
+  "author": "绫辻行人",
+  "year": 1988,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "建筑",
+    "本格",
+    "暴风雪山庄"
+  ],
+  "intro": "老作家把四名弟子请进迷宫般的宅邸，遗言要他们各写一篇自己遇害的小说。稿子没写完，人先照着情节死去。",
+  "keys": "中村青司 馆系列 宫垣叶太郎",
+  "detective": "岛田洁",
+  "scenes": [
+    {
+      "place": "scene-967-迷宫馆",
+      "role": "写作比赛的地点",
+      "grade": "出版方",
+      "source": "zh-db-26771720",
+      "locator": "迷宫馆"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1005,
+  "title": "紫丁香庄园",
+  "author": "鲇川哲也",
+  "year": 1958,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "本格",
+    "暴风雪山庄",
+    "大学"
+  ],
+  "intro": "七名艺术学生到山庄度假，附近先死了一个村民，身旁放着黑桃A。随后学生们也一个个倒下，纸牌按顺序出现。",
+  "keys": "扑克牌 黑桃 艺术大学",
+  "detective": "星影龙三",
+  "scenes": [
+    {
+      "place": "scene-1005-紫丁香山庄",
+      "role": "学生度假之处",
+      "grade": "出版方",
+      "source": "zh-db-10549916",
+      "locator": "紫丁香山庄"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

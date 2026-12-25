@@ -1,0 +1,33 @@
+{
+  "id": 1145,
+  "title": "螺丝人",
+  "author": "岛田庄司",
+  "year": 2003,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "失忆",
+    "本格",
+    "奇幻"
+  ],
+  "intro": "艾刚只记得一小段往事，还写过一本有巨大橘子树的童话。御手洗读完说，书里写的每件事都是真的。",
+  "keys": "橘子共和国 艾刚·马卡特",
+  "detective": "御手洗洁",
+  "scenes": [
+    {
+      "place": "scene-1145-橘子共和国",
+      "role": "童话书中的国度",
+      "grade": "出版方",
+      "source": "zh-db-25859250",
+      "locator": "重返橘子共和国"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

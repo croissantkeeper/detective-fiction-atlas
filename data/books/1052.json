@@ -1,0 +1,33 @@
+{
+  "id": 1052,
+  "title": "毕业",
+  "author": "东野圭吾",
+  "year": 1986,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "校园",
+    "大学",
+    "密室"
+  ],
+  "intro": "大四秋天，同窗好友各自为前途奔忙。一天清晨，祥子死在房门紧闭的公寓里，还是学生的加贺和朋友们都不肯信。",
+  "keys": "茶道 祥子 沙都子",
+  "detective": "加贺恭一郎",
+  "scenes": [
+    {
+      "place": "scene-1052-学生公寓",
+      "role": "祥子的住处",
+      "grade": "出版方",
+      "source": "zh-db-30317422",
+      "locator": "房门紧闭的公寓"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

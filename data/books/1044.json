@@ -1,0 +1,33 @@
+{
+  "id": 1044,
+  "title": "为了赖子",
+  "author": "法月纶太郎",
+  "year": 1990,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "本格",
+    "家族",
+    "手记"
+  ],
+  "intro": "父亲在手记里写道，他为女儿报了仇，然后准备自尽。侦探法月读了手记，觉得有几处说不通。",
+  "keys": "西村悠史 赖子",
+  "detective": "法月纶太郎",
+  "scenes": [
+    {
+      "place": "scene-1044-西村家",
+      "role": "手记写成之处",
+      "grade": "出版方",
+      "source": "zh-db-25918962",
+      "locator": "一次是為了賴子"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1038,
+  "title": "黑暗坡食人树",
+  "author": "岛田庄司",
+  "year": 1990,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "本格",
+    "怪谈",
+    "家族"
+  ],
+  "intro": "台风过后，藤并家出了惨事。邻里都说是院中大楠树作祟，因为它吃过人，御手洗却认定背后有一只人手。",
+  "keys": "石冈 玲王奈 楠树",
+  "detective": "御手洗洁",
+  "scenes": [
+    {
+      "place": "scene-1038-藤并家",
+      "role": "大楠树所在的院子",
+      "grade": "出版方",
+      "source": "zh-db-23780809",
+      "locator": "院子里的巨大楠树"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

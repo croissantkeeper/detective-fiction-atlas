@@ -1,0 +1,33 @@
+{
+  "id": 1010,
+  "title": "三色猫探案",
+  "author": "赤川次郎",
+  "year": 1978,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "幽默",
+    "刑警",
+    "校园"
+  ],
+  "intro": "片山刑警见血就晕，又怕女人，偏被派去女子大学查案。死去的教授留下一只三色猫，它似乎总比他先看出线索。",
+  "keys": "片山义太郎 晴美 三毛猫",
+  "detective": "三色猫福尔摩斯",
+  "scenes": [
+    {
+      "place": "scene-1010-女子大学",
+      "role": "片山查案之处",
+      "grade": "出版方",
+      "source": "apple-593420339",
+      "locator": "女子大寮"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 965,
+  "title": "野性的证明",
+  "author": "森村诚一",
+  "year": 1977,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "社会派",
+    "村庄",
+    "旧案"
+  ],
+  "intro": "偏僻的山村一夜之间死了十三个人。警方组成专案组追查数年，钱财没丢，仇怨也查不出，谁也说不清为了什么。",
+  "keys": "风道屯 山村",
+  "scenes": [
+    {
+      "place": "scene-965-风道屯",
+      "role": "惨案发生地",
+      "grade": "出版方",
+      "source": "zh-db-1207338",
+      "locator": "风道屯"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

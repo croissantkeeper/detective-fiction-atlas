@@ -1,0 +1,32 @@
+{
+  "id": 985,
+  "title": "乌鸦的拇指",
+  "author": "道尾秀介",
+  "year": 2008,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "骗局",
+    "都市",
+    "幽默"
+  ],
+  "intro": "被高利贷逼得走投无路的五个人，偶然住到同一屋檐下。他们不想再躲，合伙策划了一场翻身的大计划。",
+  "keys": "武泽 阿铁 骗子",
+  "scenes": [
+    {
+      "place": "scene-985-同住的屋子",
+      "role": "五人落脚处",
+      "grade": "出版方",
+      "source": "zh-db-5423899",
+      "locator": "同一屋檐下"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

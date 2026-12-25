@@ -1,0 +1,33 @@
+{
+  "id": 1119,
+  "title": "可燃物",
+  "author": "米泽穗信",
+  "year": 2023,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "刑警",
+    "短篇",
+    "本格"
+  ],
+  "intro": "群马县警的葛警部不讨人喜欢，但没有人怀疑他的本事。雪山里找不到的凶器，忽然停手的纵火犯，他都要问到底。",
+  "keys": "群马县警",
+  "detective": "葛警部",
+  "scenes": [
+    {
+      "place": "scene-1119-群马县警",
+      "role": "葛警部任职之地",
+      "grade": "出版方",
+      "source": "apple-6804615592",
+      "locator": "群馬県警"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

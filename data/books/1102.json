@@ -1,0 +1,33 @@
+{
+  "id": 1102,
+  "title": "三首塔",
+  "author": "横沟正史",
+  "year": 1955,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "遗产",
+    "连环案",
+    "冒险"
+  ],
+  "intro": "音祢忽然成了巨额遗产的继承人，条件是嫁给一个没见过的人。那人很快遇害，她被一个神秘男子带着四处逃。",
+  "keys": "宫本音祢 高头俊作",
+  "detective": "金田一耕助",
+  "scenes": [
+    {
+      "place": "scene-1102-三首塔",
+      "role": "遗产之谜所系",
+      "grade": "出版方",
+      "source": "zh-db-24861172",
+      "locator": "三首塔"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

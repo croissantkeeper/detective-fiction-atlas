@@ -1,0 +1,33 @@
+{
+  "id": 1028,
+  "title": "哲学家的密室",
+  "author": "笠井洁",
+  "year": 1992,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "密室",
+    "二战",
+    "数学家"
+  ],
+  "intro": "富豪达索家的客人死在完美的密室里，现场留着一把纳粹短剑。矢吹驱往回查，发现集中营里也有过相似的命案。",
+  "keys": "娜迪亚 达索家 集中营",
+  "detective": "矢吹驱",
+  "scenes": [
+    {
+      "place": "scene-1028-达索家",
+      "role": "三重密室所在",
+      "grade": "出版方",
+      "source": "zh-db-35977847",
+      "locator": "达索家"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

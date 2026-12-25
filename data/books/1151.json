@@ -1,0 +1,33 @@
+{
+  "id": 1151,
+  "title": "贵族侦探",
+  "author": "麻耶雄嵩",
+  "year": 2010,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "幽默",
+    "本格",
+    "短篇"
+  ],
+  "intro": "这位侦探从不自己动脑，说推理是粗活，交给三名仆人就行。他只管陪漂亮的当事人喝喝红茶，案子照样破。",
+  "keys": "管家 女仆 司机",
+  "detective": "贵族侦探",
+  "scenes": [
+    {
+      "place": "scene-1151-贵族侦探的茶席",
+      "role": "侦探会客之处",
+      "grade": "出版方",
+      "source": "zh-db-24723002",
+      "locator": "喝喝红茶"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}
