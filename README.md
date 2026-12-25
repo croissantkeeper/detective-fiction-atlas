@@ -49,5 +49,5 @@ pip install playwright && playwright install chromium && python tests/e2e.py
 - 地点通常标在城市或附近城镇，不是精确街址。南极航迹是小说中的虚构船位。
 - 年份可能取自连载或不同语言版本。
 - 想读、已读标记只存在浏览器本地。
-- 底图为 Natural Earth 1:50m；坐标来自 Wikidata 和 GeoNames（CC BY 4.0），选取城市点并翻译。
+- 底图与山脉、沙漠等地貌取自 Natural Earth 1:50m（公有领域）；年代地图的国名与线路为示意，不含历史疆界；坐标来自 Wikidata 和 GeoNames（CC BY 4.0），选取城市点并翻译。
 - 公开上线前，需另行核对版权和地图合规要求。

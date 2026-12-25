@@ -78,6 +78,21 @@ def check_shelf(t):
     assert t.locator('article h1').inner_text()
 
 
+def check_eras(t):
+    t.locator('.logo').click()
+    seen = set()
+    for key, era in [('Home', '1820'), ('End', '1990')]:
+        t.locator('.slider input').press(key)
+        t.locator(f'.atlas[data-era="{era}"]').wait_for()
+        assert t.locator('.era').inner_text()
+        seen.add(t.evaluate("document.querySelector('.atlas canvas').toDataURL()"))
+    assert len(seen) == 2
+    label = t.locator('.slider small', has_text='1930')
+    label.click()
+    t.locator('.atlas[data-era="1930"]').wait_for()
+    t.locator('.slider input').press('End')
+
+
 def main():
     handler = functools.partial(Quiet, directory=str(ROOT / 'dist'))
     server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), handler)
@@ -95,6 +110,7 @@ def main():
             check_search(t)
             if width > 760:
                 check_shelf(t)
+            check_eras(t)
             assert t.evaluate('document.body.scrollWidth') <= width
             assert not errors, errors
             print(f'✓ {width}×{height}')
