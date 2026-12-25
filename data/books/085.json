@@ -21,7 +21,8 @@
       "role": "贝克街住所",
       "grade": "原著",
       "source": "v2_R",
-      "locator": "old quarters in Baker Street · L1006"
+      "locator": "old quarters in Baker Street · L1006",
+      "spot": "baker-street"
     }
   ],
   "meta": {

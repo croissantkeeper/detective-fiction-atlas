@@ -20,7 +20,8 @@
       "role": "哈顿花园",
       "grade": "原著",
       "source": "pg-65553",
-      "locator": "surrounding Hatton Garden"
+      "locator": "surrounding Hatton Garden",
+      "spot": "hatton-garden"
     }
   ],
   "meta": {

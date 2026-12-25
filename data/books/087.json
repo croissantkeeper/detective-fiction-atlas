@@ -21,7 +21,8 @@
       "role": "贝克街住所",
       "grade": "原著",
       "source": "v2_D",
-      "locator": "as bachelors in Baker Street · L6796"
+      "locator": "as bachelors in Baker Street · L6796",
+      "spot": "baker-street"
     }
   ],
   "meta": {

@@ -1,4 +1,5 @@
 // 我的书房：标记与笔记存在浏览器里，可导出成文件，也可用链接带到别的设备。
+import {tr} from './lang'
 const KEY='mystery',VIEW='mysteryView'
 const json=k=>{try{return JSON.parse(localStorage[k]||'{}')||{}}catch{return {}}}
 // 只留认得的作品和字段，外来的文件与链接都先过这一道
@@ -24,7 +25,7 @@ export const view=()=>json(VIEW)
 export const keepView=v=>{try{localStorage[VIEW]=JSON.stringify(v)}catch{}}
 export function save(store){
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'推理小说地图',saved:new Date().toISOString().slice(0,10),books:store},null,1)],{type:'application/json'}))
- a.download='我的推理书房.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ a.download=tr('我的推理书房.json','my-mystery-study.json');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
 }
 const pack=(store,k)=>Object.keys(store).filter(i=>store[i][k]).map(i=>(+i).toString(36)).join('.')
 // 书单放在 # 之后，不会发给服务器；笔记不写进链接

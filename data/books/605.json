@@ -19,7 +19,8 @@
       "role": "省线新宿至涩谷段",
       "grade": "原著",
       "source": "aozora-1235_16951",
-      "locator": "省線電車が新宿"
+      "locator": "省線電車が新宿",
+      "spot": "shinjuku"
     }
   ],
   "meta": {

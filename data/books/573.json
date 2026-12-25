@@ -20,7 +20,8 @@
       "role": "诺福克街的茶室",
       "grade": "原著",
       "source": "pg-10556",
-      "locator": "the Norfolk Street branch"
+      "locator": "the Norfolk Street branch",
+      "spot": "norfolk-street"
     }
   ],
   "meta": {

@@ -21,7 +21,8 @@
       "role": "贝克街住所",
       "grade": "原著",
       "source": "v2_D",
-      "locator": "sharing rooms with Holmes · L8845"
+      "locator": "sharing rooms with Holmes · L8845",
+      "spot": "baker-street"
     }
   ],
   "meta": {

@@ -230,3 +230,23 @@ footer button:first-child>span{justify-items:start}footer strong{align-self:flex
 .era i{display:block;font:italic 400 13px/1.35 Georgia,"Times New Roman",serif;letter-spacing:0;margin-right:2px;color:var(--muted)}
 section h3 .en{margin-left:8px}
 @media(max-width:760px){.tools .en,.dice .en{font-size:9.5px}.tools div button,.continents{height:36px}.tools>button{height:42px}.dice{height:42px}.era{top:64px}.era i{font-size:11px}.tools>.scope{height:30px}}
+.leave{position:absolute;z-index:3;bottom:17px;left:calc(max(360px,min(30%,396px)) + 14px);display:flex;gap:8px}
+.leave button,.street{gap:5px;padding:7px 13px;font-size:13px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
+.leave svg,.street svg{width:15px;height:15px}
+.street{margin-top:10px}.street svg{color:var(--accent)}
+.osm{align-self:center;font-size:10.5px;color:var(--muted);text-decoration:none;text-shadow:0 0 3px var(--paper),0 0 3px var(--paper)}
+.geo.park{color:#5b7355;font-size:12px}.geo.park i{color:inherit}.night .geo.park{color:#9db696}
+@media(max-width:760px){.leave{left:10px;top:64px;bottom:auto;flex-direction:column;align-items:flex-start;gap:6px}.leave button{padding:4px 9px;font-size:12px}.osm{align-self:flex-start}.street{position:absolute;right:76px;top:-34px;margin:0;padding:4px 9px;font-size:12px}.street .en{display:none}}
+.lang{font-size:13px;font-weight:600;min-width:30px;height:30px}
+.language{width:min(380px,calc(100% - 32px));text-align:center}.language h2 i{display:block;font:italic 400 15px/1.5 Georgia,serif;color:var(--muted)}
+.language div div{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0 6px}.language button{height:52px;border:1px solid var(--line);border-radius:10px;font-size:17px}.language button:hover{border-color:var(--accent)}
+.quiet:not(:hover,:focus-visible) em{display:none}
+.street{margin-bottom:12px}
+/* 英文版：词长，收紧字距和间隔，简介多给几行 */
+[lang=en] nav button,[lang=en] .search span,[lang=en] footer button{white-space:nowrap;letter-spacing:.2px}
+[lang=en] nav{gap:clamp(10px,1.7vw,28px)}[lang=en] .era{letter-spacing:.5px}
+[lang=en] article>p{-webkit-line-clamp:7}
+@media(max-width:1320px){[lang=en] .search span,[lang=en] kbd{display:none}[lang=en] .search{padding:8px}}
+@media(max-width:760px){header{gap:8px}[lang=en] .logo{font-size:15.5px;letter-spacing:.2px}[lang=en] .tools button,[lang=en] .continents{font-size:11.5px;letter-spacing:0}[lang=en] .era{max-width:190px}}
+@media(max-width:760px){aside:has(.meta span button) .street{font-size:0;gap:0;padding:6px 9px}}
+@media(max-height:815px){[lang=en] article>p{-webkit-line-clamp:4}[lang=en] article h1{font-size:21px}}

@@ -21,7 +21,8 @@
       "role": "巴特西的公寓",
       "grade": "原著",
       "source": "pg-58820",
-      "locator": "he lives in Battersea"
+      "locator": "he lives in Battersea",
+      "spot": "battersea"
     }
   ],
   "meta": {

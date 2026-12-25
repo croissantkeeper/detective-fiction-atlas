@@ -12,6 +12,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / 'data'
 BASE, OUT = ROOT / 'fonts/TitleSerif-600.woff', ROOT / 'src/title.woff'
 
 
@@ -20,6 +21,9 @@ def used():
     for b in json.loads((ROOT / 'src/books.json').read_text(encoding='utf-8')):
         text += b['title'] + b.get('en', '') + b['author'] + b['country']
     text += (ROOT / 'src/topics.json').read_text(encoding='utf-8')
+    # 英文版只用得到其中的西文字母
+    latin = (ROOT / 'src/english.json').read_text(encoding='utf-8') + (DATA / 'names.json').read_text(encoding='utf-8')
+    text += ''.join(c for c in latin if c < '\u3000')
     # 地图上的海、山、河用衬线，城市用系统字体
     text += ''.join(n[2] for n in json.loads((ROOT / 'src/gazetteer.json').read_text(encoding='utf-8'))['nature'])
     return {c for c in text if c > ' '} | set(map(chr, range(32, 127)))

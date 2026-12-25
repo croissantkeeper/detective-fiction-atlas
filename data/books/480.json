@@ -19,7 +19,8 @@
       "role": "蒙马特尔",
       "grade": "出版方",
       "source": "soho-murder-in-montmartre",
-      "locator": "Parisian P.I."
+      "locator": "Parisian P.I.",
+      "spot": "montmartre"
     }
   ],
   "meta": {

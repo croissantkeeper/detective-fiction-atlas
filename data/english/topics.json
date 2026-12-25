@@ -1,0 +1,173 @@
+{
+ "railway": {
+  "lead": "One timetable, a gap of a few minutes: room enough to hide a murder.",
+  "text": [
+   "A train shuts strangers in one carriage, then delivers each of them on time. Sleeping berth, dining car and platform can all become the scene, and the timetable is the hardest testimony to break.",
+   "From the luxury sleepers of the Riviera to the night trains of Tokyo, every detective on this line has to be good at reading the clock."
+  ],
+  "scenes": [
+   [
+    "Tokyo Station, four minutes",
+    "“Points and Lines” was serialised from 1957 in the travel magazine Tabi. The bullet train had not opened, flying was uncommon, and long journeys meant an express. Only for four minutes each evening could platform 15 at Tokyo Station be seen across the tracks from platform 13.",
+    "Japanese Wikipedia, “Points and Lines”"
+   ],
+   [
+    "The night express Asakaze",
+    "In November 1956 Japanese National Railways launched the Asakaze, a night express from Tokyo to Hakata. It was the first of its kind in post-war Japan, and was later seen as the forerunner of the “Blue Trains”.",
+    "Japanese Wikipedia, “Asakaze”"
+   ],
+   [
+    "The Blue Train to the Riviera",
+    "From late 1922, sleeping cars in dark blue and gold ran from Calais to the south coast of France. They were busiest from November to April, when the wealthy took them to escape the English winter.",
+    "Wikipedia, “Le Train Bleu”"
+   ]
+  ],
+  "notes": {
+   "4": "A man and a woman board a train side by side. Days later they are dead on a Kyushu shore, and a detective crosses Japan by timetable.",
+   "507": "Jewels, old love and lies, all packed into one luxury sleeper.",
+   "35": "Europe’s most famous train stops in the worst possible place.",
+   "584": "He swapped one berth for another, and a lawyer went from passenger to suspect.",
+   "551": "A body lies beside the line, with no ticket in its pocket.",
+   "605": "No gunshot, no one saw the killer, and the train pulls in on time.",
+   "601": "The engine always meets with an accident at the same spot, and each time someone sends a wreath.",
+   "610": "Several people take separate night trains to Kyoto. Which of them had time to kill?",
+   "890": "A night train heads south from Taipei, and two members of a supporters’ club die the same night.",
+   "656": "A night train in the high Andes. It has yet to reach the coast, and everyone aboard is waiting for one man to die.",
+   "712": "An impostor boards the special train. The real Fandorin must first prove who he is.",
+   "1000": "The night train north from Tokyo carries seven old schoolmates going home.",
+   "1143": "A shutter needs only a sixtieth of a second, but the person in the photograph was already dead.",
+   "1040": "One phone call, one closing carriage door, and his ex-wife is gone north on the night train.",
+   "1004": "There is a body in the trunk at Shiodome Station. The sender is the detective’s old schoolmate."
+  }
+ },
+ "shanghai": {
+  "lead": "Alleyways, villas and foreign concessions: this is where the Chinese detective began.",
+  "text": [
+   "Huo Sang lived in Shanghai, and Lu Ping prowled there too. One believed in science and evidence; the other wore a red tie and stole only from crooked merchants. Readers loved them both.",
+   "They chased each other through the same city, and later writers have kept going back, setting new cases in the old streets."
+  ],
+  "scenes": [
+   [
+    "One city, three jurisdictions",
+    "In 1863 the British and American settlements merged under the Shanghai Municipal Council, while the French Concession kept its own council and police. With the Chinese-run districts, one city had several sets of authorities, leaving gentleman thieves and detectives room to manoeuvre. The concessions were returned in 1943.",
+    "Chinese Wikipedia, “Shanghai International Settlement”"
+   ],
+   [
+    "Shikumen lanes",
+    "War drove people from Jiangsu and Zhejiang into the concessions, and rows of stone-gated shikumen houses went up. Homes stood wall to wall on narrow lanes, and the neighbours often knew who had come and gone before the detective did.",
+    "Chinese Wikipedia, “Shikumen”"
+   ],
+   [
+    "The booksellers of Fourth Avenue",
+    "Fuzhou Road was popularly called Fourth Avenue. By the early 1930s Zhonghua, Dadong, World and other publishers had gathered here, making it the centre of Chinese publishing. Detective fiction reached ordinary homes along with their books and magazines.",
+    "Chinese Wikipedia, “Fuzhou Road”"
+   ],
+   [
+    "A misprint creates Huo Sang",
+    "In 1914 Cheng Xiaoqing sent a story to the supplement of Xinwen Bao. His hero was called Huo Sen, but the typesetter set Huo Sang. Cheng let the error stand and went on to write dozens more.",
+    "Chinese Wikipedia, “Cheng Xiaoqing”"
+   ]
+  ],
+  "notes": {
+   "817": "The casebook of detective Huo Sang and his assistant Bao Lang, the first home-grown pair Chinese readers took to heart.",
+   "818": "Gentleman thief and police are both looking for someone as the lights of Shanghai come on.",
+   "819": "Paper figures, a strange house, a door number: it all looks like haunting. Lu Ping does not believe a word.",
+   "822": "Great detective and phantom thief trade blows across the magazines, round after round.",
+   "820": "A scholar who carries no gun, and works with his eyes and his patience.",
+   "821": "All the airs of a master detective, and he bungles every case.",
+   "823": "Husband and wife start on a case over dinner.",
+   "825": "More than a dozen writers pass a mystery along, each having to rescue the one before.",
+   "826": "Even Sherlock Holmes cannot help looking foolish once he reaches China.",
+   "841": "An acrobatic troupe, locked rooms and a Chinese inspector: a writer of today returns to old Shanghai.",
+   "842": "A bronze vessel of the Spring and Autumn period attracts a gentleman thief, and trouble."
+  }
+ },
+ "showa": {
+  "lead": "What brought the killer to this point? The answer is often written in the times.",
+  "text": [
+   "In the late 1950s Seicho Matsumoto took the detective story out of its strange houses and set it down in stations, offices, banks and small towns. The killers were no longer freaks, but mostly ordinary people afraid of losing the life they had.",
+   "This kind of book came to be called the “social school”. The writing is restrained, and what readers remember is often not the trick but the motive, and the worn soles of a detective’s shoes."
+  ],
+  "scenes": [
+   [
+    "Twenty years of getting rich",
+    "From about 1955 to 1973 Japan’s economy grew by around ten per cent a year, the “high-growth era”. Factories and cities were short of hands, and young people came in from the country in droves. The gap between an old life and a new identity became the start of many stories.",
+    "Japanese Wikipedia, “High economic growth”"
+   ],
+   [
+    "The name “social school”",
+    "From around 1960 critics used the term “social school” for novels like these: the case should be close to real life, and the book should show the social conditions behind it as well as solve it.",
+    "Japanese Wikipedia, “Social school mystery”"
+   ],
+   [
+    "The Kamata marshalling yard",
+    "“Inspector Imanishi Investigates” ran in the evening Yomiuri Shimbun from May 1960 to the following April. The murder that opens it takes place in the railway yard at Kamata, Tokyo. Dialect is an important clue, and local people were asked to check the dialogue.",
+    "Japanese Wikipedia, “Inspector Imanishi Investigates”"
+   ]
+  ],
+  "notes": {
+   "949": "A week after the wedding her husband leaves for Hokuriku and does not return. She finds she never knew him.",
+   "5": "One half-heard phrase of dialect sends a detective from Tokyo to the far end of Japan.",
+   "4": "As an inquiry into official corruption reaches its crucial point, two people are found dead by the sea.",
+   "950": "One bill swindles a company of thirty million yen. A junior clerk takes up the chase for his dead superior.",
+   "951": "A sister with no money for a lawyer remembers the door that closed on her.",
+   "952": "In an old temple she sees familiar handwriting. The man who wrote it is said to have died in the war.",
+   "953": "An inn maid wants another kind of life, and someone offers her the chance and the price.",
+   "1087": "A bank clerk’s notebook opens the door to the nights of Ginza.",
+   "1086": "The hospital director has fine manners and terrible accounts.",
+   "1093": "A real bank poisoning. The more Seicho looks into it, the less it adds up.",
+   "1094": "Not fiction, but one unexplained affair after another from the Occupation years.",
+   "1092": "Not a mystery, but a way into Seicho: a man spends ten years verifying one small thing.",
+   "964": "The lift doors open on a young man with a knife in his chest. The clue is an old book of poems.",
+   "1147": "Another way of writing the same years: ingenious plotting, and characters who still break your heart.",
+   "1149": "A reporter follows half a word to a story, and at the end does not know whether to print it.",
+   "971": "An echo from the 1990s. When a fiancée vanishes, even her name turns out to be borrowed."
+  }
+ },
+ "snowbound": {
+  "lead": "The road is cut, the phone is dead, and the killer is one of the people in this room.",
+  "text": [
+   "People gather in one place; snow, sea or a landslide cuts off the way out; then comes the murder. The police cannot get in, the killer cannot get out, and the guests can only question one another. Japanese readers put snowed-in villas and lone islands in the same class, and trains, liners and research stations count too.",
+   "In so small a space, the reader has as many clues as the detective. Everyone is a suspect, and anyone may be next."
+  ],
+  "scenes": [
+   [
+    "The English country house",
+    "In the 1920s and 1930s the gentry’s country house was a favourite stage of English detective fiction, sometimes sealed off by a heavy snowfall. The board game Cluedo borrows the same structure.",
+    "Wikipedia, “Golden Age of Detective Fiction”"
+   ],
+   [
+    "1929: the Orient Express, snowbound",
+    "That winter the Orient Express ran into a blizzard in Turkey and stood still for days. It was one of the inspirations for Christie’s “Murder on the Orient Express”, though her train stops in Yugoslavia.",
+    "Atlas Obscura"
+   ],
+   [
+    "Japan after 1987",
+    "Once the social school took hold, few people wrote impossible crimes in great houses. In 1987 Yukito Ayatsuji made his debut with “The Decagon House Murders”, his publisher coined the label “shin honkaku”, and lone islands and strange houses came back to life.",
+    "Japanese Wikipedia, “Yukito Ayatsuji”"
+   ]
+  ],
+  "notes": {
+   "35": "The snow stops outside the window, the killer inside the carriage. A dozen passengers, and every one of them has a story.",
+   "36": "Ten people, one island, one nursery rhyme. No detective arrives, so readers must look out for themselves.",
+   "7": "The floors slope so much that guests can hardly stand. On Christmas night the snow holds only a trail of puzzles.",
+   "8": "Mystery-club students who call each other by the names of the masters spend a week on an island where people have died.",
+   "14": "A treasure-hunting holiday runs into murder, and a few students must reason their way through until the boat comes.",
+   "29": "The floor plan of the mansion is the puzzle. Once inside, note which way every window faces.",
+   "910": "Deep mountains, a clock tower, dolls that walk. Years later they return, and it is snowing again.",
+   "915": "A mystery game opens at a villa in the snow. Before long, someone really is dead.",
+   "911": "What the invitation does not say is that the five guests crossed paths ten years ago.",
+   "402": "No flights in an Antarctic winter. Kate faces months of darkness with people who would rather not talk.",
+   "710": "The luxury liner leaves port with the killer in first class. Fandorin is aboard as well.",
+   "979": "The bridge is down, there is a murder on each bank, and the friends can only look at each other across the river.",
+   "980": "Volcanic ash above the campsite, and at their feet a letter left unfinished.",
+   "1106": "A theatre troupe is stranded in the snow. A Western-style mansion opens its doors, but hardly in welcome.",
+   "968": "A house full of clocks, each keeping its own time. Those inside slowly lose track of the hour.",
+   "1015": "It is not snow that traps them. Don’t ask what it is; just start reading.",
+   "1021": "The water is rising and there are only seven days. They are looking for more than a killer.",
+   "1075": "Robbers with guns hold the door, and the people inside still have to find the killer themselves.",
+   "1007": "The culprit confesses at the start, and the whole family sets about arranging a scene for the police.",
+   "1114": "A job with absurdly high pay. On the first day, everyone is issued a murder weapon."
+  }
+ }
+}

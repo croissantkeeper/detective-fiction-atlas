@@ -19,7 +19,8 @@
       "role": "美丽城",
       "grade": "出版方",
       "source": "soho-murder-in-belleville",
-      "locator": "Leduc investigation set in Paris"
+      "locator": "Leduc investigation set in Paris",
+      "spot": "belleville"
     }
   ],
   "meta": {

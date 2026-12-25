@@ -21,7 +21,8 @@
       "role": "贝克街",
       "grade": "原著",
       "source": "v2_D",
-      "locator": "found myself in Baker Street · L6245"
+      "locator": "found myself in Baker Street · L6245",
+      "spot": "baker-street"
     }
   ],
   "meta": {

@@ -21,7 +21,8 @@
       "role": "贝克街所在城市",
       "grade": "原著",
       "source": "GB2",
-      "locator": "Baker Street · L1820"
+      "locator": "Baker Street · L1820",
+      "spot": "baker-street"
     },
     {
       "place": "33-达特穆尔",

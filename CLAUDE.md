@@ -17,8 +17,16 @@
 - 简介写两句左右，约 45–60 字，交代处境和悬念，不透露凶手、手法或结局。自己概括，不照抄出版方文案。
 - `keys` 只放检索词，不显示在有简介的卡片上。作家译名和侦探别名写进 `data/aliases.json`。
 
-- `en` 是中文书名对应的通行英文书名，要与出处页面或版权页核对，法语、西班牙语等作品也填英译名。日本、中国作品先不填。书名本来就是外文的不用填。作家西文名写进 `data/names.json`。
+- `en` 是中文书名对应的通行英文书名，要与出处页面或版权页核对，法语、西班牙语等作品也填英译名。日本、中国作品只在有正式英译本时填，没有的在 `data/english/books.json` 写暂译 `title`，英文版会注明是暂译。书名本来就是外文的不用填。作家西文名写进 `data/names.json`。
 - 首发年要与作家年表或出处核对，豆瓣页上的年份多是中译本的年份。核对不到的，在 `meta.review` 写“首发年待核”。
+
+## 英文版
+
+- 第一次进来先选语言（`src/Language.jsx`），选择记在 `localStorage.mysteryLang`；`?lang=en` 可直接打开英文版。换语言会重新载入网页。
+- 作品、地点说明、标签、类别、国家、专题的英文在 `data/english/`，地名用 `data/places.json` 的 `en`，作家用 `data/names.json`。**加书、加标签、加专题时要一起写英文**，`data.py check` 会拦下缺译、多余和混入中文的条目。
+- 英文简介约 20–45 个词，只写中文简介里有的内容，同样不剧透。人名用原著或英译本的写法，查不到就换成身份描述。
+- 界面文字用 `src/lang.js` 的 `tr('中文','English')`，数据里的文字走 `src/text.js`。组件里不要直接写只有中文的界面字。
+- 代码里的键（地区、标签、筛选项）始终用中文，只在显示时换成英文。
 
 ## 专题
 
@@ -44,4 +52,5 @@
 - 地图上的名字都走 `Map.jsx` 的 `put()`，它负责避让；国名英文在 `src/eras.js` 的 `english`，圆点地名的英文是 `data/places.json` 的 `en`。
 - 底部时间轴是 `src/River.jsx` 画的河，河面宽窄由各年作品数算出，加书后会自己变。
 - 首次进入的简介在 `src/Welcome.jsx`，看过后记在 `localStorage.mysteryWelcome`。加了新功能要顺手更新它。
+- 城市街区图在 `src/City.jsx`，底图 `src/cities.json` 由 `scripts/city.py` 从 OpenStreetMap 生成，不手改，图上必须留“© OpenStreetMap 贡献者”。街区坐标和出处写在 `data/spots.json`，作品场景用 `spot` 引用；只有原文或出版方写明街区的才加，没写明的不猜。
 - `src/terrain.json` 由 `scripts/terrain.py` 从 Natural Earth 生成，不手改。全景底图先画好再平移，改 `Map.jsx` 的绘制后要试拖一下是否流畅。

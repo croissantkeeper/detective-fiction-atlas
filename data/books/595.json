@@ -1,6 +1,7 @@
 {
   "id": 595,
   "title": "阴兽",
+  "en": "Beast in the Shadows",
   "author": "江户川乱步",
   "year": 1928,
   "region": "日本",
@@ -19,7 +20,8 @@
       "role": "浅草山之宿的宅邸",
       "grade": "原著",
       "source": "aozora-57503_74223",
-      "locator": "浅草山の宿にある彼女の家"
+      "locator": "浅草山の宿にある彼女の家",
+      "spot": "asakusa"
     }
   ],
   "meta": {
