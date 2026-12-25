@@ -1,0 +1,32 @@
+{
+  "id": 795,
+  "title": "解密",
+  "author": "麦家",
+  "year": 2002,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "密码",
+    "天才",
+    "间谍"
+  ],
+  "intro": "数学天才容金珍被带进与世隔绝的701，专门破译最难的密码。设下紫密的人，竟是他昔日的老师和挚友。",
+  "keys": "Mai Jia Decoded 701",
+  "scenes": [
+    {
+      "place": "scene-795-701",
+      "role": "与世隔绝的破译机构",
+      "grade": "出版方",
+      "source": "apple-decoded",
+      "locator": "Unit 701"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

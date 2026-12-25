@@ -1,0 +1,32 @@
+{
+  "id": 649,
+  "title": "废墟的形状",
+  "author": "Juan Gabriel Vásquez",
+  "year": 2015,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "哥伦比亚",
+  "tags": [
+    "阴谋论",
+    "政治",
+    "历史"
+  ],
+  "intro": "有人潜入博物馆，想偷走遇刺政治家的西装。作家由此认识了一个执迷于阴谋的人，被他拖进两桩改变国家的刺杀案。",
+  "keys": "胡安·加夫列尔·巴斯克斯 La forma de las ruinas",
+  "scenes": [
+    {
+      "place": "scene-649-博物馆",
+      "role": "失窃未遂处",
+      "grade": "出版方",
+      "source": "apple-the-shape-of-the-ruins",
+      "locator": "arrested at a museum"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

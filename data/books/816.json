@@ -1,0 +1,39 @@
+{
+  "id": 816,
+  "title": "A Spring Betrayal",
+  "author": "Tom Callaghan",
+  "year": 2016,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "吉尔吉斯斯坦",
+  "tags": [
+    "警探",
+    "边疆",
+    "阴谋"
+  ],
+  "intro": "被发配到边远地区的鲍鲁巴耶夫，在天山脚下挖出几具孩子的遗体，手腕都系着名牌。追查没多久，他自己反遭栽赃。",
+  "keys": "Akyl Borubaev Bishkek Kyrgyzstan Tian Shan",
+  "scenes": [
+    {
+      "place": "1528675",
+      "role": "警探原属的重案组",
+      "grade": "出版方",
+      "source": "zh-kwinter",
+      "locator": "Bishkek Murder Squad"
+    },
+    {
+      "place": "scene-816-天山脚下",
+      "role": "发现遗体处",
+      "grade": "出版方",
+      "source": "zh-kwinter",
+      "locator": "TIAN SHAN MOUNTAINS"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 626,
+  "title": "Sign of the Cross",
+  "author": "Anne Emery",
+  "year": 2006,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "律师",
+    "宗教",
+    "音乐"
+  ],
+  "intro": "哈利法克斯一名年轻女子遇害，身上刻着十字，嫌疑落到唱诗班的神父身上。辩护律师柯林斯发现，委托人对自己有所隐瞒。",
+  "keys": "Monty Collins Halifax Nova Scotia",
+  "scenes": [
+    {
+      "place": "scene-626-律师事务所",
+      "role": "神父与律师交锋处",
+      "grade": "出版方",
+      "source": "apple-sign-of-the-cross",
+      "locator": "Conflict between lawyer and client"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 771,
+  "title": "夜虎",
+  "author": "Yangsze Choo",
+  "year": 2019,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "马来西亚",
+  "tags": [
+    "殖民地",
+    "传说",
+    "双线"
+  ],
+  "intro": "1931年的英属马来亚，小男仆受托去找主人丢失的手指，限期四十九天。舞女恰好捡到了它，而老虎正在镇外吃人。",
+  "keys": "朱洋熹 The Night Tiger Ipoh Malaya",
+  "scenes": [
+    {
+      "place": "scene-771-英属马来亚",
+      "role": "怡保一带",
+      "grade": "出版方",
+      "source": "apple-the-night-tiger",
+      "locator": "colonial Malaysia"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

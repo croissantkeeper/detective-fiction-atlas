@@ -1,0 +1,32 @@
+{
+  "id": 697,
+  "title": "Vertigo",
+  "author": "Ahmed Mourad",
+  "year": 2007,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "埃及",
+  "tags": [
+    "摄影师",
+    "腐败",
+    "惊悚"
+  ],
+  "intro": "开罗酒店的摄影师在酒吧拍下了一场血洗，朋友也死在其中。他把照片交给报社，才发现总编和凶手坐在同一张桌上。",
+  "keys": "فيرتيجو Cairo 开罗",
+  "scenes": [
+    {
+      "place": "360630",
+      "role": "酒吧血案发生地",
+      "grade": "出版方",
+      "source": "apple-vertigo",
+      "locator": "Kairoer Hotel"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

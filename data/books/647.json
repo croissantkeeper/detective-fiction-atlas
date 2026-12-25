@@ -1,0 +1,32 @@
+{
+  "id": 647,
+  "title": "五个街角",
+  "author": "Mario Vargas Llosa",
+  "year": 2016,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "秘鲁",
+  "tags": [
+    "媒体",
+    "勒索",
+    "政治"
+  ],
+  "intro": "九十年代的利马，小报主编拿着一组照片勒索富商。照片登出不久，主编遇害，两对上流夫妇都脱不了干系。",
+  "keys": "巴尔加斯·略萨 Cinco esquinas Lima",
+  "scenes": [
+    {
+      "place": "3936456",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-the-neighborhood",
+      "locator": "two couples from Lima"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

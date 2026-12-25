@@ -1,0 +1,32 @@
+{
+  "id": 675,
+  "title": "特立尼达黑色故事集",
+  "author": "Lisa Allen-Agostini & Jeanne Mason 编",
+  "year": 2008,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "特立尼达和多巴哥",
+  "tags": [
+    "短篇",
+    "黑色小说",
+    "岛屿"
+  ],
+  "intro": "十八位作者写下加勒比岛屿的暗面。游客眼里的阳光海滩，到了夜里另有规矩，狂欢节的面具下也藏着旧账。",
+  "keys": "Trinidad Noir Akashic",
+  "scenes": [
+    {
+      "place": "scene-675-特立尼达岛",
+      "role": "各篇所在地",
+      "grade": "出版方",
+      "source": "apple-trinidad-noir",
+      "locator": "sunny Caribbean island"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 645,
+  "title": "谁是杀人犯",
+  "author": "Mario Vargas Llosa",
+  "year": 1986,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "秘鲁",
+  "tags": [
+    "军营",
+    "警探",
+    "阶层"
+  ],
+  "intro": "秘鲁北部沙漠的空军基地旁，一名会唱歌的年轻士兵惨遭杀害。中尉和利图马没有车也没有靠山，只能搭便车去查案。",
+  "keys": "巴尔加斯·略萨 ¿Quién mató a Palomino Molero? Talara",
+  "scenes": [
+    {
+      "place": "scene-645-空军基地旁的沙漠",
+      "role": "秘鲁北部",
+      "grade": "出版方",
+      "source": "apple-who-killed-palomino-molero",
+      "locator": "an air force base in the northern desert"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

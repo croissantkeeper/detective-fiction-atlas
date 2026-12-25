@@ -1,0 +1,32 @@
+{
+  "id": 815,
+  "title": "A Killing Winter",
+  "author": "Tom Callaghan",
+  "year": 2015,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "吉尔吉斯斯坦",
+  "tags": [
+    "警探",
+    "黑帮",
+    "冬季"
+  ],
+  "intro": "比什凯克的雪地里发现一具遭毁坏的女尸，刚丧妻的刑警鲍鲁巴耶夫接下案子。死者身份揭晓后，黑帮和高官都来找他。",
+  "keys": "Akyl Borubaev Bishkek Kyrgyzstan",
+  "scenes": [
+    {
+      "place": "1528675",
+      "role": "重案组所在城市",
+      "grade": "出版方",
+      "source": "zh-kwinter",
+      "locator": "Bishkek Murder Squad"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 711,
+  "title": "The Death of Achilles",
+  "author": "Boris Akunin",
+  "year": 1998,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "历史",
+    "沙俄",
+    "杀手"
+  ],
+  "intro": "离开六年的凡多林刚回莫斯科，人称阿喀琉斯的名将就死在旅馆。官方说是心脏病，他却在追一名从不失手的杀手。",
+  "keys": "Смерть Ахиллеса 鲍里斯·阿库宁",
+  "detective": "凡多林",
+  "scenes": [
+    {
+      "place": "524901",
+      "role": "将军死去的旅馆",
+      "grade": "出版方",
+      "source": "apple-the-death-of-achilles",
+      "locator": "Fandorin returns to Moscow"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

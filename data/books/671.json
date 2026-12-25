@@ -1,0 +1,32 @@
+{
+  "id": 671,
+  "title": "The Black Minutes",
+  "author": "Martín Solares",
+  "year": 2006,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "墨西哥",
+  "tags": [
+    "旧案",
+    "记者",
+    "腐败"
+  ],
+  "intro": "年轻记者遇害前，正在写七十年代的女学生连环命案。警员卡夫雷拉翻开旧档案，发现当年抓的人可能不对。",
+  "keys": "Los minutos negros Paracuán",
+  "scenes": [
+    {
+      "place": "scene-671-帕拉库安",
+      "role": "海湾石油城",
+      "grade": "出版方",
+      "source": "apple-the-black-minutes",
+      "locator": "several young schoolgirls in Paracuán"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

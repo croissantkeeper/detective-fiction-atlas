@@ -1,0 +1,32 @@
+{
+  "id": 747,
+  "title": "City of Veils",
+  "author": "Zoë Ferraris",
+  "year": 2010,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "沙特阿拉伯",
+  "tags": [
+    "女性",
+    "法医",
+    "电影"
+  ],
+  "intro": "吉达海滩上发现一具面目全非的女尸，她生前在偷偷拍摄纪录片。卡佳要追查，还得先瞒住自己未婚的身份。",
+  "keys": "Katya Hijazi Jeddah 吉达",
+  "scenes": [
+    {
+      "place": "105343",
+      "role": "海滩发现尸体",
+      "grade": "出版方",
+      "source": "apple-city-of-veils",
+      "locator": "on the beach in Jeddah"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

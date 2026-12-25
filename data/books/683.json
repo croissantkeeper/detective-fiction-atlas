@@ -1,0 +1,32 @@
+{
+  "id": 683,
+  "title": "拉各斯黑色故事集",
+  "author": "Chris Abani 编",
+  "year": 2018,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "尼日利亚",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "拉各斯的富人岛与棚户区只隔着一片潟湖。尼日利亚作家们一篇写一个街区，讲骗局、警察和发财梦怎样彼此牵连。",
+  "keys": "Lagos Noir Akashic",
+  "scenes": [
+    {
+      "place": "2332459",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-lagos-noir",
+      "locator": "In Lagos Noir"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 802,
+  "title": "City of Ink",
+  "author": "Elsa Hart",
+  "year": 2018,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "历史",
+    "官衙",
+    "旧案"
+  ],
+  "intro": "李杜回到北京，在衙门里当抄写小吏，为的是查老师当年被处死的缘由。琉璃厂主的妻子遇害，又把他推到了案前。",
+  "keys": "Li Du Beijing 琉璃厂",
+  "scenes": [
+    {
+      "place": "1816670",
+      "role": "官衙与街巷",
+      "grade": "出版方",
+      "source": "apple-city-of-ink",
+      "locator": "teeming streets of Beijing"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

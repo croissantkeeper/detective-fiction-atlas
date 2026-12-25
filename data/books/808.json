@@ -1,0 +1,32 @@
+{
+  "id": 808,
+  "title": "大唐泥犁狱",
+  "author": "陈渐",
+  "year": 2012,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "历史",
+    "寺院",
+    "玄奘"
+  ],
+  "intro": "贞观三年，年轻僧人玄奘带着天竺随从来到霍邑，追查兄长刺杀县令的旧事。山中寺院底下，藏着一座人造的十八层地狱。",
+  "keys": "西游八十一案 霍州 山西",
+  "scenes": [
+    {
+      "place": "scene-808-霍邑",
+      "role": "今山西霍州",
+      "grade": "出版方",
+      "source": "zh-niliyu",
+      "locator": "霍邑（今山西霍县）县衙"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

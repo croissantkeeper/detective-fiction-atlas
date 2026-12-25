@@ -1,0 +1,32 @@
+{
+  "id": 800,
+  "title": "Jade Dragon Mountain",
+  "author": "Elsa Hart",
+  "year": 2015,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "历史",
+    "边城",
+    "茶马古道"
+  ],
+  "intro": "1708年，被流放的藏书官李杜走到滇藏边上的大研城，恰逢皇帝要来观日食。耶稣会教士死在县衙，他得在日食前找出凶手。",
+  "keys": "Li Du Dayan Lijiang 云南 丽江",
+  "scenes": [
+    {
+      "place": "1813253",
+      "role": "大研古城",
+      "grade": "出版方",
+      "source": "apple-jade-dragon-mountain",
+      "locator": "Arriving in Dayan"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

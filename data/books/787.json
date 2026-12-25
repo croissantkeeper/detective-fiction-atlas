@@ -1,0 +1,32 @@
+{
+  "id": 787,
+  "title": "The Seven Moons of Maali Almeida",
+  "author": "Shehan Karunatilaka",
+  "year": 2022,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "斯里兰卡",
+  "tags": [
+    "亡灵",
+    "战争",
+    "摄影师"
+  ],
+  "intro": "1990年的科伦坡，战地摄影师醒来，发现自己已经死了。他有七个月夜去弄清谁杀了他，并把藏起的照片交到朋友手里。",
+  "keys": "谢汉·卡鲁纳蒂拉卡 Colombo 马利·阿尔梅达的七个月亮",
+  "scenes": [
+    {
+      "place": "1248991",
+      "role": "亡灵徘徊的城市",
+      "grade": "出版方",
+      "source": "apple-the-seven-moons-of-maali-almeida",
+      "locator": "Colombo, 1990"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

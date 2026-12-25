@@ -1,0 +1,32 @@
+{
+  "id": 684,
+  "title": "内罗毕黑色故事集",
+  "author": "Peter Kimani 编",
+  "year": 2020,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "肯尼亚",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "十四位作者写内罗毕的水泥丛林，老一辈与新一代作家同台。种族、信仰和腐败，让每个街区都有自己的狩猎规则。",
+  "keys": "Nairobi Noir Akashic",
+  "scenes": [
+    {
+      "place": "184745",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-nairobi-noir",
+      "locator": "capital of Kenya"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

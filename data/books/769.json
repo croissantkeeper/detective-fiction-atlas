@@ -1,0 +1,32 @@
+{
+  "id": 769,
+  "title": "沼泽王的女儿",
+  "author": "Karen Dionne",
+  "year": 2017,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "荒野",
+    "父女",
+    "追捕"
+  ],
+  "intro": "海伦娜出生在密歇根的沼泽木屋，母亲是被父亲掳来的。多年后父亲越狱逃进沼泽，只有他教出来的女儿能找到他。",
+  "keys": "凯伦·迪翁 Michigan Upper Peninsula",
+  "scenes": [
+    {
+      "place": "scene-769-密歇根上半岛的沼泽",
+      "role": "与世隔绝的木屋",
+      "grade": "出版方",
+      "source": "apple-the-marsh-king-s-daughter",
+      "locator": "Michigan's Upper Peninsula"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

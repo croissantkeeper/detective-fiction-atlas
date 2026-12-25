@@ -1,0 +1,32 @@
+{
+  "id": 756,
+  "title": "The Unexpected Inheritance of Inspector Chopra",
+  "author": "Vaseem Khan",
+  "year": 2015,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "印度",
+  "tags": [
+    "退休警探",
+    "大象",
+    "幽默"
+  ],
+  "intro": "乔普拉探长退休这天，一头小象送上门来，还有个溺死的男孩没人肯查。他带着小象穿过孟买的贫民窟和商场去找答案。",
+  "keys": "Baby Ganesh Mumbai",
+  "scenes": [
+    {
+      "place": "1275339",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-the-unexpected-inheritance-of-inspector-chopra",
+      "locator": "the teeming city of Mumbai"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

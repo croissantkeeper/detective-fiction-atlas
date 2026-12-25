@@ -1,0 +1,32 @@
+{
+  "id": 667,
+  "title": "Silver Bullets",
+  "author": "Élmer Mendoza",
+  "year": 2008,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "墨西哥",
+  "tags": [
+    "毒品",
+    "警探",
+    "腐败"
+  ],
+  "intro": "库利亚坎的律师被银子弹射杀，在这座毒品之城不过是又一天。失恋的门迭塔警探接了案，嫌疑人从名流排到黑帮。",
+  "keys": "Balas de plata Culiacán Mendieta",
+  "scenes": [
+    {
+      "place": "4012176",
+      "role": "案发城市",
+      "grade": "出版方",
+      "source": "apple-silver-bullets",
+      "locator": "drug-ridden city of Culiacán"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

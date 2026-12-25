@@ -51,6 +51,11 @@ def check_search(t):
         t.wait_for_timeout(80)
         count = t.locator('.result').count()
         assert count == 0 if least == 0 else count >= least, (query, count, least)
+    # 各地作品配不同的插图
+    t.locator('.field').fill('黑色故事集')
+    t.wait_for_timeout(80)
+    kinds = t.locator('.result .art').evaluate_all('a => new Set(a.map(x => x.dataset.scene)).size')
+    assert kinds >= 10, kinds
     t.locator('.field').fill('数学老师')
     t.locator('.result').first.click()
     assert '嫌疑人X' in t.locator('section h1').inner_text()

@@ -1,0 +1,32 @@
+{
+  "id": 703,
+  "title": "Death in Kenya",
+  "author": "M. M. Kaye",
+  "year": 1958,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "肯尼亚",
+  "tags": [
+    "庄园",
+    "殖民地",
+    "经典"
+  ],
+  "intro": "维多利亚来到肯尼亚大裂谷的姑妈庄园，那里刚死了人。邻里都把账算到叛乱者头上，她却觉得凶手离餐桌很近。",
+  "keys": "Later Than You Think Rift Valley",
+  "scenes": [
+    {
+      "place": "scene-703-弗拉明戈庄园",
+      "role": "大裂谷庄园",
+      "grade": "出版方",
+      "source": "apple-death-in-kenya",
+      "locator": "estate in Kenya's Rift Valley"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

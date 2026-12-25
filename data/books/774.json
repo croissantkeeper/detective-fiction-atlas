@@ -1,0 +1,32 @@
+{
+  "id": 774,
+  "title": "An Autumn Hunting",
+  "author": "Tom Callaghan",
+  "year": 2018,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "吉尔吉斯斯坦",
+  "tags": [
+    "警探",
+    "毒品",
+    "腐败"
+  ],
+  "intro": "吉尔吉斯斯坦刑警鲍鲁巴耶夫查一名吸毒少女之死，刚有眉目就被停职。国家安全部长要毁掉他，他只能投向黑帮一边。",
+  "keys": "Akyl Borubaev Bishkek 比什凯克 Kyrgyzstan",
+  "scenes": [
+    {
+      "place": "scene-774-吉尔吉斯斯坦",
+      "role": "刑警办案地",
+      "grade": "出版方",
+      "source": "apple-erbarmungsloser-herbst",
+      "locator": "der kirgisischen Mordkommission"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

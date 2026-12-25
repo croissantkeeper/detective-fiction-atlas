@@ -1,0 +1,40 @@
+{
+  "id": 710,
+  "title": "Murder on the Leviathan",
+  "author": "Boris Akunin",
+  "year": 1998,
+  "region": "世界",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "轮船",
+    "封闭空间",
+    "珍宝"
+  ],
+  "intro": "巴黎富翁和仆人全家遇害，凶手遗落一枚金鲸徽章，那是豪华客轮的船票。探长登船排查，同船的还有俄国外交官凡多林。",
+  "keys": "Левиафан 鲍里斯·阿库宁",
+  "detective": "凡多林",
+  "scenes": [
+    {
+      "place": "2988507",
+      "role": "格勒内勒街命案",
+      "grade": "出版方",
+      "source": "apple-murder-on-the-leviathan",
+      "locator": "Paris, 1878"
+    },
+    {
+      "place": "scene-710-利维坦号",
+      "role": "驶往东方的客轮",
+      "grade": "出版方",
+      "source": "apple-murder-on-the-leviathan",
+      "locator": "a gigantic steamship"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

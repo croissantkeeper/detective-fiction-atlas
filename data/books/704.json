@@ -1,0 +1,32 @@
+{
+  "id": 704,
+  "title": "Blood Rose",
+  "author": "Margie Orford",
+  "year": 2007,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "纳米比亚",
+  "tags": [
+    "侧写师",
+    "沙漠",
+    "连环案"
+  ],
+  "intro": "纳米比亚沙漠边的鲸湾港，少年的尸体被摆在学校操场上。侧写师克莱尔从开普敦赶来，发现下手的人极有耐心。",
+  "keys": "Clare Hart Walvis Bay 鲸湾港",
+  "scenes": [
+    {
+      "place": "3359638",
+      "role": "案发港口",
+      "grade": "出版方",
+      "source": "apple-blood-rose",
+      "locator": "Walvis Bay is a depressed"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

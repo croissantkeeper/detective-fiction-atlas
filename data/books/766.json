@@ -1,0 +1,32 @@
+{
+  "id": 766,
+  "title": "Death in Breslau",
+  "author": "Marek Krajewski",
+  "year": 1999,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "波兰",
+  "tags": [
+    "历史",
+    "纳粹",
+    "警探"
+  ],
+  "intro": "1933年的布雷斯劳，男爵的女儿死在火车包厢，伤口里爬着蝎子。警官莫克破了案，也得保住自己，不久却发现抓错了人。",
+  "keys": "Eberhard Mock Breslau Wrocław Śmierć w Breslau",
+  "scenes": [
+    {
+      "place": "3081368",
+      "role": "当时的布雷斯劳",
+      "grade": "出版方",
+      "source": "apple-death-in-breslau",
+      "locator": "Breslau"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

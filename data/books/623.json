@@ -1,0 +1,32 @@
+{
+  "id": 623,
+  "title": "White Heat",
+  "author": "M. J. McGrath",
+  "year": 2011,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "北极",
+    "向导",
+    "原住民"
+  ],
+  "intro": "因纽特女向导伊迪带队在埃尔斯米尔岛打猎，一名客人中枪身亡。长老会想当意外了结，另一名客人又消失在冰原上。",
+  "keys": "Edie Kiglatuk Ellesmere Island Arctic 努纳武特",
+  "scenes": [
+    {
+      "place": "scene-623-加拿大北极地区",
+      "role": "伊迪做向导的冰原",
+      "grade": "出版方",
+      "source": "apple-white-heat",
+      "locator": "the best guide in her corner of the Arctic"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

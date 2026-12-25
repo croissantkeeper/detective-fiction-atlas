@@ -1,0 +1,32 @@
+{
+  "id": 639,
+  "title": "The Foreign Girls",
+  "author": "Sergio Olguín",
+  "year": 2013,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "记者",
+    "乡镇",
+    "权贵"
+  ],
+  "intro": "记者贝罗妮卡在阿根廷北部度假，新结识的两位外国姑娘死在一场上流派对之后。她不信当地警察，留下来自己查。",
+  "keys": "Verónica Rosenthal Las extranjeras",
+  "scenes": [
+    {
+      "place": "scene-639-亚坎托德尔瓦列",
+      "role": "北部小镇",
+      "grade": "出版方",
+      "source": "apple-the-foreign-girls",
+      "locator": "Yacanto del Valle, northern Argentina"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

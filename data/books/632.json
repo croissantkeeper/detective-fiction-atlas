@@ -1,0 +1,32 @@
+{
+  "id": 632,
+  "title": "The La Chance Mine Mystery",
+  "author": "Susan Morrow Jones",
+  "year": 1920,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "矿山",
+    "冬季",
+    "古典"
+  ],
+  "intro": "斯特雷顿回到荒野里的金矿，发现矿上多了一位来历不明的姑娘。运金子的路上接连出事，他分不清她是同伙还是猎物。",
+  "keys": "S. Carleton 加拿大 金矿",
+  "scenes": [
+    {
+      "place": "scene-632-拉尚斯金矿",
+      "role": "荒野矿山",
+      "grade": "原著",
+      "source": "pg-27209",
+      "locator": "any one who had lived at La Chance knew better"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

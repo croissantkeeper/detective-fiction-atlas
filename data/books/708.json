@@ -1,0 +1,32 @@
+{
+  "id": 708,
+  "title": "Tales of Secret Egypt",
+  "author": "Sax Rohmer",
+  "year": 1918,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "埃及",
+  "tags": [
+    "短篇",
+    "冒险",
+    "古典"
+  ],
+  "intro": "在开罗做买卖的英国商人，总碰上怪事：失窃的头发、面纱后的求救、会预言的老人。每件事背后都有一场骗局或密谋。",
+  "keys": "萨克斯·罗默 开罗",
+  "scenes": [
+    {
+      "place": "360630",
+      "role": "主要舞台",
+      "grade": "原著",
+      "source": "pg-40108",
+      "locator": "but in Cairo"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

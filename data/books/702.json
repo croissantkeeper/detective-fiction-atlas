@@ -1,0 +1,32 @@
+{
+  "id": 702,
+  "title": "Death in Zanzibar",
+  "author": "M. M. Kaye",
+  "year": 1959,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "坦桑尼亚",
+  "tags": [
+    "海岛",
+    "庄园",
+    "经典"
+  ],
+  "intro": "达妮受邀去桑给巴尔的老宅度假，还没登机，护照就被偷，熟人也遇害。凶手就在同行的客人里，跟着她上了岛。",
+  "keys": "The House of Shade Zanzibar 桑给巴尔",
+  "scenes": [
+    {
+      "place": "148730",
+      "role": "影之屋所在岛屿",
+      "grade": "出版方",
+      "source": "apple-death-in-zanzibar",
+      "locator": "house in Zanzibar"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

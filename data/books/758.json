@@ -1,0 +1,33 @@
+{
+  "id": 758,
+  "title": "里加之犬",
+  "author": "Henning Mankell",
+  "year": 1992,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "拉脱维亚",
+  "tags": [
+    "警探",
+    "冷战",
+    "边境"
+  ],
+  "intro": "一艘救生筏漂到瑞典南部，里面是两具穿西装的尸体。瓦兰德追到里加，在监视与谎言中弄不清谁是同行、谁是敌人。",
+  "keys": "曼凯尔 Hundarna i Riga Wallander",
+  "detective": "库尔特·瓦兰德",
+  "scenes": [
+    {
+      "place": "456172",
+      "role": "瓦兰德的异国调查",
+      "grade": "出版方",
+      "source": "apple-the-dogs-of-riga",
+      "locator": "Riga"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

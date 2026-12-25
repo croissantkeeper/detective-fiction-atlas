@@ -1,0 +1,32 @@
+{
+  "id": 677,
+  "title": "七杀简史",
+  "author": "Marlon James",
+  "year": 2014,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "牙买加",
+  "tags": [
+    "政治",
+    "帮派",
+    "群像"
+  ],
+  "intro": "1976年大选前夕，七名枪手闯进金斯敦的雷鬼巨星家中开火。帮派、特工、记者轮番讲述，那一夜的后果延续了几十年。",
+  "keys": "马龙·詹姆斯 Bob Marley Jamaica",
+  "scenes": [
+    {
+      "place": "3489854",
+      "role": "枪击发生地",
+      "grade": "出版方",
+      "source": "apple-a-brief-history-of-seven-killings",
+      "locator": "political tensions in Kingston"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

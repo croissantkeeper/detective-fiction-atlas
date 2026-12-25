@@ -1,0 +1,32 @@
+{
+  "id": 750,
+  "title": "Printed in Beirut",
+  "author": "Jabbour Douaihy",
+  "year": 2016,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "黎巴嫩",
+  "tags": [
+    "出版",
+    "伪钞",
+    "家族"
+  ],
+  "intro": "年轻人带着没人要的手稿来到贝鲁特，在老印刷厂当上校对。一天他发现自己的稿子被印成精装，用的纸却大有来头。",
+  "keys": "طبع في بيروت Karam Bros",
+  "scenes": [
+    {
+      "place": "276781",
+      "role": "老印刷厂",
+      "grade": "出版方",
+      "source": "apple-printed-in-beirut",
+      "locator": "arrives in Beirut"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

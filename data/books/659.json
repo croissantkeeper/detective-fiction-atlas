@@ -1,0 +1,32 @@
+{
+  "id": 659,
+  "title": "The Hand That Feeds You",
+  "author": "Mercedes Rosende",
+  "year": 2019,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "乌拉圭",
+  "tags": [
+    "黑色幽默",
+    "追逐",
+    "女主角"
+  ],
+  "intro": "运钞车劫案搞砸了，钱却落到乌苏拉手里。黑帮、律师和女警探都在蒙得维的亚找她，而她正享受这种感觉。",
+  "keys": "Úrsula López Montevideo",
+  "scenes": [
+    {
+      "place": "3441575",
+      "role": "劫案发生的后街",
+      "grade": "出版方",
+      "source": "apple-the-hand-that-feeds-you",
+      "locator": "back streets of Montevideo"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

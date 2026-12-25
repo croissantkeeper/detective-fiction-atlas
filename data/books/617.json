@@ -1,0 +1,32 @@
+{
+  "id": 617,
+  "title": "The Unquiet Dead",
+  "author": "Ausma Zehanat Khan",
+  "year": 2015,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "战争",
+    "身份",
+    "警探"
+  ],
+  "intro": "多伦多郊外，一个男人从悬崖坠亡，看似意外。警探哈塔克发现，死者可能是改名换姓的波斯尼亚战犯。",
+  "keys": "Esa Khattak Toronto Srebrenica",
+  "scenes": [
+    {
+      "place": "scene-617-悬崖",
+      "role": "坠亡现场",
+      "grade": "出版方",
+      "source": "apple-the-unquiet-dead",
+      "locator": "apparently accidental fall from a cliff"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

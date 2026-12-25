@@ -1,0 +1,32 @@
+{
+  "id": 790,
+  "title": "A Rising Man",
+  "author": "Abir Mukherjee",
+  "year": 2016,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "印度",
+  "tags": [
+    "殖民地",
+    "历史",
+    "警探"
+  ],
+  "intro": "1919年的加尔各答，一名英国官员死在贫民区，嘴里塞着恐吓字条。刚到任的温德姆上尉与印度警官班纳吉联手调查。",
+  "keys": "Sam Wyndham Surrender-not Banerjee",
+  "scenes": [
+    {
+      "place": "1275004",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-a-rising-man",
+      "locator": "Calcutta, 1919"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

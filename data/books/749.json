@@ -1,0 +1,32 @@
+{
+  "id": 749,
+  "title": "贝鲁特黑色故事集",
+  "author": "Iman Humaydan 编",
+  "year": 2015,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "黎巴嫩",
+  "tags": [
+    "短篇",
+    "都市",
+    "战争"
+  ],
+  "intro": "贝鲁特的罪案常常淹没在更大的战火里。黎巴嫩作家们写这座城市的宽恕与暴力，记忆和遗忘总在打架。",
+  "keys": "Beirut Noir Akashic",
+  "scenes": [
+    {
+      "place": "276781",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-beirut-noir",
+      "locator": "Beirut is a city"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 662,
+  "title": "December Heat",
+  "author": "Luiz Alfredo Garcia-Roza",
+  "year": 1998,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "警探",
+    "失忆",
+    "旧友"
+  ],
+  "intro": "退休警察醉酒醒来，女友已经遇害，他什么也想不起来。老朋友埃斯皮诺萨接手，在科帕卡巴纳的热浪里替他找记忆。",
+  "keys": "Espinosa Copacabana Achados e perdidos",
+  "scenes": [
+    {
+      "place": "3451190",
+      "role": "系列主要舞台",
+      "grade": "出版方",
+      "source": "apple-december-heat",
+      "locator": "Rio de Janeiro"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

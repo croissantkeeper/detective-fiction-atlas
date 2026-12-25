@@ -1,0 +1,32 @@
+{
+  "id": 803,
+  "title": "The Skull Mantra",
+  "author": "Eliot Pattison",
+  "year": 1999,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国西藏",
+  "tags": [
+    "囚犯",
+    "僧侣",
+    "荒野"
+  ],
+  "intro": "西藏的筑路囚犯挖出一具无头尸，穿着美国衣服。同样在押的前调查员单被临时放出来结案，他却不肯照官方的剧本写。",
+  "keys": "Shan Tao Yun Tibet 西藏",
+  "scenes": [
+    {
+      "place": "scene-803-西藏高原劳改营",
+      "role": "无头尸现场",
+      "grade": "出版方",
+      "source": "apple-the-skull-mantra",
+      "locator": "a Tibetan prison work gang"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

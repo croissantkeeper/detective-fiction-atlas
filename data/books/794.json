@@ -1,0 +1,32 @@
+{
+  "id": 794,
+  "title": "深渊",
+  "author": "深蓝",
+  "year": 2024,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "刑警",
+    "积案",
+    "北方"
+  ],
+  "intro": "九十年代的石油城，女性接连遇害，案子悬了十三年。一名刑警不肯放下，另一个没有警徽的人，也在用自己的办法追。",
+  "keys": "深蓝 油城",
+  "scenes": [
+    {
+      "place": "scene-794-北方石油城",
+      "role": "系列案发地",
+      "grade": "出版方",
+      "source": "zh-shenyuan",
+      "locator": "石油城"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

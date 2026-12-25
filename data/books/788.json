@@ -1,0 +1,32 @@
+{
+  "id": 788,
+  "title": "Aunty Lee's Delights",
+  "author": "Ovidia Yu",
+  "year": 2013,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "新加坡",
+  "tags": [
+    "美食",
+    "女侦探",
+    "轻松"
+  ],
+  "intro": "新加坡的李阿姨守着一家娘惹菜馆，爱打听也爱喂饱别人。海滩上发现女尸那晚，她的客人里正好有一位没来赴宴。",
+  "keys": "Rosie Lee Singapore Peranakan",
+  "scenes": [
+    {
+      "place": "1880252",
+      "role": "娘惹菜馆",
+      "grade": "出版方",
+      "source": "apple-aunty-lee-s-delights",
+      "locator": "Singapore's best-loved home cooking restaurant"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

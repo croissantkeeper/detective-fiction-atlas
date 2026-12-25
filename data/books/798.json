@@ -1,0 +1,32 @@
+{
+  "id": 798,
+  "title": "Flower Net",
+  "author": "Lisa See",
+  "year": 1997,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "跨国",
+    "走私",
+    "警探"
+  ],
+  "intro": "北京的冬天，冰封的湖里冻着美国大使之子，洛杉矶也发现一名中国青年的尸体。两国警方破天荒联手，派出一对旧情人。",
+  "keys": "邝丽莎 Liu Hulan David Stark Beijing",
+  "scenes": [
+    {
+      "place": "1816670",
+      "role": "冰湖命案",
+      "grade": "出版方",
+      "source": "apple-flower-net",
+      "locator": "depths of a Beijing winter"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

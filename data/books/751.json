@@ -1,0 +1,32 @@
+{
+  "id": 751,
+  "title": "The Missing File",
+  "author": "D. A. Mishani",
+  "year": 2011,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "以色列",
+  "tags": [
+    "警探",
+    "失踪",
+    "郊区"
+  ],
+  "intro": "特拉维夫郊外的霍隆，十六岁少年放学后不见了。亚伯拉罕警探说，这里没有值得写进侦探小说的案子，这回他错了。",
+  "keys": "Avraham Avraham Holon תיק נעדר The Missing File 失踪的档案",
+  "scenes": [
+    {
+      "place": "scene-751-警探辖区的安静郊区",
+      "role": "霍隆一带",
+      "grade": "出版方",
+      "source": "apple-the-missing-file",
+      "locator": "Avraham's quiet suburb"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

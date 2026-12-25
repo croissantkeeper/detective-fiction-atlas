@@ -1,0 +1,32 @@
+{
+  "id": 629,
+  "title": "蒙特利尔黑色故事集",
+  "author": "John McFetridge & Jacques Filippi 编",
+  "year": 2017,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "英语和法语作家合写的蒙特利尔犯罪故事。不同街区、不同族群的人各有难处，走错一步便回不了头。",
+  "keys": "Montreal Noir Akashic",
+  "scenes": [
+    {
+      "place": "6077243",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-montreal-noir",
+      "locator": "Montreal Noir is an intriguing mix"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

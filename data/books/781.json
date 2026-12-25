@@ -1,0 +1,32 @@
+{
+  "id": 781,
+  "title": "Qui a tué l'ayatollah Kanuni ?",
+  "author": "Naïri Nahapétian",
+  "year": 2009,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "伊朗",
+  "tags": [
+    "记者",
+    "政治",
+    "选举"
+  ],
+  "intro": "2005年伊朗大选前几周，旅法记者回国，恰好撞见铁腕法官死在办公室里。想让这位法官死的人很多，他却成了嫌疑人。",
+  "keys": "Téhéran 德黑兰 Narek Djamshid",
+  "scenes": [
+    {
+      "place": "scene-781-伊朗",
+      "role": "大选前夕",
+      "grade": "出版方",
+      "source": "apple-qui-a-tu-l-ayatollah-kanuni",
+      "locator": "la répression des opposants en Iran"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

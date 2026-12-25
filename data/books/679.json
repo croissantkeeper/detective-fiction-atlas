@@ -1,0 +1,32 @@
+{
+  "id": 679,
+  "title": "Betty Boo",
+  "author": "Claudia Piñeiro",
+  "year": 2011,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "记者",
+    "作家",
+    "社区"
+  ],
+  "intro": "布宜诺斯艾利斯的大企业家死在戒备森严的高档社区里。女作家受旧情人之托去写报道，和一名失意的老记者搭档，越查死者越多。",
+  "keys": "Betibú Buenos Aires",
+  "scenes": [
+    {
+      "place": "scene-679-拉马拉维约萨社区",
+      "role": "高墙社区",
+      "grade": "出版方",
+      "source": "apple-betty-boo",
+      "locator": "gated community called La Maravillosa"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

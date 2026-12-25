@@ -1,0 +1,32 @@
+{
+  "id": 748,
+  "title": "Kingdom of Strangers",
+  "author": "Zoë Ferraris",
+  "year": 2012,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "沙特阿拉伯",
+  "tags": [
+    "连环案",
+    "沙漠",
+    "女性"
+  ],
+  "intro": "沙特的沙漠里挖出十九具女性遗体，凶手已经作案十年无人察觉。办案的探长自己也有秘密，只能求助卡佳。",
+  "keys": "Katya Hijazi Jeddah Saudi",
+  "scenes": [
+    {
+      "place": "105343",
+      "role": "凶手潜伏的城市",
+      "grade": "出版方",
+      "source": "zh-kingdom",
+      "locator": "operating undetected in Jeddah"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 812,
+  "title": "广州案",
+  "author": "Robert van Gulik",
+  "year": 1966,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "公案",
+    "海港",
+    "古代"
+  ],
+  "intro": "公元680年，已任大理寺卿的狄公微服来到广州，寻找失踪的朝廷御史。阿拉伯商人聚居的港口，暗流一直通到京城。",
+  "keys": "高罗佩 Judge Dee 广州 大唐狄公案",
+  "detective": "狄公",
+  "scenes": [
+    {
+      "place": "1809858",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-murder-in-canton",
+      "locator": "incognito to Canton"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

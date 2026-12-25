@@ -1,0 +1,32 @@
+{
+  "id": 700,
+  "title": "哀伤的墙",
+  "author": "Yasmina Khadra",
+  "year": 2005,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "以色列",
+  "tags": [
+    "恐袭",
+    "夫妻",
+    "身份"
+  ],
+  "intro": "阿拉伯裔外科医生在特拉维夫抢救爆炸伤员，随后被叫去认尸，死者是他的妻子。警方说，引爆炸弹的人正是她。",
+  "keys": "L'Attentat 亚斯米纳·卡黛哈",
+  "scenes": [
+    {
+      "place": "293397",
+      "role": "医院与爆炸现场",
+      "grade": "出版方",
+      "source": "apple-the-attack",
+      "locator": "a hospital in Tel Aviv"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

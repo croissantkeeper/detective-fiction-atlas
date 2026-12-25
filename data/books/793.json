@@ -1,0 +1,32 @@
+{
+  "id": 793,
+  "title": "长夜将至",
+  "author": "夏阳",
+  "year": 2018,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "刑警",
+    "连环案",
+    "东北"
+  ],
+  "intro": "千山城里，陪酒女吊死家中，此后又有年轻女子以同样方式遇害。刑警夏默限期三十天破案，却总觉得每条线索都是别人摆好的。",
+  "keys": "千山 鞍山 东北",
+  "scenes": [
+    {
+      "place": "scene-793-千山",
+      "role": "北方工业城市",
+      "grade": "出版方",
+      "source": "zh-changye",
+      "locator": "整个千山陷入恐慌"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

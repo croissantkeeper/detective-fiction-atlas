@@ -1,0 +1,32 @@
+{
+  "id": 688,
+  "title": "我的妹妹是连环杀手",
+  "author": "Oyinkan Braithwaite",
+  "year": 2018,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "尼日利亚",
+  "tags": [
+    "姐妹",
+    "黑色幽默",
+    "连环案"
+  ],
+  "intro": "护士科雷德又接到妹妹的电话，第三任男友也死了。她擅长清理血迹，直到妹妹盯上了她暗恋的医生。",
+  "keys": "Lagos 拉各斯",
+  "scenes": [
+    {
+      "place": "scene-688-姐妹的家",
+      "role": "清理善后之处",
+      "grade": "出版方",
+      "source": "apple-my-sister-the-serial-killer",
+      "locator": "Ayoola's third boyfriend in a row is dead"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

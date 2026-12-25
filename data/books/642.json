@@ -1,0 +1,32 @@
+{
+  "id": 642,
+  "title": "遥远的星辰",
+  "author": "Roberto Bolaño",
+  "year": 1996,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "智利",
+  "tags": [
+    "诗人",
+    "独裁",
+    "追凶"
+  ],
+  "intro": "康塞普西翁的诗歌工作坊来了一位沉默的青年，政变之后，人们才知道他是谁。多年后，一名退休警探受雇去找他。",
+  "keys": "罗贝托·波拉尼奥 Estrella distante Concepción",
+  "scenes": [
+    {
+      "place": "3893894",
+      "role": "诗歌工作坊所在城市",
+      "grade": "出版方",
+      "source": "apple-distant-star",
+      "locator": "University of Concepción"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

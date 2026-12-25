@@ -15,6 +15,13 @@
   "keys": "罗飞 Eumenides 暗黑者",
   "scenes": [
     {
+      "place": "1815286",
+      "role": "英文版设定的案发城市",
+      "grade": "出版方",
+      "source": "apple-death-notice",
+      "locator": "Chengdu, China: The vibrant capital of Sichuan Province"
+    },
+    {
       "place": "scene-23-网络征集帖",
       "role": "线上事件，实体地点待补",
       "grade": "目录",

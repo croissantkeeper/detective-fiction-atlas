@@ -1,0 +1,32 @@
+{
+  "id": 638,
+  "title": "布宜诺斯艾利斯情事",
+  "author": "Manuel Puig",
+  "year": 1973,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "失踪",
+    "心理",
+    "艺术"
+  ],
+  "intro": "1969年5月的早晨，女艺术家格拉迪丝从房间里消失。小说用报告、剪报和电影对白，拼出她与一位评论家的关系。",
+  "keys": "The Buenos Aires Affair 曼努埃尔·普伊格",
+  "scenes": [
+    {
+      "place": "3435910",
+      "role": "书名所指的城市",
+      "grade": "出版方",
+      "source": "apple-the-buenos-aires-affair",
+      "locator": "The Buenos Aires Affair"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

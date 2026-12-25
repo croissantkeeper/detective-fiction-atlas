@@ -1,0 +1,32 @@
+{
+  "id": 670,
+  "title": "墨西哥城黑色故事集",
+  "author": "Paco Ignacio Taibo II 编",
+  "year": 2010,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "墨西哥",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "墨西哥城的警察未必可信，罪犯也未必最坏。十二位作者写下这座巨城的日常荒诞，每篇一个街区。",
+  "keys": "Mexico City Noir Akashic",
+  "scenes": [
+    {
+      "place": "3530597",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-mexico-city-noir",
+      "locator": "life in Mexico City"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

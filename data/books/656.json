@@ -1,0 +1,32 @@
+{
+  "id": 656,
+  "title": "Andean Express",
+  "author": "Juan de Recacoechea",
+  "year": 2000,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "玻利维亚",
+  "tags": [
+    "列车",
+    "封闭空间",
+    "复仇"
+  ],
+  "intro": "1952年，夜行列车从拉巴斯驶向智利海港。车上的富商娶了年轻妻子，仇家却不止一个，天亮前总有人要动手。",
+  "keys": "Altiplano express La Paz Arica",
+  "scenes": [
+    {
+      "place": "3911925",
+      "role": "列车始发地",
+      "grade": "出版方",
+      "source": "apple-andean-express",
+      "locator": "from La Paz, Bolivia"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

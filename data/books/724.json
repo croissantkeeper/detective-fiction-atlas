@@ -1,0 +1,33 @@
+{
+  "id": 724,
+  "title": "Tatiana",
+  "author": "Martin Cruz Smith",
+  "year": 2013,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "警探",
+    "记者",
+    "密码"
+  ],
+  "intro": "直言敢写的女记者从六楼坠亡，警方匆匆结案。伦科拿到一本谁也看不懂的笔记，跟着线索去了波罗的海边的加里宁格勒。",
+  "keys": "Arkady Renko Kaliningrad 加里宁格勒",
+  "detective": "阿尔卡季·伦科",
+  "scenes": [
+    {
+      "place": "554234",
+      "role": "秘密笔记指向的城市",
+      "grade": "出版方",
+      "source": "apple-tatiana",
+      "locator": "Kaliningrad"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

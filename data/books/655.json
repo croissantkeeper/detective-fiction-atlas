@@ -1,0 +1,32 @@
+{
+  "id": 655,
+  "title": "American Visa",
+  "author": "Juan de Recacoechea",
+  "year": 1994,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "玻利维亚",
+  "tags": [
+    "硬汉",
+    "移民",
+    "劫案"
+  ],
+  "intro": "中学教师来到拉巴斯申请赴美签证，材料全是假的。他爱读侦探小说，走投无路时，便照着书里的办法打起金店的主意。",
+  "keys": "La Paz Bolivia",
+  "scenes": [
+    {
+      "place": "3911925",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-american-visa",
+      "locator": "rough streets of La Paz"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

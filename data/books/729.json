@@ -1,0 +1,32 @@
+{
+  "id": 729,
+  "title": "莫斯科黑色故事集",
+  "author": "Natalia Smirnova & Julia Goumen 编",
+  "year": 2010,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "避开红场和明信片，俄罗斯作家们写莫斯科的公寓、集市与偏僻街区。旧时代的阴影和新时代的钱，都会要人命。",
+  "keys": "Moscow Noir Akashic",
+  "scenes": [
+    {
+      "place": "524901",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-moscow-noir",
+      "locator": "Moscow Noir"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

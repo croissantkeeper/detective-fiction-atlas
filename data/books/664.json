@@ -1,0 +1,32 @@
+{
+  "id": 664,
+  "title": "里约黑色故事集",
+  "author": "Tony Bellotto 编",
+  "year": 2016,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "十四篇小说各占里约的一处角落。海滩、山坡上的贫民区和高级公寓里，欲望与暴力往往只差一步。",
+  "keys": "Rio Noir Akashic",
+  "scenes": [
+    {
+      "place": "3451190",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-rio-noir",
+      "locator": "With Rio Noir"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

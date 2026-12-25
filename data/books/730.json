@@ -1,0 +1,32 @@
+{
+  "id": 730,
+  "title": "圣彼得堡黑色故事集",
+  "author": "Natalia Smirnova & Julia Goumen 编",
+  "year": 2012,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "波罗的海的寒风、建在沼泽上的城市，还有陀思妥耶夫斯基的影子。十四篇故事，写俄罗斯第二大城里的绝望与黑色幽默。",
+  "keys": "St. Petersburg Noir Akashic",
+  "scenes": [
+    {
+      "place": "498817",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-st-petersburg-noir",
+      "locator": "St. Petersburg"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

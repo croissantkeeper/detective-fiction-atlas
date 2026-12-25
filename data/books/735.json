@@ -1,0 +1,32 @@
+{
+  "id": 735,
+  "title": "企鹅的忧郁",
+  "author": "Andrey Kurkov",
+  "year": 1996,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "乌克兰",
+  "tags": [
+    "讣闻",
+    "黑帮",
+    "荒诞"
+  ],
+  "intro": "落魄作家维克托和一只忧郁的企鹅同住基辅，靠给活人预写讣闻谋生。没过多久，他写过的人开始一个接一个死去。",
+  "keys": "安德烈·库尔科夫 Смерть постороннего Misha",
+  "scenes": [
+    {
+      "place": "703448",
+      "role": "作家与企鹅的公寓",
+      "grade": "出版方",
+      "source": "apple-death-and-the-penguin",
+      "locator": "Kyiv"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

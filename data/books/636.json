@@ -1,0 +1,32 @@
+{
+  "id": 636,
+  "title": "Target in the Night",
+  "author": "Ricardo Piglia",
+  "year": 2010,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "乡镇",
+    "家族",
+    "警探"
+  ],
+  "intro": "潘帕斯草原的小镇上，一个外来的波多黎各人死在旅馆。警长克罗塞靠直觉办案，人人说他疯了，他却看见别人看不见的东西。",
+  "keys": "Blanco nocturno 里卡多·皮格利亚",
+  "scenes": [
+    {
+      "place": "scene-636-潘帕斯小镇",
+      "role": "案发小镇",
+      "grade": "出版方",
+      "source": "apple-target-in-the-night",
+      "locator": "remote Argentinean Pampas town"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

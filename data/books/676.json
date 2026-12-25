@@ -1,0 +1,32 @@
+{
+  "id": 676,
+  "title": "金斯敦黑色故事集",
+  "author": "Colin Channer 编",
+  "year": 2012,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "牙买加",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "从特伦奇镇到半路树，再到海湾对面的波特莫尔，牙买加作家们写金斯敦的帮派、爱情与报复，不留情面。",
+  "keys": "Kingston Noir Akashic Jamaica",
+  "scenes": [
+    {
+      "place": "3489854",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-kingston-noir",
+      "locator": "stories of Kingston Noir"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

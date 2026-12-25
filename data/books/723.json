@@ -1,0 +1,33 @@
+{
+  "id": 723,
+  "title": "Stalin's Ghost",
+  "author": "Martin Cruz Smith",
+  "year": 2007,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "警探",
+    "地铁",
+    "政治"
+  ],
+  "intro": "深夜的莫斯科地铁站，乘客说在站台上看见了斯大林。伦科奉命去查这桩闹剧，却查到了几个同僚的战场旧事。",
+  "keys": "Arkady Renko Chistye Prudy",
+  "detective": "阿尔卡季·伦科",
+  "scenes": [
+    {
+      "place": "524901",
+      "role": "清塘地铁站",
+      "grade": "出版方",
+      "source": "apple-stalin-s-ghost",
+      "locator": "Chistye Prudy Metro station"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

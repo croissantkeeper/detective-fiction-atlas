@@ -3,12 +3,13 @@ import {Plus,Minus,LocateFixed} from 'lucide-react'
 import data from './geo.json'
 const paths=Object.fromEntries(Object.entries(data).map(([k,v])=>[k,new Path2D(v)]))
 const labels=[[-107,54,'加拿大'],[-100,37,'美国'],[-58,-14,'南 美 洲'],[-37,36,'大 西 洋'],[17,10,'非 洲'],[77,45,'亚 洲'],[25,53,'欧 洲'],[98,62,'俄 罗 斯'],[102,32,'中国'],[80,20,'印度'],[8,28,'撒哈拉沙漠'],[48,25,'沙特阿拉伯'],[109,47,'蒙古'],[134,-23,'澳大利亚'],[76,-9,'印 度 洋'],[162,13,'太 平 洋'],[-42,71,'格陵兰'],[138,39,'日本'],[12,43,'意大利'],[10,51,'德国'],[-4,40,'西班牙'],[3,46,'法国'],[-3,55,'英国'],[30,26,'埃及'],[35,39,'土耳其']]
-const presets={全球:[34,-13,320],日本:[137,36,21],中国:[107,32,50],欧洲:[14.5,49.5,54],亚洲:[90,31,126],非洲:[15,-2,78],北美洲:[-91,33,76],南美洲:[-56,-19,72],大洋洲:[158,-34,65],南极洲:[-36,-79,110]}
+// 每个视野：中心经度、中心纬度、经度跨度、纵向跨度（像素比例按 1.33 拉伸前）
+const presets={全球:[10,-13,372],日本:[137,36,21,14],中国:[107,32,50,33],欧洲:[11,51,72,50],亚洲:[94,29,146,84],非洲:[15,1,78,106],北美洲:[-103,40,92,78],南美洲:[-57,-13,64,74],大洋洲:[163,-13,104,98],南极洲:[-36,-79,110,36]}
 export default function Atlas({points,selected,onPick,focus,region,night}){
  const ref=useRef(),drag=useRef({}),[size,resize]=useState([1000,700]),[cam,set]=useState(null)
- const [w,h]=size,mobile=w<=760,left=mobile?0:Math.max(360,Math.min(w*.3,396)),[cx,cy,span]=presets[region]
+ const [w,h]=size,mobile=w<=760,left=mobile?0:Math.max(360,Math.min(w*.3,396)),[cx,cy,span,tall]=presets[region]
  const global=region==='全球'
- const base=[cx,cy,Math.min((w-left)/span,global?(h-155)/198:(h-130)/(region==='非洲'?95:region==='南极洲'?36:region==='亚洲'?65:span*.65))]
+ const base=[cx,cy,Math.min((w-left)/span,global?(h-155)/198:(h-130)/tall)]
  const ratio=global?Math.min(1.45,(h-155)/(150*base[2])):1.33
  const [lon,lat,s]=cam||base,ox=(w+left)/2-lon*s,oy=h*.5+lat*s*ratio
  function zoom(f,x=(w+left)/2,y=h/2){
@@ -22,12 +23,18 @@ export default function Atlas({points,selected,onPick,focus,region,night}){
  canvas.width=w*d;canvas.height=h*d;const c=canvas.getContext('2d')
  c.scale(d,d);c.translate(ox,oy);c.scale(s,s*ratio)
  const stroke=(k,color,width)=>{c.strokeStyle=color;c.lineWidth=width/s;c.stroke(paths[k])}
+ // 视野越过 180° 经线时，把世界再画一份接上
+ for(const turn of [-360,0,360]){
+ if(turn+180<-ox/s||turn-180>(w-ox)/s)continue
+ c.save();c.translate(turn,0)
  c.fillStyle=night?'#313131':'#fdfcf9';c.fill(paths.land,'evenodd')
  stroke('land',night?'#666563':'#bbb9b4',.8)
  if (s>6)stroke('borders',night?'#535353':'#dedcd7',.7)
+ c.restore()}
  },[w,h,s,ox,oy,night,ratio])
  let groups=[]
- for(let p of [...points].sort((a,b)=>Number(b.place===selected)-Number(a.place===selected))){
+ for(let q of [...points].sort((a,b)=>Number(b.place===selected)-Number(a.place===selected))){
+ const p={...q,lng:q.lng+360*Math.round((lon-q.lng)/360)}
  const x=ox+p.lng*s,y=oy-p.lat*s*ratio
  let g=groups.find(g=>g.items[0].continent===p.continent && Math.hypot((g.x-x)*.85,(g.y-y)*.72)<(s<8?44:37))
  if(g){g.items.push(p);continue}groups.push({x,y,items:[p]})

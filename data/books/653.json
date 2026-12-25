@@ -1,0 +1,32 @@
+{
+  "id": 653,
+  "title": "一桩事先张扬的凶杀案",
+  "author": "Gabriel García Márquez",
+  "year": 1981,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "哥伦比亚",
+  "tags": [
+    "小镇",
+    "荣誉",
+    "经典"
+  ],
+  "intro": "双胞胎兄弟逢人就说要杀圣地亚哥·纳萨尔，全镇都听见了，却没能拦住。二十七年后，有人回来追问那天早晨发生了什么。",
+  "keys": "加西亚·马尔克斯 Crónica de una muerte anunciada",
+  "scenes": [
+    {
+      "place": "scene-653-海边小镇",
+      "role": "全镇目睹的凶案",
+      "grade": "出版方",
+      "source": "apple-chronicle-of-a-death-foretold",
+      "locator": "returns to the town where a baffling murder took place"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

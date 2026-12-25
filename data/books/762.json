@@ -1,0 +1,32 @@
+{
+  "id": 762,
+  "title": "Death at La Fenice",
+  "author": "Donna Leon",
+  "year": 1992,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "意大利",
+  "tags": [
+    "警探",
+    "音乐",
+    "水城"
+  ],
+  "intro": "威尼斯凤凰歌剧院的幕间休息，世界级指挥家死在化妆间，杯里有苦杏仁味。布鲁内蒂警长从他的往事里找恨他的人。",
+  "keys": "Guido Brunetti 唐娜·莱昂 Venice 凤凰歌剧院之死",
+  "scenes": [
+    {
+      "place": "3164603",
+      "role": "凤凰歌剧院",
+      "grade": "出版方",
+      "source": "apple-death-at-la-fenice",
+      "locator": "Venice"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

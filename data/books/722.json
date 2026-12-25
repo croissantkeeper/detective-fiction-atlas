@@ -1,0 +1,33 @@
+{
+  "id": 722,
+  "title": "Wolves Eat Dogs",
+  "author": "Martin Cruz Smith",
+  "year": 2004,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "乌克兰",
+  "tags": [
+    "核灾",
+    "警探",
+    "禁区"
+  ],
+  "intro": "莫斯科新富坠楼，衣柜里堆满了盐。伦科追着这条线索进入切尔诺贝利禁区，那里还住着科学家、拾荒者和不肯走的老人。",
+  "keys": "Arkady Renko Chernobyl 切尔诺贝利",
+  "detective": "阿尔卡季·伦科",
+  "scenes": [
+    {
+      "place": "710403",
+      "role": "隔离禁区",
+      "grade": "出版方",
+      "source": "apple-wolves-eat-dogs",
+      "locator": "sent to Chernobyl"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

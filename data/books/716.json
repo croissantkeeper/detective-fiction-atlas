@@ -1,0 +1,32 @@
+{
+  "id": 716,
+  "title": "游猎惨剧",
+  "author": "Anton Chekhov",
+  "year": 1884,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "手稿",
+    "预审官",
+    "经典"
+  ],
+  "intro": "退职预审官给编辑送来一部小说稿，写守林人的女儿在打猎聚会上遇害。编辑越读越觉得，稿子里漏掉了一件事。",
+  "keys": "契诃夫 Драма на охоте 狩猎悲剧",
+  "scenes": [
+    {
+      "place": "scene-716-捷涅沃村",
+      "role": "庄园附近的村庄",
+      "grade": "原著",
+      "source": "pg-73729",
+      "locator": "Tenevo"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 650,
+  "title": "Rosario Tijeras",
+  "author": "Jorge Franco",
+  "year": 1999,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "哥伦比亚",
+  "tags": [
+    "杀手",
+    "爱情",
+    "毒品"
+  ],
+  "intro": "女杀手罗萨里奥中枪入院，爱着她的安东尼奥守在走廊里。等待的几个小时，他把她的来历从头讲了一遍。",
+  "keys": "豪尔赫·弗朗哥 Medellín 麦德林",
+  "scenes": [
+    {
+      "place": "3674962",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-rosario-tijeras",
+      "locator": "Medellín"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

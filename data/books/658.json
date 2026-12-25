@@ -1,0 +1,32 @@
+{
+  "id": 658,
+  "title": "Crocodile Tears",
+  "author": "Mercedes Rosende",
+  "year": 2016,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "乌拉圭",
+  "tags": [
+    "黑色幽默",
+    "劫案",
+    "女主角"
+  ],
+  "intro": "蒙得维的亚老城里，一个胆小的绑匪、一个贪嘴的业余女罪犯，被卷进同一桩运钞车劫案。计划一开始就不太对劲。",
+  "keys": "Úrsula López Montevideo",
+  "scenes": [
+    {
+      "place": "3441575",
+      "role": "老城区",
+      "grade": "出版方",
+      "source": "apple-crocodile-tears",
+      "locator": "Montevideo's Old Town"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 782,
+  "title": "La malédiction du Lamantin",
+  "author": "Moussa Konaté",
+  "year": 2009,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "马里",
+  "tags": [
+    "民俗",
+    "警探",
+    "河流"
+  ],
+  "intro": "尼日尔河上一夜狂风，渔民部落的首领夫妇双双身亡，村民说是河神海牛的报复。哈比卜警长既要破案，也得敬重传说。",
+  "keys": "Commissaire Habib Sosso Bamako 尼日尔河",
+  "scenes": [
+    {
+      "place": "scene-782-尼日尔河科克里尼岛",
+      "role": "渔民营地",
+      "grade": "出版方",
+      "source": "apple-la-mal-diction-du-lamantin",
+      "locator": "l'îlot de Kokrini"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

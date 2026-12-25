@@ -1,0 +1,33 @@
+{
+  "id": 718,
+  "title": "没有钥匙的房子",
+  "author": "Earl Derr Biggers",
+  "year": 1925,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "美国夏威夷",
+  "tags": [
+    "华人侦探",
+    "海岛",
+    "古典"
+  ],
+  "intro": "波士顿青年来檀香山劝姑妈回家，正赶上威基基海边的富商遇刺。当地警局派来一位说话客气的华人警探陈查理。",
+  "keys": "Charlie Chan Honolulu Waikiki The House Without a Key 夏威夷",
+  "detective": "陈查理",
+  "scenes": [
+    {
+      "place": "5856195",
+      "role": "威基基海滨命案",
+      "grade": "原著",
+      "source": "pg-73771",
+      "locator": "Honolulu"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

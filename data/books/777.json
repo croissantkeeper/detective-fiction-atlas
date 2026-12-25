@@ -1,0 +1,32 @@
+{
+  "id": 777,
+  "title": "The Shadow Walker",
+  "author": "Michael Walters",
+  "year": 2006,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "蒙古",
+  "tags": [
+    "连环案",
+    "冬季",
+    "警探"
+  ],
+  "intro": "乌兰巴托入冬，豪华酒店里发现第四具残缺的尸体，死者是英国人。前重案组长纳尔古伊和英国警官一起追到草原深处。",
+  "keys": "Nergui Ulan Baatar",
+  "scenes": [
+    {
+      "place": "2028462",
+      "role": "连环案发城市",
+      "grade": "出版方",
+      "source": "apple-the-shadow-walker",
+      "locator": "Ulan Bataar, Mongolia"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -18,7 +18,7 @@ CONTINENTS = {'亚洲', '欧洲', '非洲', '北美洲', '南美洲', '大洋洲
 REGIONS = CONTINENTS | {'日本', '中国', '世界'}
 GRADES = {'原著', '出版方', '目录', '二手'}
 MAPPED = {'原著', '出版方'}  # 默认上图的来源等级
-YEARS = (1840, 2025)  # 与 src/main.jsx 的年代滑块一致
+YEARS = (1820, 2025)  # 与 src/main.jsx 的年代滑块一致
 TYPES = {'id': int, 'title': str, 'author': str, 'year': int, 'region': str, 'continent': str,
          'country': str, 'tags': list, 'intro': str, 'keys': str, 'scenes': list, 'meta': dict}
 OPTIONAL = {'detective', 'editions'}

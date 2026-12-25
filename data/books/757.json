@@ -1,0 +1,32 @@
+{
+  "id": 757,
+  "title": "达马塞诺·蒙特罗遗失的头颅",
+  "author": "Antonio Tabucchi",
+  "year": 1997,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "葡萄牙",
+  "tags": [
+    "记者",
+    "法律",
+    "社会派"
+  ],
+  "intro": "吉卜赛老人在波尔图的营地旁发现一具无头尸体。小报记者从里斯本赶来，和一位博学的胖律师一起，把矛头对准警局。",
+  "keys": "安东尼奥·塔布齐 La testa perduta di Damasceno Monteiro Porto",
+  "scenes": [
+    {
+      "place": "scene-757-葡萄牙",
+      "role": "无头尸案",
+      "grade": "出版方",
+      "source": "apple-the-missing-head-of-damasceno-monteiro",
+      "locator": "modern day Portugal"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

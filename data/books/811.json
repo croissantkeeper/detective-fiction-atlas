@@ -1,0 +1,33 @@
+{
+  "id": 811,
+  "title": "铁钉案",
+  "author": "Robert van Gulik",
+  "year": 1961,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "公案",
+    "冬季",
+    "古代"
+  ],
+  "intro": "狄公在冰天雪地的北州断案，无头女尸、失踪少女和拳师之死接踵而来。七巧板拼出的图形，成了死者留下的话。",
+  "keys": "高罗佩 Judge Dee 北州 大唐狄公案",
+  "detective": "狄公",
+  "scenes": [
+    {
+      "place": "scene-811-北州",
+      "role": "北方边城",
+      "grade": "出版方",
+      "source": "apple-the-chinese-nail-murders",
+      "locator": "snowy wastes of ancient northern China"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

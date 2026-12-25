@@ -1,0 +1,32 @@
+{
+  "id": 801,
+  "title": "The White Mirror",
+  "author": "Elsa Hart",
+  "year": 2016,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国西藏",
+  "tags": [
+    "历史",
+    "商队",
+    "雪山"
+  ],
+  "intro": "李杜随商队去拉萨，途中在桥上看见一名打坐的画僧，走近才知已经死去，胸口画着怪符。大雪封山，众人困在山谷庄园。",
+  "keys": "Li Du Lhasa Tibet",
+  "scenes": [
+    {
+      "place": "scene-801-雪山间的山谷",
+      "role": "通往拉萨途中",
+      "grade": "出版方",
+      "source": "apple-the-white-mirror",
+      "locator": "bound for Lhasa"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

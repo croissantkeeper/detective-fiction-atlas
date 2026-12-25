@@ -1,0 +1,32 @@
+{
+  "id": 791,
+  "title": "平原上的摩西",
+  "author": "双雪涛",
+  "year": 2016,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "旧案",
+    "下岗",
+    "东北"
+  ],
+  "intro": "沈阳的出租车司机连环遇害案，十二年没有破。当上刑警的庄树重查旧案，线索却指向儿时的邻居李家父女。",
+  "keys": "Shuang Xuetao Rouge Street Moses on the Plain 艳粉街 铁西区",
+  "scenes": [
+    {
+      "place": "2034937",
+      "role": "艳粉街与老工业区",
+      "grade": "出版方",
+      "source": "apple-rouge-street",
+      "locator": "Shenyang"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

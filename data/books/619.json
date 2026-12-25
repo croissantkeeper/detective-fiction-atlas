@@ -1,0 +1,32 @@
+{
+  "id": 619,
+  "title": "The Suspect",
+  "author": "L. R. Wright",
+  "year": 1985,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "海岸",
+    "小镇",
+    "倒叙"
+  ],
+  "intro": "八十岁的老人打死了八十五岁的邻居，然后回家等着。海滨小镇的警长艾伯格很快怀疑到他，却问不出原因。",
+  "keys": "Karl Alberg Sechelt British Columbia",
+  "scenes": [
+    {
+      "place": "6143367",
+      "role": "案发海滨小镇",
+      "grade": "出版方",
+      "source": "apple-the-suspect",
+      "locator": "the coastal town of Sechelt"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

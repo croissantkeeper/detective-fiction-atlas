@@ -1,0 +1,32 @@
+{
+  "id": 767,
+  "title": "Deadline in Athens",
+  "author": "Petros Markaris",
+  "year": 1995,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "希腊",
+  "tags": [
+    "警探",
+    "媒体",
+    "移民"
+  ],
+  "intro": "雅典一对阿尔巴尼亚夫妇遇害，案子很快有人认罪。电视台女记者说内情没完，当晚就死在化妆间，查里托斯只好重查。",
+  "keys": "Costas Haritos Νυχτερινό δελτίο Athens",
+  "scenes": [
+    {
+      "place": "264371",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-deadline-in-athens",
+      "locator": "the Athens police force"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 741,
+  "title": "我的名字叫红",
+  "author": "Orhan Pamuk",
+  "year": 1998,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "土耳其",
+  "tags": [
+    "画师",
+    "历史",
+    "多视角"
+  ],
+  "intro": "十六世纪的伊斯坦布尔，一位细密画师被扔进深井，死者自己开口讲话。凶手就在同行里，而他的画风会出卖他。",
+  "keys": "奥尔罕·帕慕克 Benim Adım Kırmızı",
+  "scenes": [
+    {
+      "place": "745044",
+      "role": "画师遇害的都城",
+      "grade": "出版方",
+      "source": "apple-my-name-is-red",
+      "locator": "Istanbul"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

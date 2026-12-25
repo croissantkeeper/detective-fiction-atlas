@@ -1,0 +1,32 @@
+{
+  "id": 745,
+  "title": "巴格达的弗兰肯斯坦",
+  "author": "Ahmed Saadawi",
+  "year": 2013,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "伊拉克",
+  "tags": [
+    "奇幻",
+    "战争",
+    "连环案"
+  ],
+  "intro": "旧货贩子把爆炸遇难者的残肢缝成一具完整的尸体，想让他们得以安葬。尸体自己走了，巴格达开始出现怪异的凶案。",
+  "keys": "艾哈迈德·萨达维 فرانكشتاين في بغداد",
+  "scenes": [
+    {
+      "place": "98182",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-frankenstein-in-baghdad",
+      "locator": "Baghdad"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

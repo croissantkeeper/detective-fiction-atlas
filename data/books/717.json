@@ -1,0 +1,32 @@
+{
+  "id": 717,
+  "title": "瑞典火柴",
+  "author": "Anton Chekhov",
+  "year": 1884,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "短篇",
+    "戏仿",
+    "预审官"
+  ],
+  "intro": "退伍军官从卧室里消失，窗下留着血迹和一根瑞典火柴。年轻的预审助手凭这根火柴，推出了一整套惊人的案情。",
+  "keys": "契诃夫 Шведская спичка",
+  "scenes": [
+    {
+      "place": "scene-717-克利亚乌佐夫的庄园",
+      "role": "失踪现场",
+      "grade": "原著",
+      "source": "pg-13417",
+      "locator": "Klyauzov"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

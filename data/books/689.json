@@ -1,0 +1,32 @@
+{
+  "id": 689,
+  "title": "Easy Motion Tourist",
+  "author": "Leye Adenle",
+  "year": 2016,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "尼日利亚",
+  "tags": [
+    "记者",
+    "都市",
+    "女主角"
+  ],
+  "intro": "英国记者在拉各斯的酒吧外撞见被抛弃的女尸，当场被警察带走。救他出来的女人另有打算，要他帮忙追查凶手。",
+  "keys": "Amaka Lagos Victoria Island",
+  "scenes": [
+    {
+      "place": "2332459",
+      "role": "维多利亚岛酒吧",
+      "grade": "出版方",
+      "source": "apple-easy-motion-tourist",
+      "locator": "election story in Lagos"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

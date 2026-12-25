@@ -1,0 +1,32 @@
+{
+  "id": 759,
+  "title": "The Darkest Room",
+  "author": "Johan Theorin",
+  "year": 2008,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "瑞典",
+  "tags": [
+    "海岛",
+    "冬季",
+    "鬼屋"
+  ],
+  "intro": "一家人搬进厄兰岛的旧灯塔宅院，刚粉刷完就出了人命。暴风雪前后，老宅里的响动越来越难解释。",
+  "keys": "Öland Nattfåk 约翰·西奥林 最暗的房间",
+  "scenes": [
+    {
+      "place": "scene-759-厄兰岛的旧宅",
+      "role": "灯塔宅院",
+      "grade": "出版方",
+      "source": "apple-the-darkest-room",
+      "locator": "the island's woodlands"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

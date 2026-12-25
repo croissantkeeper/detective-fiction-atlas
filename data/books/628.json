@@ -1,0 +1,32 @@
+{
+  "id": 628,
+  "title": "温哥华黑色故事集",
+  "author": "Sam Wiebe 编",
+  "year": 2018,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "十四位作者各写温哥华的一个街区。玻璃高楼和海滩背后，有人欠债，有人失踪，也有人终于等到算账的机会。",
+  "keys": "Vancouver Noir Akashic",
+  "scenes": [
+    {
+      "place": "6173331",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-vancouver-noir",
+      "locator": "For many people, Vancouver is a city of affluence"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

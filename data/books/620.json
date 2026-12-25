@@ -1,0 +1,32 @@
+{
+  "id": 620,
+  "title": "Strange Things Done",
+  "author": "Elle Wild",
+  "year": 2016,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "冬季",
+    "记者",
+    "小镇"
+  ],
+  "intro": "大雪封路前，记者乔来到育空的道森城。一位女政客的自杀疑点重重，等警方认定是谋杀，她自己反倒成了嫌疑人。",
+  "keys": "Yukon Dawson City 育空",
+  "scenes": [
+    {
+      "place": "6943713",
+      "role": "封雪的淘金小城",
+      "grade": "出版方",
+      "source": "apple-strange-things-done",
+      "locator": "Dawson City, Yukon"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

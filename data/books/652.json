@@ -1,0 +1,32 @@
+{
+  "id": 652,
+  "title": "The Night Will Be Long",
+  "author": "Santiago Gamboa",
+  "year": 2019,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "哥伦比亚",
+  "tags": [
+    "宗教",
+    "记者",
+    "检察官"
+  ],
+  "intro": "考卡的公路上发生激烈枪战，天亮后现场却干干净净，只有一个男孩看见了。检察官和女记者从这条线索查到了教会。",
+  "keys": "Será larga la noche Cauca",
+  "scenes": [
+    {
+      "place": "scene-652-考卡",
+      "role": "枪战发生地",
+      "grade": "出版方",
+      "source": "apple-the-night-will-be-long",
+      "locator": "Cauca, Colombia"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

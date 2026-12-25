@@ -1,0 +1,32 @@
+{
+  "id": 618,
+  "title": "Deadly Appearances",
+  "author": "Gail Bowen",
+  "year": 1990,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "政治",
+    "女侦探",
+    "草原"
+  ],
+  "intro": "政党领袖在草原上的野餐会登台讲话，喝了一口水便倒地身亡。老友乔安妮为他写传记，写着写着成了调查。",
+  "keys": "Joanne Kilbourn Regina Saskatchewan",
+  "scenes": [
+    {
+      "place": "scene-618-演讲的野餐会",
+      "role": "毒杀现场",
+      "grade": "出版方",
+      "source": "apple-deadly-appearances",
+      "locator": "Boychuk steps up to the podium"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

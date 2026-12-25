@@ -1,0 +1,32 @@
+{
+  "id": 734,
+  "title": "The Silver Bone",
+  "author": "Andrey Kurkov",
+  "year": 2020,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "乌克兰",
+  "tags": [
+    "历史",
+    "战乱",
+    "警探"
+  ],
+  "intro": "1919年的基辅，几方势力轮番进城。失去父亲和一只耳朵的萨姆松当上了警察，头一桩案子便是一根银铸的腿骨。",
+  "keys": "安德烈·库尔科夫 Самсон и Надежда Kyiv 基辅",
+  "scenes": [
+    {
+      "place": "703448",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-the-silver-bone",
+      "locator": "city of Kyiv"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

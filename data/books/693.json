@@ -1,0 +1,32 @@
+{
+  "id": 693,
+  "title": "A Carrion Death",
+  "author": "Michael Stanley",
+  "year": 2008,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "博茨瓦纳",
+  "tags": [
+    "警探",
+    "钻石",
+    "荒野"
+  ],
+  "intro": "博茨瓦纳荒野的水塘旁，鬣狗正在啃一具尸体，牙齿和衣物都被人处理过。外号河马的胖警探从死者身份查起。",
+  "keys": "Detective Kubu Botswana Kalahari",
+  "scenes": [
+    {
+      "place": "scene-693-灌木地水塘",
+      "role": "发现尸体处",
+      "grade": "出版方",
+      "source": "apple-a-carrion-death",
+      "locator": "near a waterhole considered magical"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

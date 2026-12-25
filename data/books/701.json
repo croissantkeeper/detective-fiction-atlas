@@ -1,0 +1,32 @@
+{
+  "id": 701,
+  "title": "The Book of Memory",
+  "author": "Petina Gappah",
+  "year": 2015,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "津巴布韦",
+  "tags": [
+    "女囚",
+    "记忆",
+    "身份"
+  ],
+  "intro": "哈拉雷的重刑监狱里，患白化病的女子梅默里被判谋杀养父。她为记者写下自己的一生，写着写着，最初的记忆也动摇了。",
+  "keys": "Harare Zimbabwe",
+  "scenes": [
+    {
+      "place": "890299",
+      "role": "关押女主角的监狱",
+      "grade": "出版方",
+      "source": "apple-the-book-of-memory",
+      "locator": "prison in Harare, Zimbabwe"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

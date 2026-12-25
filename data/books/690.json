@@ -1,0 +1,32 @@
+{
+  "id": 690,
+  "title": "Black Star Nairobi",
+  "author": "Mukoma wa Ngugi",
+  "year": 2013,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "肯尼亚",
+  "tags": [
+    "私家侦探",
+    "政治",
+    "跨国"
+  ],
+  "intro": "2007年大选前夕，刚开张的两名侦探在恩贡森林查一具无名尸体，酒店又遭爆炸。线索一直通向大洋对岸。",
+  "keys": "Ishmael Nairobi 内罗毕",
+  "scenes": [
+    {
+      "place": "184745",
+      "role": "侦探社所在地",
+      "grade": "出版方",
+      "source": "apple-black-star-nairobi",
+      "locator": "agence de détectives à Nairobi"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

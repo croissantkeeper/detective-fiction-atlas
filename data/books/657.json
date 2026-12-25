@@ -1,0 +1,32 @@
+{
+  "id": 657,
+  "title": "Turing's Delirium",
+  "author": "Edmundo Paz Soldán",
+  "year": 2003,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "玻利维亚",
+  "tags": [
+    "黑客",
+    "密码",
+    "政治"
+  ],
+  "intro": "玻利维亚的小城里，黑客攻击政府网站，老密码专家收到一条指控他是杀人犯的信息。双方都在猜对面的人是谁。",
+  "keys": "El delirio de Turing",
+  "scenes": [
+    {
+      "place": "scene-657-弗吉蒂沃河城",
+      "role": "黑客与密码局的战场",
+      "grade": "出版方",
+      "source": "apple-turing-s-delirium",
+      "locator": "Set in a near-future Bolivia"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

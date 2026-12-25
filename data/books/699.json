@@ -1,0 +1,32 @@
+{
+  "id": 699,
+  "title": "Morituri",
+  "author": "Yasmina Khadra",
+  "year": 1997,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "阿尔及利亚",
+  "tags": [
+    "警探",
+    "战争",
+    "腐败"
+  ],
+  "intro": "内战中的阿尔及尔，警察每天出门都可能回不来。洛布警长受命寻找大亨失踪的女儿，渐渐看清谁在靠恐怖发财。",
+  "keys": "Commissaire Llob Alger",
+  "scenes": [
+    {
+      "place": "2507480",
+      "role": "洛布警长任职地",
+      "grade": "出版方",
+      "source": "apple-morituri",
+      "locator": "commissaire à Alger"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}
