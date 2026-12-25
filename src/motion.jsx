@@ -80,7 +80,7 @@ export function glide(canvas,shot,a,b){
  canvas.after(shot)
  const runs=[canvas.animate(frames.map(f=>({transformOrigin:'0 0',transform:css(f.now)})),time),
  shot.animate(frames.map(f=>({transformOrigin:'0 0',transform:css(f.old),opacity:Math.max(0,Math.min(1,(end-f.p)/(end-start)))})),time)]
- for(const el of canvas.parentNode.querySelectorAll('.pin,.geo')){
+ for(const el of canvas.parentNode.querySelectorAll('.pin,.geo,.door')){
  const x=parseFloat(el.style.left),y=parseFloat(el.style.top)
  runs.push(el.animate(frames.map(f=>({translate:`${f.now[0]*x+f.now[2]-x}px ${f.now[1]*y+f.now[3]-y}px`})),time))
  runs.push(el.animate([{opacity:0},{opacity:0,offset:.25},{}],time))

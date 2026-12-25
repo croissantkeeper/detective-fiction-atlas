@@ -108,6 +108,13 @@ def check_city(t):
     assert f'{len(vague)} 部' in t.locator('aside .meta').inner_text()
     t.locator('.leave button').first.click()
     assert t.locator('.town').count() == 0 and pins.count() == 0
+    # 全景不放入口；放大到日本后，圆点旁有东京的入口
+    t.locator('.logo').click()
+    assert t.locator('.door').count() == 0
+    t.locator('.tools button', has_text='日本').click()
+    t.locator('.door').click()
+    t.locator('.town .era', has_text='东京').wait_for()
+    t.locator('.leave button').first.click()
     t.locator('.logo').click()
 
 
