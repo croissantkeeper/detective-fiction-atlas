@@ -21,4 +21,4 @@
 
 - `src/main.jsx` 是页面与状态，`src/Map.jsx` 是地图，`src/search.js` 是检索，`src/scenes.js` 是各地插图，`src/Art.jsx` 按地点、国家、大洲依次选图。新增国家或特色城市时，在 `Art.jsx` 里指定用哪一张。
 - 年代滑块范围 1820–2025 写在 `src/main.jsx`，与 `scripts/data.py` 的 `YEARS` 要一起改。
-- `Map.jsx` 的 `presets` 决定各区域的视图范围。新增偏远地点后，要确认圆点仍在画面内。
+- `Map.jsx` 的 `presets` 决定各区域的视图范围。新增偏远地点后，要确认圆点仍在画面内，也不被右下角的缩放按钮挡住。
