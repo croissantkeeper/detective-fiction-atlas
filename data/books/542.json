@@ -1,0 +1,33 @@
+{
+  "id": 542,
+  "title": "空屋",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1903,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "密室",
+    "短篇"
+  ],
+  "intro": "公园路一位青年贵族在反锁的房间里中弹身亡，现场没有枪。华生前去查看时，撞上了一个抱着旧书的老人。",
+  "keys": "The Adventure of the Empty House 归来记",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "公园路427号",
+      "grade": "原著",
+      "source": "v2_R",
+      "locator": "427, Park Lane"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

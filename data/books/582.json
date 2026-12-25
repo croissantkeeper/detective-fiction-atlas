@@ -1,0 +1,32 @@
+{
+  "id": 582,
+  "title": "利文沃兹案",
+  "author": "安娜·凯瑟琳·格林",
+  "year": 1878,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "遗产",
+    "法庭",
+    "古典"
+  ],
+  "intro": "纽约富翁在书房中枪身亡，门户紧闭，只有家里人能够下手。两位侄女中一人继承全部财产，另一人却不肯为自己辩解。",
+  "keys": "The Leavenworth Case Anna Katharine Green",
+  "scenes": [
+    {
+      "place": "5128581",
+      "role": "第五大道的宅邸",
+      "grade": "原著",
+      "source": "pg-4047",
+      "locator": "a Fifth Avenue stage approach"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

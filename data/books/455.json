@@ -1,0 +1,32 @@
+{
+  "id": 455,
+  "title": "A Grave in Gaza",
+  "author": "Matt Rees",
+  "year": 2008,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "巴勒斯坦",
+  "tags": [
+    "教师",
+    "绑架",
+    "社会派"
+  ],
+  "intro": "优素福随联合国人员到加沙视察学校，一名同事已被关押。他想救出无辜的人，却闯进各派势力交错的泥潭。",
+  "keys": "Omar Yussef Palestine",
+  "scenes": [
+    {
+      "place": "281133",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-a-grave-in-gaza",
+      "locator": "the dark side of Gaza"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

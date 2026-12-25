@@ -1,0 +1,32 @@
+{
+  "id": 485,
+  "title": "An Elderly Lady Is Up to No Good",
+  "author": "Helene Tursten",
+  "year": 2013,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "瑞典",
+  "tags": [
+    "黑色幽默",
+    "短篇",
+    "公寓"
+  ],
+  "intro": "八十八岁的莫德无亲无故，在哥德堡市中心免租住着一套大公寓。谁要打扰她的清静，她自有一套安静利落的办法。",
+  "keys": "Äldre dam med onda avsikter Maud Göteborg",
+  "scenes": [
+    {
+      "place": "2711537",
+      "role": "莫德的公寓",
+      "grade": "出版方",
+      "source": "soho-an-elderly-lady-is-up-to-no-good",
+      "locator": "spacious apartment in downtown Gothenburg"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

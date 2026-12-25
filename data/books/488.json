@@ -1,0 +1,32 @@
+{
+  "id": 488,
+  "title": "Innocence; or, Murder on Steep Street",
+  "author": "Heda Margolius Kovály",
+  "year": 1985,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "捷克",
+  "tags": [
+    "冷战",
+    "女性群像",
+    "影院"
+  ],
+  "intro": "五十年代的布拉格，电影院女领位员海伦娜的丈夫无故入狱。影院门前出了命案，同事们各自的秘密也藏不住了。",
+  "keys": "Nevina Prague 布拉格",
+  "scenes": [
+    {
+      "place": "3067696",
+      "role": "影院所在城市",
+      "grade": "出版方",
+      "source": "soho-innocence-or-murder-on-steep-street",
+      "locator": "1950s Prague"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

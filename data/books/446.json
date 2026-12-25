@@ -1,0 +1,32 @@
+{
+  "id": 446,
+  "title": "掏摸",
+  "author": "中村文则",
+  "year": 2009,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "犯罪",
+    "都市",
+    "心理"
+  ],
+  "intro": "一个西装笔挺的扒手在东京人群里穿行，偷钱几乎成了本能。旧日同伙重新出现，交给他一件无法拒绝的活。",
+  "keys": "スリ The Thief",
+  "scenes": [
+    {
+      "place": "1850147",
+      "role": "行窃的城市",
+      "grade": "出版方",
+      "source": "soho-the-thief",
+      "locator": "he weaves in and out of Tokyo crowds"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

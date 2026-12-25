@@ -1,0 +1,32 @@
+{
+  "id": 457,
+  "title": "The Fourth Assassin",
+  "author": "Matt Rees",
+  "year": 2010,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "父子",
+    "移民",
+    "阴谋"
+  ],
+  "intro": "优素福到布鲁克林探望儿子，推开门却看见室友的无头尸体。儿子被捕后，他得在陌生的纽约替他洗清嫌疑。",
+  "keys": "Omar Yussef Brooklyn",
+  "scenes": [
+    {
+      "place": "5128581",
+      "role": "布鲁克林湾脊区",
+      "grade": "出版方",
+      "source": "soho-the-fourth-assassin",
+      "locator": "neighborhood of Bay Ridge, Brooklyn"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

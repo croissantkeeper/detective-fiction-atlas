@@ -1,0 +1,32 @@
+{
+  "id": 583,
+  "title": "旋转楼梯",
+  "author": "玛丽·罗伯茨·莱因哈特",
+  "year": 1908,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "老宅",
+    "女侦探",
+    "惊悚"
+  ],
+  "intro": "单身的蕾切尔姑妈租下一座乡间大宅过夏天，没住几天，楼梯下就出现了尸体。佣人都跑了，她偏要留下来看个究竟。",
+  "keys": "The Circular Staircase Mary Roberts Rinehart",
+  "scenes": [
+    {
+      "place": "scene-583-桑尼赛德大宅",
+      "role": "租住的乡间宅子",
+      "grade": "原著",
+      "source": "pg-434",
+      "locator": "threaten to return to Sunnyside"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

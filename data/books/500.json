@@ -1,0 +1,39 @@
+{
+  "id": 500,
+  "title": "Ratlines",
+  "author": "Stuart Neville",
+  "year": 2013,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "爱尔兰",
+  "tags": [
+    "间谍",
+    "纳粹",
+    "历史"
+  ],
+  "intro": "1963年，肯尼迪访问爱尔兰前夕，一名德国人死在海滨旅馆，几天内已是第三起。瑞安中尉奉命止住杀戮，也要守住国家的丑闻。",
+  "keys": "Albert Ryan Dublin Galway Ireland",
+  "scenes": [
+    {
+      "place": "2964180",
+      "role": "海滨旅馆一带",
+      "grade": "出版方",
+      "source": "soho-ratlines",
+      "locator": "against the rocks of Galway Bay"
+    },
+    {
+      "place": "2964574",
+      "role": "庄园所在城外",
+      "grade": "出版方",
+      "source": "soho-ratlines",
+      "locator": "his country estate outside Dublin"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

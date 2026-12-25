@@ -1,0 +1,32 @@
+{
+  "id": 503,
+  "title": "The Murder of Mr. Ma",
+  "author": "John Shen Yen Nee & SJ Rozan",
+  "year": 2024,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "历史",
+    "华工",
+    "武侠"
+  ],
+  "intro": "1924年的伦敦，腼腆的讲师老舍遇上了神探狄仁杰。昔日的一战华工接连被人刺死，两人在雾都里追着凶手跑。",
+  "keys": "狄公 老舍 Lao She Judge Dee London",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-the-murder-of-mr-ma",
+      "locator": "London, 1924. When shy academic Lao She"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

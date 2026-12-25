@@ -1,0 +1,33 @@
+{
+  "id": 586,
+  "title": "主教杀人事件",
+  "author": "S.S.范·达因",
+  "year": 1929,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "童谣",
+    "连环案",
+    "经典"
+  ],
+  "intro": "名叫罗宾的射箭手胸口中箭而死，正像童谣里的知更鸟。署名主教的字条不断寄来，下一首童谣也快要应验了。",
+  "keys": "The Bishop Murder Case Van Dine",
+  "detective": "菲洛·万斯",
+  "scenes": [
+    {
+      "place": "5128581",
+      "role": "河滨大道一带",
+      "grade": "原著",
+      "source": "pg-75157",
+      "locator": "Riverside Drive"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 568,
+  "title": "勒考克先生",
+  "author": "埃米尔·加博里奥",
+  "year": 1868,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "刑侦",
+    "身份",
+    "古典"
+  ],
+  "intro": "巴黎郊外小酒馆里三人丧命，被捕的男子自称街头艺人。年轻的勒考克从雪地脚印看出他在说谎，决心揭开他的身份。",
+  "keys": "Monsieur Lecoq",
+  "detective": "勒考克",
+  "scenes": [
+    {
+      "place": "2988507",
+      "role": "意大利门一带",
+      "grade": "原著",
+      "source": "pg-4071",
+      "locator": "the old Barriere d'Italie to the direct south of Paris"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 526,
+  "title": "杀人不难",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1939,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "村庄",
+    "连环案",
+    "经典"
+  ],
+  "intro": "火车上的老太太说，她村里有人已悄悄杀了三个，马上轮到第四个。菲茨威廉没当真，直到读到她本人的死讯。",
+  "keys": "Murder is Easy",
+  "scenes": [
+    {
+      "place": "scene-526-威奇伍德",
+      "role": "接连死人的村庄",
+      "grade": "出版方",
+      "source": "christie-murder-is-easy",
+      "locator": "quiet village of Wychwood"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

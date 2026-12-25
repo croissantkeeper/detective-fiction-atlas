@@ -1,0 +1,32 @@
+{
+  "id": 453,
+  "title": "Play the Red Queen",
+  "author": "Juris Jurjevics",
+  "year": 2020,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "越南",
+  "tags": [
+    "军警",
+    "冷战",
+    "刺客"
+  ],
+  "intro": "1963年的西贡，一名女刺客坐在摩托车后座上，一枪一个地射杀美国军官。两名军警追踪她，也撞见了自己人的腐败。",
+  "keys": "Vietnam Saigon 西贡",
+  "scenes": [
+    {
+      "place": "1566083",
+      "role": "旧称西贡，枪击案发生地",
+      "grade": "出版方",
+      "source": "soho-play-the-red-queen",
+      "locator": "trawling the boulevards of Saigon"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

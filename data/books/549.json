@@ -1,0 +1,33 @@
+{
+  "id": 549,
+  "title": "驼背人",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1893,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "军营",
+    "短篇"
+  ],
+  "intro": "奥尔德肖特的上校与妻子争吵后死在反锁的房里，妻子昏迷不醒，钥匙不见了。地毯上还留着一种奇怪动物的脚印。",
+  "keys": "The Crooked Man 回忆录",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2657540",
+      "role": "军营驻地",
+      "grade": "原著",
+      "source": "GB3",
+      "locator": "as far as Aldershot to-morrow"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

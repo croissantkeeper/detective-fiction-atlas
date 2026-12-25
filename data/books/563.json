@@ -1,0 +1,33 @@
+{
+  "id": 563,
+  "title": "怪盗绅士亚森·罗宾",
+  "author": "莫里斯·勒布朗",
+  "year": 1907,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "怪盗",
+    "短篇",
+    "巴黎"
+  ],
+  "intro": "亚森·罗宾一出场就在远洋客轮上被捕，关进桑特监狱。铁窗挡不住他，他预告了下一次盗窃，也预告了自己的越狱。",
+  "keys": "Arsène Lupin, Gentleman-Cambrioleur 侠盗",
+  "detective": "亚森·罗宾",
+  "scenes": [
+    {
+      "place": "2988507",
+      "role": "桑特监狱",
+      "grade": "原著",
+      "source": "pg-6133",
+      "locator": "No one ever escaped from the Santé"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

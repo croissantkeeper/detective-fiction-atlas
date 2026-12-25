@@ -1,0 +1,32 @@
+{
+  "id": 498,
+  "title": "Dead Lions",
+  "author": "Mick Herron",
+  "year": 2013,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "间谍",
+    "冷战",
+    "黑色幽默"
+  ],
+  "intro": "冷战时期的老特工死在牛津城外的巴士上，看似心脏病发。斯劳屋的头儿不信，一群边缘特工就此追查传说中的潜伏者。",
+  "keys": "流人 Jackson Lamb Slough House 米克·赫伦 Oxford",
+  "scenes": [
+    {
+      "place": "2640729",
+      "role": "老特工死于城外巴士",
+      "grade": "出版方",
+      "source": "soho-dead-lions",
+      "locator": "on a bus outside of Oxford"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

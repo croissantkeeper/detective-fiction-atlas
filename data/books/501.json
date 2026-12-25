@@ -1,0 +1,32 @@
+{
+  "id": 501,
+  "title": "Get Carter",
+  "author": "Ted Lewis",
+  "year": 1970,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "硬汉",
+    "复仇",
+    "兄弟"
+  ],
+  "intro": "伦敦黑帮的卡特在雨夜回到钢铁小城，参加哥哥的葬礼。警方说是酒后坠崖，他觉得说不通，决定自己去问。",
+  "keys": "Jack's Return Home Scunthorpe",
+  "scenes": [
+    {
+      "place": "2638324",
+      "role": "卡特下车的小城",
+      "grade": "出版方",
+      "source": "soho-get-carter",
+      "locator": "the mill town of Scunthorpe"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

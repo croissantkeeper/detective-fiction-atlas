@@ -1,0 +1,40 @@
+{
+  "id": 513,
+  "title": "无价之珠",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1933,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "约旦",
+  "tags": [
+    "短篇",
+    "珠宝",
+    "旅行"
+  ],
+  "intro": "一行游客从安曼前往佩特拉，路上谈起诚实是否存在。美国富翁的女儿丢了一只珍珠耳环，同行者开始互相猜疑。",
+  "keys": "The Pearl of Price Petra",
+  "detective": "帕克·派恩",
+  "scenes": [
+    {
+      "place": "Q5788",
+      "role": "游客营地",
+      "grade": "出版方",
+      "source": "christie-the-pearl-of-price-1",
+      "locator": "the camp in Petra"
+    },
+    {
+      "place": "250441",
+      "role": "出发地",
+      "grade": "出版方",
+      "source": "christie-the-pearl-of-price-1",
+      "locator": "travelling from Amman"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

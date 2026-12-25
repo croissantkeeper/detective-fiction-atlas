@@ -1,0 +1,33 @@
+{
+  "id": 540,
+  "title": "四签名",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1890,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "伦敦",
+    "福尔摩斯",
+    "宝藏"
+  ],
+  "intro": "莫斯坦小姐每年收到一颗珍珠，如今寄珠人约她见面。福尔摩斯陪她赴约，却在一座宅子里撞见密室命案和被偷走的宝藏。",
+  "keys": "The Sign of the Four 四个签名",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "上诺伍德的本地治里别墅",
+      "grade": "原著",
+      "source": "pg-2097",
+      "locator": "Pondicherry Lodge, Upper Norwood"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

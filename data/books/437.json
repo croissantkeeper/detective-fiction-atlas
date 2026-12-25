@@ -1,0 +1,33 @@
+{
+  "id": 437,
+  "title": "Love Songs from a Shallow Grave",
+  "author": "Colin Cotterill",
+  "year": 2010,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "老挝",
+  "tags": [
+    "法医",
+    "连环案",
+    "历史"
+  ],
+  "intro": "三名年轻女子先后死于击剑用的剑下。西里医生还没理清头绪，就被派往柬埔寨出访，那边等着他的是另一种恐怖。",
+  "keys": "Laos Cambodia",
+  "detective": "西里医生",
+  "scenes": [
+    {
+      "place": "scene-437-柬埔寨",
+      "role": "外交出访地",
+      "grade": "出版方",
+      "source": "soho-love-songs-from-a-shallow-grave",
+      "locator": "he is whisked away to Cambodia"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

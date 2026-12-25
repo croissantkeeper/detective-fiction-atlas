@@ -3,12 +3,12 @@ import {Plus,Minus,LocateFixed} from 'lucide-react'
 import data from './geo.json'
 const paths=Object.fromEntries(Object.entries(data).map(([k,v])=>[k,new Path2D(v)]))
 const labels=[[-107,54,'加拿大'],[-100,37,'美国'],[-58,-14,'南 美 洲'],[-37,36,'大 西 洋'],[17,10,'非 洲'],[77,45,'亚 洲'],[25,53,'欧 洲'],[98,62,'俄 罗 斯'],[102,32,'中国'],[80,20,'印度'],[8,28,'撒哈拉沙漠'],[48,25,'沙特阿拉伯'],[109,47,'蒙古'],[134,-23,'澳大利亚'],[76,-9,'印 度 洋'],[162,13,'太 平 洋'],[-42,71,'格陵兰'],[138,39,'日本'],[12,43,'意大利'],[10,51,'德国'],[-4,40,'西班牙'],[3,46,'法国'],[-3,55,'英国'],[30,26,'埃及'],[35,39,'土耳其']]
-const presets={全球:[34,-13,320],日本:[137,36,21],中国:[114,31,37],欧洲:[7.5,50.5,37],亚洲:[90,31,126],非洲:[15,-8,78],北美洲:[-91,33,76],南美洲:[-59,-21,57],大洋洲:[158,-34,65],南极洲:[-36,-79,110]}
+const presets={全球:[34,-13,320],日本:[137,36,21],中国:[107,32,50],欧洲:[14.5,49.5,54],亚洲:[90,31,126],非洲:[15,-2,78],北美洲:[-91,33,76],南美洲:[-56,-19,72],大洋洲:[158,-34,65],南极洲:[-36,-79,110]}
 export default function Atlas({points,selected,onPick,focus,region,night}){
  const ref=useRef(),drag=useRef({}),[size,resize]=useState([1000,700]),[cam,set]=useState(null)
  const [w,h]=size,mobile=w<=760,left=mobile?0:Math.max(360,Math.min(w*.3,396)),[cx,cy,span]=presets[region]
  const global=region==='全球'
- const base=[cx,cy,Math.min((w-left)/span,global?(h-155)/198:(h-130)/(region==='非洲'?62:region==='南极洲'?36:region==='亚洲'?65:span*.65))]
+ const base=[cx,cy,Math.min((w-left)/span,global?(h-155)/198:(h-130)/(region==='非洲'?95:region==='南极洲'?36:region==='亚洲'?65:span*.65))]
  const ratio=global?Math.min(1.45,(h-155)/(150*base[2])):1.33
  const [lon,lat,s]=cam||base,ox=(w+left)/2-lon*s,oy=h*.5+lat*s*ratio
  function zoom(f,x=(w+left)/2,y=h/2){

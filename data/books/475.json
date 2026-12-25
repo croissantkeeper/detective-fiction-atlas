@@ -1,0 +1,32 @@
+{
+  "id": 475,
+  "title": "Murder on the Red River",
+  "author": "Marcie R. Rendon",
+  "year": 2017,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "原住民",
+    "农场",
+    "女侦探"
+  ],
+  "intro": "十九岁的凯什白天开卡车运粮，晚上打台球。田里发现一具原住民男子的尸体后，她的梦境和直觉帮老警长找到了方向。",
+  "keys": "Cash Blackbear Fargo North Dakota",
+  "scenes": [
+    {
+      "place": "5059163",
+      "role": "主角的住处",
+      "grade": "出版方",
+      "source": "soho-murder-on-the-red-river",
+      "locator": "She lives in Fargo, North Dakota"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

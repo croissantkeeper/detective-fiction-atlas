@@ -1,0 +1,33 @@
+{
+  "id": 522,
+  "title": "谋杀启事",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1950,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "村庄",
+    "聚会",
+    "经典"
+  ],
+  "intro": "村报登出启事，预告某日傍晚六点半将有一场谋杀。邻居们以为是游戏，准时登门，灯灭之后真的响起了枪声。",
+  "keys": "A Murder is Announced",
+  "detective": "马普尔小姐",
+  "scenes": [
+    {
+      "place": "scene-522-奇平克莱格霍恩",
+      "role": "小围场所在村庄",
+      "grade": "出版方",
+      "source": "christie-a-murder-is-announced",
+      "locator": "villagers of Chipping Cleghorn"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

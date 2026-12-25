@@ -1,0 +1,33 @@
+{
+  "id": 541,
+  "title": "波西米亚丑闻",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1891,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "短篇",
+    "伦敦"
+  ],
+  "intro": "波西米亚国王有一张合影落在歌剧演员艾琳·艾德勒手中，担心婚事告吹。福尔摩斯乔装上门，要找出照片藏在哪里。",
+  "keys": "A Scandal in Bohemia Irene Adler",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "圣约翰伍德的布里奥尼小屋",
+      "grade": "原著",
+      "source": "v2_D",
+      "locator": "Briony Lodge, Serpentine Avenue"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

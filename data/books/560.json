@@ -1,0 +1,33 @@
+{
+  "id": 560,
+  "title": "失窃的信",
+  "author": "埃德加·爱伦·坡",
+  "year": 1844,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "短篇",
+    "巴黎",
+    "经典"
+  ],
+  "intro": "大臣当面偷走一封要命的信，警察把他的住处翻了个底朝天也没找到。杜宾听完搜查经过，觉得问题出在警察想得太深。",
+  "keys": "The Purloined Letter",
+  "detective": "杜宾",
+  "scenes": [
+    {
+      "place": "2988507",
+      "role": "杜宾的住处",
+      "grade": "原著",
+      "source": "pg-2148",
+      "locator": "At Paris, just"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

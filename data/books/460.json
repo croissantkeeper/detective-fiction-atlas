@@ -1,0 +1,32 @@
+{
+  "id": 460,
+  "title": "The Singer from Memphis",
+  "author": "Gary Corby",
+  "year": 2016,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "埃及",
+  "tags": [
+    "古希腊",
+    "历史",
+    "旅行"
+  ],
+  "intro": "历史学家希罗多德要去埃及旅行，雇了雅典侦探尼科同行护卫。一路上刺客与间谍不断，客人显然没把话说全。",
+  "keys": "Nicolaos Diotima Egypt Herodotus",
+  "scenes": [
+    {
+      "place": "Q5715",
+      "role": "书名所指的古城",
+      "grade": "出版方",
+      "source": "soho-the-singer-from-memphis",
+      "locator": "The Singer from Memphis"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

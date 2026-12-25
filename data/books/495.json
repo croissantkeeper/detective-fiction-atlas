@@ -1,0 +1,32 @@
+{
+  "id": 495,
+  "title": "The Last Detective",
+  "author": "Peter Lovesey",
+  "year": 1991,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "警探",
+    "湖泊",
+    "失踪"
+  ],
+  "intro": "巴斯附近的湖中浮起一具无名女尸，没有伤痕，也没人认领。固执的戴蒙德警司信不过电脑，坚持用老办法查下去。",
+  "keys": "最后的侦探 彼得·拉佛西 Peter Diamond Bath",
+  "scenes": [
+    {
+      "place": "2656173",
+      "role": "案发湖泊所在地区",
+      "grade": "出版方",
+      "source": "soho-the-last-detective-deluxe-edition",
+      "locator": "in a lake near Bath"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

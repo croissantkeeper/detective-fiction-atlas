@@ -1,0 +1,33 @@
+{
+  "id": 555,
+  "title": "临终的侦探",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1913,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "毒药",
+    "短篇"
+  ],
+  "intro": "房东太太来报信，说福尔摩斯染上怪病，眼看要不行了。华生赶到床前，他却不许靠近，只要华生去请一位外行专家。",
+  "keys": "The Dying Detective 最后致意",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "罗瑟希德的染病处",
+      "grade": "原著",
+      "source": "pg-2347",
+      "locator": "at Rotherhithe, in an alley near the river"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

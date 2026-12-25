@@ -1,0 +1,33 @@
+{
+  "id": 523,
+  "title": "藏书室女尸之谜",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1942,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "庄园",
+    "经典",
+    "身份"
+  ],
+  "intro": "清晨七点，班特里夫妇发现书房里躺着一个陌生的金发姑娘。为了平息流言，他们请来老朋友马普尔小姐。",
+  "keys": "The Body in the Library",
+  "detective": "马普尔小姐",
+  "scenes": [
+    {
+      "place": "scene-523-班特里家的书房",
+      "role": "发现尸体处",
+      "grade": "出版方",
+      "source": "christie-the-body-in-the-library",
+      "locator": "the body of a young woman in their library"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

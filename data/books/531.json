@@ -1,0 +1,32 @@
+{
+  "id": 531,
+  "title": "闪光的氰化物",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1945,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "毒杀",
+    "聚会",
+    "经典"
+  ],
+  "intro": "一年前，罗斯玛丽在伦敦西区的餐厅中毒身亡。如今同一批人围坐同一张桌子，空位前摆着一枝迷迭香。",
+  "keys": "Sparkling Cyanide",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "西区餐厅",
+      "grade": "出版方",
+      "source": "christie-sparkling-cyanide",
+      "locator": "fatally poisoned in a West End restaurant"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

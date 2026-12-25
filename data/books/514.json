@@ -1,0 +1,40 @@
+{
+  "id": 514,
+  "title": "巴格达之门",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1933,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "叙利亚",
+  "tags": [
+    "短篇",
+    "旅行",
+    "封闭空间"
+  ],
+  "intro": "帕克·派恩乘长途汽车穿越叙利亚沙漠，从大马士革前往巴格达。一名心事重重的军官想找他谈谈，还没开口就死在车上。",
+  "keys": "The Gate of Baghdad Damascus",
+  "detective": "帕克·派恩",
+  "scenes": [
+    {
+      "place": "170654",
+      "role": "出发地",
+      "grade": "出版方",
+      "source": "christie-the-gate-of-baghdad",
+      "locator": "from Damascus to Baghdad"
+    },
+    {
+      "place": "98182",
+      "role": "目的地",
+      "grade": "出版方",
+      "source": "christie-the-gate-of-baghdad",
+      "locator": "from Damascus to Baghdad"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 519,
+  "title": "赫斯珀里得斯的金苹果",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1940,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "爱尔兰",
+  "tags": [
+    "短篇",
+    "盗窃",
+    "修道院"
+  ],
+  "intro": "收藏家拍下的古董酒杯多年前被盗，至今没有下落。波洛接手这件旧案，循着赌徒的踪迹找到爱尔兰的一座修道院。",
+  "keys": "The Apples of Hesperides Labours of Hercules",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-519-爱尔兰",
+      "role": "修道院所在国",
+      "grade": "出版方",
+      "source": "christie-the-apples-of-hesperides",
+      "locator": "The mystery takes Poirot to Ireland"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

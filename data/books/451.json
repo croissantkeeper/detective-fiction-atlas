@@ -1,0 +1,32 @@
+{
+  "id": 451,
+  "title": "The Lord of Death",
+  "author": "Eliot Pattison",
+  "year": 2009,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "高山",
+    "冤案",
+    "父子"
+  ],
+  "intro": "旅游部长在珠穆朗玛峰的山坡上遇刺，一名无辜者被捕。曾是北京调查员的单道云必须找出真凶，因为只有那人能救他的儿子。",
+  "keys": "Inspector Shan Everest Tibet 西藏",
+  "scenes": [
+    {
+      "place": "Q513",
+      "role": "案发山坡",
+      "grade": "出版方",
+      "source": "soho-the-lord-of-death-an-inspector-shan-investigation-set-in-tibet",
+      "locator": "assassinated on the slope of Everest"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

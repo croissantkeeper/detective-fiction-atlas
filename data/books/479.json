@@ -1,0 +1,32 @@
+{
+  "id": 479,
+  "title": "Murder in Belleville",
+  "author": "Cara Black",
+  "year": 2000,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "女侦探",
+    "移民",
+    "爆炸"
+  ],
+  "intro": "朋友打来求救电话，艾梅赶到美丽城时，一辆汽车正好爆炸。死者是朋友丈夫的情妇，朋友却坚称自己什么都不知道。",
+  "keys": "Aimée Leduc Paris 美丽城",
+  "scenes": [
+    {
+      "place": "2988507",
+      "role": "美丽城",
+      "grade": "出版方",
+      "source": "soho-murder-in-belleville",
+      "locator": "Leduc investigation set in Paris"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

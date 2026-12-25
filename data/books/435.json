@@ -1,0 +1,33 @@
+{
+  "id": 435,
+  "title": "The Coroner's Lunch",
+  "author": "Colin Cotterill",
+  "year": 2004,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "老挝",
+  "tags": [
+    "法医",
+    "历史",
+    "黑色幽默"
+  ],
+  "intro": "七十二岁的西里医生被硬派去当老挝唯一的国家验尸官。设备短缺、上司无能，送来的尸体却一具比一具不好交代。",
+  "keys": "验尸官的午餐 Laos",
+  "detective": "西里医生",
+  "scenes": [
+    {
+      "place": "1651944",
+      "role": "验尸官任职的首都",
+      "grade": "出版方",
+      "source": "soho-the-coroners-lunch",
+      "locator": "Vientiane, Two Weeks Later"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

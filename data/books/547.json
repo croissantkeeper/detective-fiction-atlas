@@ -1,0 +1,33 @@
+{
+  "id": 547,
+  "title": "海军协定",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1893,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "失窃",
+    "短篇"
+  ],
+  "intro": "外交部职员离开座位片刻，桌上的机密协定就不见了。他一病数周，从沃金写信向老同学华生求救。",
+  "keys": "The Naval Treaty 回忆录",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2633709",
+      "role": "失主的家",
+      "grade": "原著",
+      "source": "GB3",
+      "locator": "Briarbrae, Woking"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

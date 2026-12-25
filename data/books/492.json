@@ -1,0 +1,32 @@
+{
+  "id": 492,
+  "title": "Flowers Over the Inferno",
+  "author": "Ilaria Tuti",
+  "year": 2018,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "意大利",
+  "tags": [
+    "山区",
+    "女侦探",
+    "心理"
+  ],
+  "intro": "阿尔卑斯山镇附近出现手法残忍的命案。年过六十的泰蕾莎警司擅长描摹凶手，却发现自己的记忆开始靠不住了。",
+  "keys": "Fiori sopra l'inferno Teresa Battaglia",
+  "scenes": [
+    {
+      "place": "scene-492-意大利阿尔卑斯山",
+      "role": "山镇所在山区",
+      "grade": "出版方",
+      "source": "soho-flowers-over-the-inferno",
+      "locator": "set in the Italian Alps"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

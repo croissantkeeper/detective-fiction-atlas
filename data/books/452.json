@@ -1,0 +1,32 @@
+{
+  "id": 452,
+  "title": "Smaller and Smaller Circles",
+  "author": "F. H. Batacan",
+  "year": 2002,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "菲律宾",
+  "tags": [
+    "连环案",
+    "神父",
+    "社会派"
+  ],
+  "intro": "马尼拉的垃圾山边接连发现少年的尸体，警方无力也无心深究。两位耶稣会神父用法医和心理学知识，自己追查凶手。",
+  "keys": "Philippines Payatas",
+  "scenes": [
+    {
+      "place": "1701668",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-smaller-and-smaller-circles",
+      "locator": "on the hunt through Manila"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": 447,
+  "title": "The Satapur Moonstone",
+  "author": "Sujata Massey",
+  "year": 2019,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "印度",
+  "tags": [
+    "女侦探",
+    "王室",
+    "历史"
+  ],
+  "intro": "1922年雨季，深山里的土邦接连失去君主和长子，人们说是诅咒。孟买唯一的女律师进宫调停，发现年幼的继承人也不安全。",
+  "keys": "Perveen Mistry India Bombay",
+  "scenes": [
+    {
+      "place": "1275339",
+      "role": "女律师执业地",
+      "grade": "出版方",
+      "source": "soho-the-satapur-moonstone",
+      "locator": "Bombay's only female lawyer"
+    },
+    {
+      "place": "scene-447-萨塔普尔",
+      "role": "山中土邦",
+      "grade": "出版方",
+      "source": "soho-the-satapur-moonstone",
+      "locator": "the princely state of Satapur"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

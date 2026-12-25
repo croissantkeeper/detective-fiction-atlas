@@ -1,0 +1,33 @@
+{
+  "id": 509,
+  "title": "波伦萨海湾事件",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1935,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "西班牙",
+  "tags": [
+    "短篇",
+    "海岸",
+    "喜剧"
+  ],
+  "intro": "帕克·派恩在马略卡岛度假，还是被人认了出来。一位母亲求他拆散儿子的婚事，他想出了一个不动声色的办法。",
+  "keys": "Problem at Pollensa Bay Mallorca",
+  "detective": "帕克·派恩",
+  "scenes": [
+    {
+      "place": "scene-509-马略卡岛",
+      "role": "度假海岛",
+      "grade": "出版方",
+      "source": "christie-problem-at-pollensa-bay-1",
+      "locator": "Holidaying Mallorca"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

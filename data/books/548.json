@@ -1,0 +1,33 @@
+{
+  "id": 548,
+  "title": "赖盖特之谜",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1893,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "乡间",
+    "短篇"
+  ],
+  "intro": "过度劳累的福尔摩斯到赖盖特休养，附近接连失窃，又有马车夫被枪杀。死者手里攥着一角撕下的纸条。",
+  "keys": "The Reigate Squires Puzzle 回忆录",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2639506",
+      "role": "休养地",
+      "grade": "原著",
+      "source": "GB3",
+      "locator": "a house near Reigate in Surrey"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

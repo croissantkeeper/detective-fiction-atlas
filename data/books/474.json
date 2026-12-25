@@ -1,0 +1,32 @@
+{
+  "id": 474,
+  "title": "Black Hornet",
+  "author": "James Sallis",
+  "year": 1994,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "硬汉",
+    "狙击",
+    "民权"
+  ],
+  "intro": "六十年代的新奥尔良，狙击手已射杀五人，第六个人倒下时格里芬就站在她身旁。他与她素不相识，却决定讨个说法。",
+  "keys": "Lew Griffin New Orleans",
+  "scenes": [
+    {
+      "place": "4335045",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-black-hornet",
+      "locator": "1960s New Orleans"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

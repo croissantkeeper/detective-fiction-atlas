@@ -1,0 +1,32 @@
+{
+  "id": 538,
+  "title": "七面钟之谜",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1929,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "庄园",
+    "结社",
+    "冒险"
+  ],
+  "intro": "为了捉弄爱睡懒觉的客人，大家在他房里放了八只闹钟。第二天早上少了一只，那人也没有醒来。",
+  "keys": "The Seven Dials Mystery",
+  "scenes": [
+    {
+      "place": "scene-538-摆着闹钟的客房",
+      "role": "命案现场",
+      "grade": "出版方",
+      "source": "christie-the-seven-dials-mystery",
+      "locator": "Eight alarm clocks were set to go off"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

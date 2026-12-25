@@ -1,0 +1,33 @@
+{
+  "id": 529,
+  "title": "破镜谋杀案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1962,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "电影",
+    "毒杀",
+    "经典"
+  ],
+  "intro": "热情的影迷在招待会上缠着女明星说个不停，片刻后便毒发身亡。马普尔小姐想知道，女明星当时究竟看见了什么。",
+  "keys": "The Mirror Crack'd from Side to Side",
+  "detective": "马普尔小姐",
+  "scenes": [
+    {
+      "place": "scene-529-玛丽娜·格雷格的宅邸",
+      "role": "招待会现场",
+      "grade": "出版方",
+      "source": "christie-the-mirror-crackd-from-side-to-side",
+      "locator": "the glamorous Marina Gregg"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

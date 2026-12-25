@@ -1,0 +1,33 @@
+{
+  "id": 512,
+  "title": "德尔斐神谕",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1933,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "希腊",
+  "tags": [
+    "短篇",
+    "绑架",
+    "旅行"
+  ],
+  "intro": "彼得斯太太陪儿子游览德尔斐，儿子却被绑匪扣下。同住旅馆的一位先生自称能帮忙，他的名字是帕克·派恩。",
+  "keys": "The Oracle at Delphi",
+  "detective": "帕克·派恩",
+  "scenes": [
+    {
+      "place": "263219",
+      "role": "旅馆所在地",
+      "grade": "出版方",
+      "source": "christie-the-oracle-at-delphi-1",
+      "locator": "In Delphi, he learns"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

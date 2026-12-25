@@ -1,0 +1,32 @@
+{
+  "id": 570,
+  "title": "箭屋",
+  "author": "A.E.W.梅森",
+  "year": 1924,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "毒杀",
+    "遗产",
+    "经典"
+  ],
+  "intro": "第戎的富孀去世，亲戚指控养女用箭毒谋害。伦敦律师赶来帮忙，阿诺探长则看出宅里每个人都有所隐瞒。",
+  "keys": "The House of the Arrow Hanaud 阿诺探长",
+  "scenes": [
+    {
+      "place": "3021372",
+      "role": "箭屋所在城市",
+      "grade": "原著",
+      "source": "pg-67514",
+      "locator": "it bore the postmark of Dijon"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 473,
+  "title": "Crashed",
+  "author": "Timothy Hallinan",
+  "year": 2012,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "窃贼",
+    "喜剧",
+    "电影"
+  ],
+  "intro": "窃贼朱尼尔遭人勒索，被迫替罪犯当侦探，保护一部电影顺利开拍。看到女主角的落魄处境后，他开始犹豫该站哪边。",
+  "keys": "Junior Bender Hollywood Los Angeles 好莱坞",
+  "scenes": [
+    {
+      "place": "5368361",
+      "role": "好莱坞片场一带",
+      "grade": "出版方",
+      "source": "soho-crashed",
+      "locator": "hilarious Hollywood mystery"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": 483,
+  "title": "The Torso",
+  "author": "Helene Tursten",
+  "year": 2000,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "瑞典",
+  "tags": [
+    "女侦探",
+    "连环案",
+    "刑警"
+  ],
+  "intro": "瑞典海滩上漂来一具残缺的躯干，丹麦警方手里也有一桩相似的悬案。胡斯越过海峡协查，身边的人却开始遇害。",
+  "keys": "Tatuerad torso Irene Huss Göteborg",
+  "scenes": [
+    {
+      "place": "2711537",
+      "role": "侦办警局所在地",
+      "grade": "出版方",
+      "source": "soho-the-torso",
+      "locator": "Irene Huss of the Göteborg Police"
+    },
+    {
+      "place": "2618425",
+      "role": "跨国协查地",
+      "grade": "出版方",
+      "source": "soho-the-torso",
+      "locator": "the underbelly of Copenhagen"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

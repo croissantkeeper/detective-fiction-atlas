@@ -1,0 +1,32 @@
+{
+  "id": 458,
+  "title": "The Song Dog",
+  "author": "James McClure",
+  "year": 1991,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "南非",
+  "tags": [
+    "警探",
+    "乡村",
+    "种族隔离"
+  ],
+  "intro": "1962年，克雷默警官被派往祖鲁兰的尘土小镇，调查一名警长的死。他在那里遇见正在追凶的祖鲁警员宗迪，两人从此相识。",
+  "keys": "Kramer Zondi South Africa",
+  "scenes": [
+    {
+      "place": "scene-458-贾菲尼",
+      "role": "祖鲁兰北部小镇",
+      "grade": "出版方",
+      "source": "soho-the-song-dog",
+      "locator": "a small, dusty town in northern Zululand"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

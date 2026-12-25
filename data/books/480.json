@@ -1,0 +1,32 @@
+{
+  "id": 480,
+  "title": "Murder in Montmartre",
+  "author": "Cara Black",
+  "year": 2006,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "女侦探",
+    "冤案",
+    "警察"
+  ],
+  "intro": "女警劳尔倒在积雪的屋顶上，搭档在一旁中枪身亡，她因此被捕。艾梅为了救这位儿时好友，独自在蒙马特尔追查。",
+  "keys": "Aimée Leduc Paris 蒙马特尔",
+  "scenes": [
+    {
+      "place": "2988507",
+      "role": "蒙马特尔",
+      "grade": "出版方",
+      "source": "soho-murder-in-montmartre",
+      "locator": "Parisian P.I."
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

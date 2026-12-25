@@ -1,0 +1,32 @@
+{
+  "id": 521,
+  "title": "怪屋",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1949,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "家族",
+    "大宅",
+    "经典"
+  ],
+  "intro": "伦敦的希腊裔富翁死于注射，一大家子都住在那座歪斜的宅子里。孙女的未婚夫想查明真相，全家人却只愿怪罪年轻的遗孀。",
+  "keys": "Crooked House",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "富翁的宅邸",
+      "grade": "出版方",
+      "source": "christie-crooked-house",
+      "locator": "found dead at his London home"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

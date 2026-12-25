@@ -1,0 +1,32 @@
+{
+  "id": 439,
+  "title": "The Fear Artist",
+  "author": "Timothy Hallinan",
+  "year": 2012,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "泰国",
+  "tags": [
+    "逃亡",
+    "作家",
+    "阴谋"
+  ],
+  "intro": "旅行作家拉弗蒂在曼谷街头被人撞倒，那人随即死在他怀里。从这一刻起，追查死者的人也盯上了他。",
+  "keys": "Thailand Poke Rafferty",
+  "scenes": [
+    {
+      "place": "1609350",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-the-fear-artist",
+      "locator": "An accidental collision on a Bangkok sidewalk"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

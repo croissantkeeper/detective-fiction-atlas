@@ -1,0 +1,39 @@
+{
+  "id": 577,
+  "title": "谜桶",
+  "author": "F.W.克劳夫兹",
+  "year": 1920,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "警探",
+    "不在场证明",
+    "经典"
+  ],
+  "intro": "伦敦码头卸货时摔裂了一只木桶，里面露出金币和一只女人的手。木桶随后被人领走，警察追着它往返英法两地。",
+  "keys": "The Cask 桶子 Freeman Wills Crofts",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "圣凯瑟琳码头",
+      "grade": "原著",
+      "source": "pg-59854",
+      "locator": "His goal was St. Katherine's Docks"
+    },
+    {
+      "place": "2988507",
+      "role": "木桶上的地址",
+      "grade": "原著",
+      "source": "pg-59854",
+      "locator": "Grenelle, Paris"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

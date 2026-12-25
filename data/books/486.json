@@ -1,0 +1,32 @@
+{
+  "id": 486,
+  "title": "Frozen Assets",
+  "author": "Quentin Bates",
+  "year": 2011,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "冰岛",
+  "tags": [
+    "女侦探",
+    "渔村",
+    "金融"
+  ],
+  "intro": "冰岛渔村的港口漂来一具无名男尸，上面希望当作醉酒溺水了事。女警官贡希尔迪尔不肯放手，一路查到了首都的生意场。",
+  "keys": "Frozen Out Gunnhildur Iceland",
+  "scenes": [
+    {
+      "place": "scene-486-赫瓦尔维克",
+      "role": "渔村港口",
+      "grade": "出版方",
+      "source": "soho-frozen-assets",
+      "locator": "ever been used before in Hvalvík"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

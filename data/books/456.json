@@ -1,0 +1,32 @@
+{
+  "id": 456,
+  "title": "The Samaritan's Secret",
+  "author": "Matt Rees",
+  "year": 2009,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "巴勒斯坦",
+  "tags": [
+    "宗教",
+    "教师",
+    "小镇"
+  ],
+  "intro": "撒马利亚人只剩几百名信徒，其中一人遭到杀害。优素福在纳布卢斯老城走访，发现死者手里掌握着一大笔钱的去向。",
+  "keys": "Omar Yussef Palestine Samaritan",
+  "scenes": [
+    {
+      "place": "282615",
+      "role": "撒马利亚人社区",
+      "grade": "出版方",
+      "source": "soho-the-samaritans-secret",
+      "locator": "Samaritan community at Nablus"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

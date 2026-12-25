@@ -1,0 +1,33 @@
+{
+  "id": 539,
+  "title": "清洁女工之死",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1952,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "村庄",
+    "冤案",
+    "经典"
+  ],
+  "intro": "打杂的麦金蒂太太被人击打致死，房客很快被判有罪。办案的警官心里不踏实，请波洛去村里再找一遍答案。",
+  "keys": "Mrs McGinty's Dead",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-539-麦金蒂太太的住处",
+      "role": "命案现场",
+      "grade": "出版方",
+      "source": "christie-mrs-mcgintys-dead",
+      "locator": "The real Mrs McGinty was killed"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

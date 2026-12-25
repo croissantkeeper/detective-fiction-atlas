@@ -1,0 +1,32 @@
+{
+  "id": 442,
+  "title": "The Door to Bitterness",
+  "author": "Martin Limón",
+  "year": 2005,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "韩国",
+  "tags": [
+    "军警",
+    "都市",
+    "追踪"
+  ],
+  "intro": "军方调查员苏埃尼奥的证件和配枪落到别人手里，随后有人拿它们作案。他和搭档钻进七十年代首尔的后巷，要把东西追回来。",
+  "keys": "Sueño Bascom Seoul",
+  "scenes": [
+    {
+      "place": "1835848",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-the-door-to-bitterness",
+      "locator": "Seoul, 1970s"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

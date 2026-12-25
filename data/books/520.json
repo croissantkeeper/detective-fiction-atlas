@@ -1,0 +1,33 @@
+{
+  "id": 520,
+  "title": "康沃尔谜案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1923,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "短篇",
+    "毒杀",
+    "家庭"
+  ],
+  "intro": "一位太太怀疑丈夫在慢慢毒死自己，专程来向波洛求助。第二天波洛赶到康沃尔时，还是晚了一步。",
+  "keys": "The Cornish Mystery Cornwall",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-520-康沃尔",
+      "role": "委托人住处",
+      "grade": "出版方",
+      "source": "christie-the-cornish-mystery",
+      "locator": "slowly poisoning her"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 581,
+  "title": "褐衣男子",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1924,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "南非",
+  "tags": [
+    "冒险",
+    "阴谋",
+    "旅行"
+  ],
+  "intro": "安妮在地铁站目睹一人触电身亡，捡到一张写着船名的纸条。她花光积蓄登上开往开普敦的客轮，去追一个褐衣男子。",
+  "keys": "The Man in the Brown Suit",
+  "scenes": [
+    {
+      "place": "3369157",
+      "role": "客轮目的地",
+      "grade": "原著",
+      "source": "pg-61168",
+      "locator": "from Southampton. Cape Town?"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

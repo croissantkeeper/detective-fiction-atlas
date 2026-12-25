@@ -1,0 +1,32 @@
+{
+  "id": 476,
+  "title": "Death in the Off-Season",
+  "author": "Francine Mathews",
+  "year": 1994,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "岛屿",
+    "女侦探",
+    "家族"
+  ],
+  "intro": "旅游季已过的楠塔基特岛，富家子弟死在雾中的蔓越莓沼泽。警长的女儿梅丽第一次主办命案，岛上的旧怨一件件浮出。",
+  "keys": "Merry Folger Nantucket",
+  "scenes": [
+    {
+      "place": "4944903",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-death-in-the-off-season",
+      "locator": "tiny community of Nantucket"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

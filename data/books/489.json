@@ -1,0 +1,32 @@
+{
+  "id": 489,
+  "title": "Potsdam Station",
+  "author": "David Downing",
+  "year": 2010,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "德国",
+  "tags": [
+    "二战",
+    "间谍",
+    "父子"
+  ],
+  "intro": "1945年4月，苏军逼近柏林，记者罗素想方设法回城寻找恋人和儿子。三个人困在同一座将要陷落的城市，彼此不知生死。",
+  "keys": "John Russell Berlin",
+  "scenes": [
+    {
+      "place": "2950159",
+      "role": "即将陷落的城市",
+      "grade": "出版方",
+      "source": "soho-potsdam-station",
+      "locator": "Berlin has become the most dangerous place on earth"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

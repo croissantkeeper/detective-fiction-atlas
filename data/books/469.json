@@ -1,0 +1,32 @@
+{
+  "id": 469,
+  "title": "Chinatown Beat",
+  "author": "Henry Chang",
+  "year": 2006,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "警探",
+    "移民",
+    "帮派"
+  ],
+  "intro": "华裔警探余杰克调回纽约唐人街，儿时伙伴成了帮派分子，父亲病重。孩童遇袭与情妇失踪两案，同时压到他肩上。",
+  "keys": "Jack Yu New York Chinatown 华埠",
+  "scenes": [
+    {
+      "place": "5128581",
+      "role": "曼哈顿唐人街",
+      "grade": "出版方",
+      "source": "soho-chinatown-beat",
+      "locator": "transferred to New York's Chinatown"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

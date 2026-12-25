@@ -1,0 +1,33 @@
+{
+  "id": 535,
+  "title": "复仇女神",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1971,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "旅行",
+    "旧案",
+    "经典"
+  ],
+  "intro": "已故的富翁写信请马普尔小姐查一桩案子，却没说是什么案、在哪里、涉及谁。她按信中安排踏上旅程，边走边猜。",
+  "keys": "Nemesis",
+  "detective": "马普尔小姐",
+  "scenes": [
+    {
+      "place": "scene-535-拉斐尔先生安排的旅程",
+      "role": "调查途中",
+      "grade": "出版方",
+      "source": "christie-nemesis",
+      "locator": "the recently deceased Mr Rafiel"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

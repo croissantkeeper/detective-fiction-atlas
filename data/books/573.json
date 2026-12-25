@@ -1,0 +1,32 @@
+{
+  "id": 573,
+  "title": "角落里的老人",
+  "author": "奥希兹女男爵",
+  "year": 1908,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "安乐椅侦探",
+    "短篇",
+    "经典"
+  ],
+  "intro": "茶室角落里坐着一位老人，一边给细绳打结，一边向女记者解说警方破不了的案子。他从不去现场，也从不报警。",
+  "keys": "The Old Man in the Corner Baroness Orczy",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "诺福克街的茶室",
+      "grade": "原著",
+      "source": "pg-10556",
+      "locator": "the Norfolk Street branch"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

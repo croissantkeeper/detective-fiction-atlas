@@ -1,0 +1,33 @@
+{
+  "id": 436,
+  "title": "Disco for the Departed",
+  "author": "Colin Cotterill",
+  "year": 2006,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "老挝",
+  "tags": [
+    "法医",
+    "山区",
+    "旧案"
+  ],
+  "intro": "新政权的庆典在即，总统旧日藏身的山洞外，水泥步道里伸出一只手臂。西里医生奉命进山，查明死者是谁、又如何被封在里面。",
+  "keys": "Laos",
+  "detective": "西里医生",
+  "scenes": [
+    {
+      "place": "scene-436-华潘省",
+      "role": "总统旧居所在的山区",
+      "grade": "出版方",
+      "source": "soho-disco-for-the-departed",
+      "locator": "mountains of Huaphan Province"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

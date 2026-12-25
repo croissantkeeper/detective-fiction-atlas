@@ -1,0 +1,32 @@
+{
+  "id": 562,
+  "title": "特伦特最后一案",
+  "author": "E.C.本特利",
+  "year": 1913,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "记者",
+    "庄园",
+    "经典"
+  ],
+  "intro": "美国金融巨头死在英国海边的别墅里，衣着古怪，没戴假牙。画家兼记者特伦特推理得漂亮，却爱上了死者的遗孀。",
+  "keys": "Trent's Last Case Edmund Clerihew Bentley",
+  "scenes": [
+    {
+      "place": "scene-562-白山墙别墅",
+      "role": "马尔斯通的案发处",
+      "grade": "原著",
+      "source": "pg-2568",
+      "locator": "I would not go to White Gables"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

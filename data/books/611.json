@@ -1,0 +1,32 @@
+{
+  "id": 611,
+  "title": "脑髓地狱",
+  "author": "梦野久作",
+  "year": 1935,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "精神病院",
+    "记忆",
+    "奇书"
+  ],
+  "intro": "一个青年在九州帝国大学的病房里醒来，不记得自己是谁。教授递给他一叠文件，说答案都在里面，只是得自己认出来。",
+  "keys": "ドグラ・マグラ 夢野久作 Dogra Magra",
+  "scenes": [
+    {
+      "place": "1863967",
+      "role": "九州帝国大学",
+      "grade": "原著",
+      "source": "aozora-2093_28841",
+      "locator": "九州帝国大学"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

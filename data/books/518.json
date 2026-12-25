@@ -1,0 +1,32 @@
+{
+  "id": 518,
+  "title": "马恩岛的黄金",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1930,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国属地马恩岛",
+  "tags": [
+    "短篇",
+    "寻宝",
+    "遗产"
+  ],
+  "intro": "古怪的叔叔去世，留给表兄妹几条藏宝线索。两人跑遍马恩岛找金子，却发现还有别的继承人在抢先一步。",
+  "keys": "Manx Gold Isle of Man",
+  "scenes": [
+    {
+      "place": "Q9676",
+      "role": "寻宝地",
+      "grade": "出版方",
+      "source": "christie-manx-gold",
+      "locator": "return to the Isle of Man"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 546,
+  "title": "失踪的中卫",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1904,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "失踪",
+    "校园"
+  ],
+  "intro": "剑桥橄榄球队的主力在大赛前夜离开旅馆，再没回来。福尔摩斯追到剑桥，碰上一位不肯开口的医生。",
+  "keys": "The Adventure of the Missing Three-Quarter 归来记",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2653941",
+      "role": "球队与医生所在地",
+      "grade": "原著",
+      "source": "v2_R",
+      "locator": "Cambridge"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

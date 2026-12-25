@@ -1,0 +1,32 @@
+{
+  "id": 502,
+  "title": "Siren of the Waters",
+  "author": "Michael Genelin",
+  "year": 2008,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "斯洛伐克",
+  "tags": [
+    "女侦探",
+    "人口贩卖",
+    "追踪"
+  ],
+  "intro": "布拉迪斯拉发的女警官亚娜追查一起车祸，牵出横跨欧洲的人口贩运网。她要找的主谋，总比各国警察快一步。",
+  "keys": "Jana Matinova Slovakia Bratislava",
+  "scenes": [
+    {
+      "place": "3060972",
+      "role": "主角任职的首都",
+      "grade": "出版方",
+      "source": "soho-siren-of-the-waters",
+      "locator": "based in the capital, Bratislava"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

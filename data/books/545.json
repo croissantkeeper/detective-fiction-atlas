@@ -1,0 +1,33 @@
+{
+  "id": 545,
+  "title": "六座拿破仑半身像",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1904,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "盗窃",
+    "短篇"
+  ],
+  "intro": "有人在伦敦各处偷出拿破仑石膏像，当场砸得粉碎。警方以为遇上了疯子，直到一座雕像旁出现了尸体。",
+  "keys": "The Adventure of the Six Napoleons 归来记",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "肯宁顿路的艺术品店",
+      "grade": "原著",
+      "source": "v2_R",
+      "locator": "sale of pictures and statues in the Kennington Road"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

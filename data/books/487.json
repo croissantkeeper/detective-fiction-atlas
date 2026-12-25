@@ -1,0 +1,32 @@
+{
+  "id": 487,
+  "title": "The Boy in the Suitcase",
+  "author": "Lene Kaaberbøl & Agnete Friis",
+  "year": 2008,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "丹麦",
+  "tags": [
+    "护士",
+    "绑架",
+    "追逐"
+  ],
+  "intro": "护士尼娜替朋友到哥本哈根火车站取一只箱子，里面竟是一个活着的小男孩。她不敢报警，只好带着孩子一路躲藏。",
+  "keys": "Drengen i kufferten Nina Borg Copenhagen 莱娜·科博尔",
+  "scenes": [
+    {
+      "place": "2618425",
+      "role": "火车站寄存柜",
+      "grade": "出版方",
+      "source": "soho-the-boy-in-the-suitcase",
+      "locator": "the Copenhagen train station"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": 596,
+  "title": "孤岛之鬼",
+  "author": "江户川乱步",
+  "year": 1929,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "密室",
+    "孤岛",
+    "冒险"
+  ],
+  "intro": "未婚妻在上锁的家中被刺死，接手调查的朋友又在人群里遇害。我和一位旧友循着族谱，来到纪州海外的孤岛。",
+  "keys": "孤島の鬼",
+  "scenes": [
+    {
+      "place": "1850147",
+      "role": "未婚妻的住处",
+      "grade": "原著",
+      "source": "aozora-57849_71930",
+      "locator": "巣鴨の方へ"
+    },
+    {
+      "place": "scene-596-纪州离岛",
+      "role": "故事后半的岛屿",
+      "grade": "原著",
+      "source": "aozora-57849_71930",
+      "locator": "紀州のある離れ島"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

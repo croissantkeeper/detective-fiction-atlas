@@ -1,0 +1,32 @@
+{
+  "id": 441,
+  "title": "Slicky Boys",
+  "author": "Martin Limón",
+  "year": 1997,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "韩国",
+  "tags": [
+    "军警",
+    "帮派",
+    "都市"
+  ],
+  "intro": "七十年代的首尔，一伙窃贼专偷美军营地，来去无踪。两名军方调查员替酒吧女孩跑了个腿，结果卷进一桩命案。",
+  "keys": "Sueño Bascom Seoul",
+  "scenes": [
+    {
+      "place": "1835848",
+      "role": "窃贼出没的街巷",
+      "grade": "出版方",
+      "source": "soho-slicky-boys",
+      "locator": "back alleys of 1970s Seoul"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

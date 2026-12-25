@@ -1,0 +1,33 @@
+{
+  "id": 510,
+  "title": "巧克力盒",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1923,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "比利时",
+  "tags": [
+    "短篇",
+    "政治",
+    "旧案"
+  ],
+  "intro": "波洛难得承认自己失手过一次。那时他还是布鲁塞尔的警探，一位即将上任的部长猝死，一盒巧克力引起了他的注意。",
+  "keys": "The Chocolate Box Brussels",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "2800866",
+      "role": "波洛早年任警探处",
+      "grade": "出版方",
+      "source": "christie-the-chocolate-box",
+      "locator": "his life in Brussels"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

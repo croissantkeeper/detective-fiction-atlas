@@ -1,0 +1,32 @@
+{
+  "id": 466,
+  "title": "A Disappearance in Fiji",
+  "author": "Nilima Rao",
+  "year": 2023,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "斐济",
+  "tags": [
+    "失踪",
+    "殖民地",
+    "历史"
+  ],
+  "intro": "1914年，印度裔警官辛格因过失被贬到斐济。一名契约女工从种植园消失，上司要他走个过场，他却看见了劳工的真实处境。",
+  "keys": "Akal Singh Fiji Suva",
+  "scenes": [
+    {
+      "place": "2198148",
+      "role": "警局所在地",
+      "grade": "出版方",
+      "source": "soho-a-disappearance-in-fiji",
+      "locator": "Totogo Police Station in central Suva"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

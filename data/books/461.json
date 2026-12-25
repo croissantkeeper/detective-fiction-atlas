@@ -1,0 +1,32 @@
+{
+  "id": 461,
+  "title": "Oromay",
+  "author": "Baalu Girma",
+  "year": 1983,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "厄立特里亚",
+  "tags": [
+    "记者",
+    "间谍",
+    "政治"
+  ],
+  "intro": "1981年，电视记者采加耶来到阿斯马拉，主持一场军事行动的宣传。酒吧和咖啡馆里到处是间谍，他也遇上了难以割舍的人。",
+  "keys": "Eritrea Ethiopia 埃塞俄比亚",
+  "scenes": [
+    {
+      "place": "343300",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-oromay",
+      "locator": "has just landed in Asmara"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

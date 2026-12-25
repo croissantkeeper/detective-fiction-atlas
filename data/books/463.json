@@ -1,0 +1,32 @@
+{
+  "id": 463,
+  "title": "The Honest Folk of Guadeloupe",
+  "author": "Timothy Williams",
+  "year": 2015,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "瓜德罗普（法）",
+  "tags": [
+    "法官",
+    "岛屿",
+    "殖民地"
+  ],
+  "intro": "1990年，法官拉沃正在调查一位环保名人的自杀，却被调去处理海滩上的女游客命案。上面催着结案，她觉得两件事都不对劲。",
+  "keys": "Anne Marie Laveaud Guadeloupe Caribbean",
+  "scenes": [
+    {
+      "place": "3578599",
+      "role": "环保人士坠楼处",
+      "grade": "出版方",
+      "source": "soho-the-honest-folk-of-guadeloupe",
+      "locator": "in central Pointe-à-Pitre"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

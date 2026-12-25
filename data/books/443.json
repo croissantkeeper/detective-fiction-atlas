@@ -1,0 +1,32 @@
+{
+  "id": 443,
+  "title": "The Nine-Tailed Fox",
+  "author": "Martin Limón",
+  "year": 2017,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "韩国",
+  "tags": [
+    "军警",
+    "失踪",
+    "传说"
+  ],
+  "intro": "三名美军士兵在韩国不同城市失踪，都与一个女人有关，当地人说她是千年九尾狐。两名调查员不信妖怪，决定找到她本人。",
+  "keys": "Sueño Bascom gumiho Seoul",
+  "scenes": [
+    {
+      "place": "1835848",
+      "role": "调查出发地",
+      "grade": "出版方",
+      "source": "soho-the-nine-tailed-fox",
+      "locator": "about two hundred miles from Seoul"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

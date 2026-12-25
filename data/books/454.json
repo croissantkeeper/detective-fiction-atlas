@@ -1,0 +1,32 @@
+{
+  "id": 454,
+  "title": "The Collaborator of Bethlehem",
+  "author": "Matt Rees",
+  "year": 2007,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "巴勒斯坦",
+  "tags": [
+    "教师",
+    "冤案",
+    "社会派"
+  ],
+  "intro": "历史教师优素福相信，被控通敌的旧日学生是遭人陷害。他在伯利恒四处求证，查得越深，自己和家人就越危险。",
+  "keys": "Omar Yussef Palestine",
+  "scenes": [
+    {
+      "place": "284315",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-the-collaborator-of-bethlehem",
+      "locator": "has taught history in Bethlehem for decades"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

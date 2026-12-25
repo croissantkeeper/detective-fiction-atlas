@@ -1,0 +1,39 @@
+{
+  "id": 448,
+  "title": "The Last Kashmiri Rose",
+  "author": "Barbara Cleverly",
+  "year": 2001,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "印度",
+  "tags": [
+    "历史",
+    "连环案",
+    "殖民地"
+  ],
+  "intro": "1922年，加尔各答附近的军营里，一名军官妻子割腕死在浴缸中。苏格兰场警探一查，往年同一时节也死过别的太太。",
+  "keys": "Joe Sandilands India",
+  "scenes": [
+    {
+      "place": "1275004",
+      "role": "警探受命之地",
+      "grade": "出版方",
+      "source": "soho-the-last-kashmiri-rose",
+      "locator": "Calcutta, 1922"
+    },
+    {
+      "place": "scene-448-帕尼哈特",
+      "role": "军营驻地",
+      "grade": "出版方",
+      "source": "soho-the-last-kashmiri-rose",
+      "locator": "a place called Panikhat"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

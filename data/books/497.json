@@ -1,0 +1,32 @@
+{
+  "id": 497,
+  "title": "Slow Horses",
+  "author": "Mick Herron",
+  "year": 2010,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "间谍",
+    "绑架",
+    "黑色幽默"
+  ],
+  "intro": "搞砸任务的特工都被发配到斯劳屋，整天处理没人要的文件。一名青年遭绑架并被扬言直播处决，他们看到了翻身的机会。",
+  "keys": "流人 Jackson Lamb Slough House 米克·赫伦 London",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "斯劳屋所在城市",
+      "grade": "出版方",
+      "source": "soho-slow-horses",
+      "locator": "London, England: Slough House"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

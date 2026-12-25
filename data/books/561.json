@@ -1,0 +1,32 @@
+{
+  "id": 561,
+  "title": "金甲虫",
+  "author": "埃德加·爱伦·坡",
+  "year": 1843,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "短篇",
+    "暗号",
+    "寻宝"
+  ],
+  "intro": "隐居小岛的勒格朗捉到一只金色甲虫，从此举止反常。朋友以为他疯了，他却拿出一张写满符号的羊皮纸。",
+  "keys": "The Gold-Bug Sullivan's Island",
+  "scenes": [
+    {
+      "place": "4574324",
+      "role": "沙利文岛邻近的城市",
+      "grade": "原著",
+      "source": "GB5",
+      "locator": "fugitives from Charleston"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 525,
+  "title": "鸽群中的猫",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1959,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "校园",
+    "间谍",
+    "珠宝"
+  ],
+  "intro": "贵族女校的体育馆深夜闪着灯光，两名老师前去查看，发现体育教师中枪身亡。一个知道得太多的女生，跑去找了波洛。",
+  "keys": "Cat Among the Pigeons",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-525-贵族女校",
+      "role": "体育馆命案现场",
+      "grade": "出版方",
+      "source": "christie-cat-among-the-pigeons",
+      "locator": "an exclusive school for girls"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 504,
+  "title": "The Goldenacre",
+  "author": "Philip Miller",
+  "year": 2022,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "艺术",
+    "记者",
+    "遗产"
+  ],
+  "intro": "鉴定专家来到爱丁堡，要为一幅麦金托什名画核实来历。与此同时，一名记者正在追踪城里的连环命案，两条线渐渐靠近。",
+  "keys": "Edinburgh Mackintosh Scotland 苏格兰",
+  "scenes": [
+    {
+      "place": "2650225",
+      "role": "名画鉴定地",
+      "grade": "出版方",
+      "source": "soho-the-goldenacre",
+      "locator": "has just arrived in Edinburgh, Scotland"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}
