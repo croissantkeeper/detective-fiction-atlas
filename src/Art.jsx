@@ -16,15 +16,18 @@ const countries={英国:'britain',英国属地马恩岛:'britain',爱尔兰:'bri
 // 中国作品多为虚构地点，按时代和题材区分
 const themes=[['山庄雪山','plateau'],['孤岛海岛渔村海边','harbor'],['校园大学','campus'],['汉代三国唐代宋代明代清代南唐清末公案武侠','gate'],['晚清民国租界','shikumen'],['东北工厂','dongbei'],['丛林寨子','jungle'],['家族村庄乡村小镇小城','jiangnan']]
 const chinese=b=>b.country==='中国香港'?'harbor':b.country==='中国台湾'?'taipei':themes.find(([k])=>b.tags.some(t=>k.includes(t)))?.[1]||'block'
+// 日本作品同理：先看题材，再看年代
+const wa=[['山庄雪山雪地冬季','lodge'],['孤岛海岛','isle'],['校园大学','campus'],['村庄民俗乡村家族传说','village'],['江户明治','japan']]
+const japanese=b=>wa.find(([k])=>b.tags.some(t=>k.includes(t)))?.[1]||(b.year<1946?'taisho':b.tags.some(t=>'都市社会派刑警私家侦探铁路记者金融职场'.includes(t))?'tokyo':'japan')
 const continents={欧洲:'britain',亚洲:'mideast',非洲:'savannah',北美洲:'caribbean',南美洲:'jungle',大洋洲:'pacific',南极洲:'ice'}
 
 export const sceneOf=b=>{
  const hit=b.scenes.map(s=>places[s.place]).find(Boolean)
- return hit||(b.country!=='中国西藏'&&b.country.startsWith('中国')?chinese(b):countries[b.country]||continents[b.continent])
+ return hit||(b.country==='日本'?japanese(b):b.country!=='中国西藏'&&b.country.startsWith('中国')?chinese(b):countries[b.country]||continents[b.continent])
 }
-export default function Art({b}){
- const {sun:[cx,cy],d}=scenes[sceneOf(b)]
- return <svg aria-hidden="true" className="art" data-scene={sceneOf(b)} viewBox="0 0 288 126" stroke="currentColor" strokeWidth="1.45" fill="none" strokeLinecap="round" strokeLinejoin="round">
+export default function Art({b,scene=sceneOf(b)}){
+ const {sun:[cx,cy],d}=scenes[scene]
+ return <svg aria-hidden="true" className="art" data-scene={scene} viewBox="0 0 288 126" stroke="currentColor" strokeWidth="1.45" fill="none" strokeLinecap="round" strokeLinejoin="round">
   <circle cx={cx} cy={cy} r="8" fill="var(--accent)" stroke="none"/>
   <path d="M2 115h284"/>
   {d.map((p,i)=>p[0]==='!'?<path key={i} d={p.slice(1)} fill="var(--paper)"/>:<path key={i} d={p}/>)}
