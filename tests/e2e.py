@@ -86,7 +86,7 @@ def check_welcome(t):
     # 第一次打开弹出功能简介，关掉后刷新不再弹；说明里可以重新打开
     intro = t.locator('.welcome')
     intro.locator('.primary').click()
-    assert intro.count() == 0
+    intro.wait_for(state='detached')
     t.reload()
     t.locator('aside h1').wait_for()
     assert intro.count() == 0
@@ -96,7 +96,7 @@ def check_welcome(t):
     t.keyboard.press('/')
     assert t.locator('.field').count() == 0
     t.keyboard.press('Escape')
-    assert intro.count() == 0
+    intro.wait_for(state='detached')
 
 
 def check_labels(t):
@@ -182,6 +182,7 @@ def check_backup(t, base):
     other = t.context.browser.new_context(viewport={'width': 1400, 'height': 900}, reduced_motion='reduce').new_page()
     other.goto(base)
     other.locator('.welcome .primary').click()
+    other.locator('.welcome').wait_for(state='detached')
     open_tab(other, '我的书房')
     pick = other.locator('.file input')
     pick.set_input_files({'name': 'a.json', 'mimeType': 'application/json', 'buffer': b'{"999999":{"want":true},"x":1}'})
