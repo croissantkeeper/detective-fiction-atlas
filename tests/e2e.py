@@ -72,6 +72,8 @@ def check_shelf(t):
     t.keyboard.press('Escape')
     t.locator('.slider input').press('Home')
     t.locator('.slider input').press('End')
+    slider = t.locator('.slider')
+    assert abs(slider.locator('div').bounding_box()['width'] - slider.bounding_box()['width']) < 2
     t.locator('.dice').click()
     assert t.locator('article h1').inner_text()
 

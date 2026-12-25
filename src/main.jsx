@@ -28,7 +28,7 @@ useEffect(()=>{function key(e){if(e.key==='Escape')detail?open(null):show('');if
 const shelf=region+'书目'
 let filtered=(panel===shelf?available:books).filter(x=>matchBook(x,query)&&(panel!==tabs[2]||x.scenes.some(s=>['小说场景','代称'].includes(s.kind)))&&(panel!==tabs[3]||store[x.id]?.want||store[x.id]?.done))
 function results(rows){return rows.length?rows.map(x=><button className="result" key={x.id} onClick={()=>open(x)}><Art b={x}/><div><strong>{x.title}</strong><small>{x.author} · {x.year}</small><small>{x.scenes.map(s=>s.place).join(' / ')} {store[x.id]?.done?' · 已读':store[x.id]?.want?' · 想读':''}</small></div><ChevronRight/></button>):<p>暂无作品。可在书目中点击书签加入想读，或更换搜索线索。</p>}
-const range=(until-1820)/185*100
+const range=(until-1820)/205*100
 return <div className={'app '+(night?'night':'')}>
 <header><button className="logo" onClick={()=>{reset();nav('')}}><span><Search/></span>推理小说地图<small>Detective Fiction Atlas</small></button>
 <nav>{tabs.map((t,i)=><button key={t} className={(panel||tabs[0])===t?'active':''} onClick={()=>i?nav(t):nav('')}>{t}</button>)}</nav>
@@ -54,7 +54,7 @@ return <div className={'app '+(night?'night':'')}>
 <div className="credit"><button onClick={()=>nav(shelf)}><BookOpen/>{shelf} · {available.length} 部</button><button title="地图说明" onClick={()=>nav('地图说明')}><Info/>地图 {pool.length} 部</button></div>
 </main>
 <footer><button onClick={()=>when(2025)}><CalendarDays/>出版年代 <strong>{until===2025?'全部年代':'至 '+until}</strong></button>
-<div className="slider" title={String(until)}><output>{until===2025?"全部年代":"至 "+until+" 年"}</output><div style={{width:range+'%'}}/><input aria-label="出版年份上限" type="range" min="1820" max="2025" value={until} onChange={e=>{when(+e.target.value);pick(null);fly(null)}}/>{[1820,1870,1900,1930,1960,1990,2025].map(y=><small key={y} style={{left:(y-1820)/185*100+'%'}}>{y}</small>)}</div>
+<div className="slider" title={String(until)}><output>{until===2025?"全部年代":"至 "+until+" 年"}</output><div style={{width:range+'%'}}/><input aria-label="出版年份上限" type="range" min="1820" max="2025" value={until} onChange={e=>{when(+e.target.value);pick(null);fly(null)}}/>{[1820,1870,1900,1930,1960,1990,2025].map(y=><small key={y} style={{left:(y-1820)/205*100+'%'}}>{y}</small>)}</div>
 <button className="dice" disabled={!pool.length} onClick={()=>{let opts=pool.filter(x=>x!==b);pick(null);fly(null);select(opts[Math.floor(Math.random()*opts.length)]||b,true)}}><Dices/>随机一案</button></footer>
 {(panel||detail)&&<div className="shade" onMouseDown={e=>{if(e.target===e.currentTarget)nav('')}}><section role="dialog" aria-modal="true" key={detail?.id||panel}>
 <div className="bar"><h2>{detail?'案件档案':panel}</h2><button title="关闭" onClick={()=>detail?open(null):nav('')}><X/></button></div>
