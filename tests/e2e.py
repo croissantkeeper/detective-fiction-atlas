@@ -107,7 +107,9 @@ def check_labels(t):
     for _ in range(2):
         t.locator('.zoom button').first.click()
     t.wait_for_timeout(200)
-    assert t.locator('.geo.sea').count() and t.locator('.geo.city').count() >= 3
+    # 手机屏幕窄，圆点占去大半，放得下的城市名少
+    least = 3 if t.viewport_size['width'] > 760 else 1
+    assert t.locator('.geo.sea').count() and t.locator('.geo.city').count() >= least
     assert t.locator('.geo.sea i').count()
     hits = t.evaluate('''() => {
         const r = [...document.querySelectorAll('.geo')].map(e => Object.assign(e.getBoundingClientRect(), {name: e.textContent}))
