@@ -53,6 +53,6 @@ pip install fonttools playwright && playwright install chromium && python tests/
 - 地点通常标在城市或附近城镇，不是精确街址。南极航迹是小说中的虚构船位。
 - 年份可能取自连载或不同语言版本。
 - 想读、已读和笔记自动存在浏览器本地，下次打开还在。换设备或清理浏览器前，可在“我的书房”导出备份，或复制书房链接（不含笔记）。
-- 底图与山脉、沙漠等地貌取自 Natural Earth 1:50m（公有领域）；年代地图的国名与线路为示意，不含历史疆界；坐标来自 Wikidata 和 GeoNames（CC BY 4.0），选取城市点并翻译。
+- 底图、海深、山影、城区与山脉、沙漠等地貌取自 Natural Earth（公有领域）；城市的建城年份参考 Wikidata（CC0），改过名的城市按年代写旧名，年份为约数；年代地图的国名与线路为示意，不含历史疆界；坐标来自 Wikidata 和 GeoNames（CC BY 4.0），选取城市点并翻译。
 - 标题字体由 Noto Serif SC（SIL OFL 1.1）裁剪而来，许可见 `fonts/OFL.txt`。
 - 公开上线前，需另行核对版权和地图合规要求。
