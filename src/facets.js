@@ -8,8 +8,11 @@ export const facets={
  主角:{女侦探:tag(/女侦探|女警|女主角/),名侦探:b=>!!b.detective,记者与作家:tag(/记者|作家|媒体/),法医与技术:tag(/法医|科学侦查|痕迹|解剖/),少年与少女:tag(/少年|少女|童年|青春/),搭档:tag(/搭档|夫妻/)},
  年代:{'1900 年前':b=>b.year<1900,'1900–1929':b=>b.year>=1900&&b.year<1930,'1930–1959':b=>b.year>=1930&&b.year<1960,'1960–1989':b=>b.year>=1960&&b.year<1990,'1990–2009':b=>b.year>=1990&&b.year<2010,'2010 年后':b=>b.year>=2010}
 }
-// 只给有通行说法的术语配英文，显示在筛选面板里。
-export const terms={本格解谜:'Honkaku',社会派:'Social School',警察办案:'Police Procedural',私家侦探与硬汉:'Hardboiled',日常之谜:'Everyday Mystery',间谍与谍战:'Spy Fiction',法庭:'Courtroom',暴风雪山庄:'Closed Circle',密室:'Locked Room',不在场证明:'Alibi',旧案重启:'Cold Case'}
+// 每个筛选标签的英文，显示在筛选面板里；加标签时一并补上。
+export const terms={本格解谜:'Honkaku',社会派:'Social School',警察办案:'Police Procedural',私家侦探与硬汉:'Hardboiled',心理与惊悚:'Psychological',日常之谜:'Everyday Mystery',历史推理:'Historical',间谍与谍战:'Spy Fiction',怪盗与侠盗:'Gentleman Thief',公案与武侠:'Gong’an & Wuxia',法庭:'Courtroom',幽默:'Humour',科幻与设定:'Sci-Fi & Fantasy',
+ 暴风雪山庄:'Closed Circle',密室:'Locked Room',孤岛:'Lone Island',不在场证明:'Alibi',童谣与诅咒:'Rhymes & Curses',连环案:'Serial Crimes',旧案重启:'Cold Case',失踪:'Missing Person',身份之谜:'Hidden Identity',密码与暗号:'Codes & Ciphers',绑架与限时:'Kidnap & Countdown',遗产与家族:'Family & Inheritance',复仇:'Revenge',
+ 列车与铁路:'Trains & Railways',校园:'Campus',庄园与老宅:'Manors & Mansions',小镇与村庄:'Towns & Villages',大都市:'Metropolis',海边与岛屿:'Coast & Islands',冰雪:'Snow & Ice',沙漠与荒野:'Desert & Wilderness',船与旅途:'Ships & Journeys',
+ 女侦探:'Female Detective',名侦探:'Famous Detective',记者与作家:'Journalist & Writer',法医与技术:'Forensics',少年与少女:'Young Sleuths',搭档:'Partners','1900 年前':'Before 1900','2010 年后':'Since 2010'}
 const groups=Object.keys(facets)
 // picked 形如 {风格:['社会派'],年代:['1960–1989']}
 export const passes=(b,picked,skip)=>groups.every(g=>g===skip||!picked[g]?.length||picked[g].some(n=>facets[g][n](b)))

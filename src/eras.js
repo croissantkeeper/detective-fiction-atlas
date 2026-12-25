@@ -1,11 +1,11 @@
 // 地图随“出版年代”滑块变化：底色、纹样、当年的国名、已开通的线路。线路只画大致走向，年份取通车或通航年。
 export const eras=[
- {from:1820,name:'帆船与驿路',style:'engraved',land:'#f8f1e0',sea:'#e9e3d3',ink:'#8a7a5a'},
- {from:1870,name:'蒸汽与电报',style:'engraved',land:'#f8f3e5',sea:'#e2e5dd',ink:'#7b7c66'},
- {from:1900,name:'铁路与远洋',style:'hatched',land:'#f8f4ea',sea:'#dde5e3',ink:'#6f7f80'},
- {from:1930,name:'邮轮与飞艇',style:'hatched',land:'#f7f3ea',sea:'#dae3e7',ink:'#80726a'},
- {from:1960,name:'喷气与冷战',style:'plain',land:'#f8f6ef',sea:'#d9e5ec',ink:'#5f7c8d'},
- {from:1990,name:'高铁与航线',style:'plain',land:'#fcfaf5',sea:'#e3eaed',ink:'#7b8b93'}]
+ {from:1820,name:'帆船与驿路',en:'Sail & Post Roads',style:'engraved',land:'#f8f1e0',sea:'#e9e3d3',ink:'#8a7a5a'},
+ {from:1870,name:'蒸汽与电报',en:'Steam & Telegraph',style:'engraved',land:'#f8f3e5',sea:'#e2e5dd',ink:'#7b7c66'},
+ {from:1900,name:'铁路与远洋',en:'Railways & Ocean Liners',style:'hatched',land:'#f8f4ea',sea:'#dde5e3',ink:'#6f7f80'},
+ {from:1930,name:'邮轮与飞艇',en:'Liners & Airships',style:'hatched',land:'#f7f3ea',sea:'#dae3e7',ink:'#80726a'},
+ {from:1960,name:'喷气与冷战',en:'Jets & the Cold War',style:'plain',land:'#f8f6ef',sea:'#d9e5ec',ink:'#5f7c8d'},
+ {from:1990,name:'高铁与航线',en:'High-Speed Rail & Air Routes',style:'plain',land:'#fcfaf5',sea:'#e3eaed',ink:'#7b8b93'}]
 export const eraOf=y=>eras.findLast(e=>e.from<=y)
 
 // 国名：经度、纬度、名称、起止年。没有写年份的地名各年代都显示，big 为大洲与大洋
@@ -19,6 +19,9 @@ export const labels=[
  [134,-23,'新荷兰',0,1823],[134,-23,'澳大利亚',1824],
  [-3,55,'英国'],[3,46,'法国'],[-4,40,'西班牙'],[12,43,'意大利诸邦',0,1860],[12,43,'意大利',1861],[13,53,'普鲁士',0,1870],[10,51,'德意志帝国',1871,1918],[10,51,'德国',1919,1948],[9,51,'西德',1949,1989],[13.5,52,'东德',1949,1989],[10,51,'德国',1990],
  [17,47.5,'奥地利帝国',0,1866],[17,47.5,'奥匈帝国',1867,1918],[20,52,'波兰',1918],[20,44,'南斯拉夫',1929,1991],[16,62,'瑞典']]
+
+// 地名的英文，放大后标在中文下面
+export const english={"南 美 洲":"South America","大 西 洋":"Atlantic Ocean","非 洲":"Africa","亚 洲":"Asia","欧 洲":"Europe","印 度 洋":"Indian Ocean","太 平 洋":"Pacific Ocean","撒哈拉沙漠":"Sahara","格陵兰":"Greenland","英属北美":"British North America","加拿大":"Canada","美国":"United States","墨西哥":"Mexico","巴西帝国":"Empire of Brazil","巴西":"Brazil","阿根廷":"Argentina","俄罗斯帝国":"Russian Empire","苏联":"Soviet Union","俄罗斯":"Russia","大清":"Qing Empire","中华民国":"Republic of China","中国":"China","蒙古":"Mongolia","日本":"Japan","朝鲜":"Joseon","大韩帝国":"Korean Empire","印度":"India","英属印度":"British India","暹罗":"Siam","泰国":"Thailand","法属印度支那":"French Indochina","荷属东印度":"Dutch East Indies","印度尼西亚":"Indonesia","波斯":"Persia","伊朗":"Iran","奥斯曼帝国":"Ottoman Empire","土耳其":"Turkey","阿拉伯":"Arabia","埃及":"Egypt","埃塞俄比亚":"Ethiopia","南非":"South Africa","新荷兰":"New Holland","澳大利亚":"Australia","英国":"United Kingdom","法国":"France","西班牙":"Spain","意大利诸邦":"Italian States","意大利":"Italy","普鲁士":"Prussia","德意志帝国":"German Empire","德国":"Germany","西德":"West Germany","东德":"East Germany","奥地利帝国":"Austrian Empire","奥匈帝国":"Austria-Hungary","波兰":"Poland","南斯拉夫":"Yugoslavia","瑞典":"Sweden"}
 
 // 线路：sail 帆船，steam 轮船，rail 铁路，air 航空
 export const routes=[

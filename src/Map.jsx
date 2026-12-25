@@ -4,7 +4,16 @@ import data from './geo.json'
 const paths=Object.fromEntries(Object.entries(data).map(([k,v])=>[k,new Path2D(v)]))
 import {glide,calm} from './motion'
 import terrain from './terrain.json'
-import {eraOf,labels,routes,vignettes} from './eras'
+import {eras,eraOf,labels,english,routes,vignettes} from './eras'
+import relief from './relief.json'
+import names from './gazetteer.json'
+import shadeUrl from './shade.webp'
+const [shelf,slope,deep,urban]=['shelf','slope','deep','urban'].map(k=>new Path2D(relief[k]))
+// 山脉阴影是白底灰图，换成透明底的黑影，叠在哪种底色上都行
+const shade=new Promise(done=>{const img=new Image();img.onload=()=>{
+ const o=document.createElement('canvas');o.width=img.width;o.height=img.height;const c=o.getContext('2d');c.drawImage(img,0,0)
+ const p=c.getImageData(0,0,o.width,o.height),a=p.data;for(let i=0;i<a.length;i+=4){a[i+3]=a[i]>250?0:255-a[i];a[i]=a[i+1]=a[i+2]=40}
+ c.putImageData(p,0,0);done(o)};img.onerror=()=>done(null);img.src=shadeUrl})
 const icons=vignettes.map(([a,b,d,from=0,to=9999])=>({a,b,from,to,d:new Path2D(d)}))
 // 地貌纹样，以落点为原点、约 10 像素见方
 const marks={engraved:{mountain:'M-5 3 0-5 5 3M1-3l1 5M2.5-1l1 3',desert:'M-4 0h.6M0 2h.6M3-1h.6M-1-3h.6',taiga:'M0 4V-5M0-4l-3 4M0-4l3 4M0 0l-4 4M0 0l4 4',jungle:'M0 4V-1M-3-1a3 3 0 1 1 6 0z',ice:'M-5 0h4M1 2h4'},
@@ -15,8 +24,12 @@ const alive=(y,from=0,to=9999)=>y>=from&&y<=to
 // 每个视野：中心经度、中心纬度、经度跨度、纵向跨度（像素比例按 1.33 拉伸前）
 const presets={全球:[10,-10,372],日本:[137,36,21,14],中国:[107,32,50,33],欧洲:[11,51,72,50],亚洲:[94,29,146,84],非洲:[15,1,78,106],北美洲:[-91,37,112,80],南美洲:[-57,-13,64,74],大洋洲:[163,-13,104,98],南极洲:[-36,-79,110,36]}
 export default function Atlas({points,selected,onPick,focus,region,night,year}){
- const era=eraOf(year)
- const ref=useRef(),drag=useRef({}),layer=useRef({}),trip=useRef({}),[size,resize]=useState([1000,700]),[cam,set]=useState(null)
+ const era=eraOf(year),next=eras[eras.indexOf(era)+1]
+ const ref=useRef(),drag=useRef({}),layer=useRef({}),trip=useRef({}),[size,resize]=useState([1000,700]),[cam,set]=useState(null),[hills,raise]=useState(null)
+ useLayoutEffect(()=>{let on=true;shade.then(o=>{if(!on||!o)return
+ if(!night)return raise(o)
+ // 夜里底色深，山影改成浅色细纹
+ const n=document.createElement('canvas');n.width=o.width;n.height=o.height;const c=n.getContext('2d');c.drawImage(o,0,0);c.globalCompositeOperation='source-in';c.fillStyle='#e6dccb';c.fillRect(0,0,n.width,n.height);raise(n)});return()=>{on=false}},[night])
  const [w,h]=size,mobile=w<=760,left=mobile?0:Math.max(360,Math.min(w*.3,396)),[cx,cy,span,tall]=presets[region]
  const global=region==='全球'
  const base=[cx,cy,Math.min((w-left)/span,global?(h-155)/198:(h-130)/tall)]
@@ -40,6 +53,23 @@ export default function Atlas({points,selected,onPick,focus,region,night,year}){
  let g=groups.find(g=>Math.hypot((g.x-x)*.85,(g.y-y)*.72)<(g.items[0].continent!==p.continent?28:s<8?44:37))
  if(g){g.items.push(p);continue}groups.push({x,y,items:[p]})
  }
+ // 地名：先放圆点，再依次放国名、线路、海与山、城市，放不下的不标。英文放大后才出现
+ const boxes=groups.map(g=>[g.x-34,g.y-20,g.x+34,g.y+(s>9?50:36)]).concat([[w-72,h-190,w,h]],mobile?[[0,0,w,56],[w-150,0,w,110],[0,h-48,w*.65,h]]:[[w-250,h-50,w,h],[w-230,0,w,88]]),texts=[]
+ function put(a,b,zh,en,kind,size=12,gap=3,shift=[0,0]){
+ const x=ox+(a+360*Math.round((lon-a)/360))*s+shift[0],y=oy-b*s*ratio+shift[1]
+ const wide=Math.max(zh.length*size*(kind==='big'?1.25:1.05),en?en.length*5.6:0)/2,city=kind==='city',tall=en?30:17
+ const box=city?[x-5,y-10,x+wide*2+10,y+(en?20:9)]:[x-wide,y-tall/2,x+wide,y+tall/2]
+ if(box[0]<left+4||box[2]>w-4||box[1]<4||box[3]>h-4)return
+ if(boxes.some(q=>box[0]-gap<q[2]&&box[2]+gap>q[0]&&box[1]-gap<q[3]&&box[3]+gap>q[1]))return
+ boxes.push(box);texts.push({x,y,zh,en,kind,key:kind+zh+a});return true
+ }
+ for(const [a,b,n,from,to] of labels){const big=n.includes(' ')
+ if(alive(year,from,to)&&(!mobile||s>3)&&(s>7||big||s>2&&/帝国|大清|民国|苏联|英属|^俄|^中国$/.test(n)))
+ // 国名被圆点压住时往旁边挪一点
+ for(const shift of big||s<7?[[0,0]]:[[0,0],[0,-26],[0,26],[52,0],[-52,0],[0,52],[0,-52]])if(put(a,b,n,s>(mobile?9:5)||big&&!mobile&&s>3.4?english[n]:'',big?'big':'state',14,3,shift))break}
+ if(s>4)for(const r of routes)if(alive(year,r.from,r.to)){const m=r.at.length>>1,[p,q]=[r.at[m-1],r.at[m]];put((p[0]+q[0])/2,(p[1]+q[1])/2,r.name,'','line',11,3,[0,-11])}
+ for(const [a,b,zh,en,level,kind] of names.nature)if(s>[0,3.6,6.5,12,30][level]&&s<[0,30,70,160,999][level])put(a,b,zh,s>8?en:'',kind,12)
+ for(const [a,b,zh,en,rank,from,to] of names.cities){if(s<[5,7,10,15,26][rank])break;if(alive(year,from,to))put(a,b,zh,s>20?en:'','city',11,6)}
  useLayoutEffect(()=>{
  const canvas=ref.current,d=Math.min(2,window.devicePixelRatio)
  const view={ox,oy,sx:s,sy:-s*ratio,w,h},t=trip.current,now=performance.now(),moved=t.view&&['ox','oy','sx','sy'].some(k=>t.view[k]!==view[k])
@@ -64,10 +94,14 @@ export default function Atlas({points,selected,onPick,focus,region,night,year}){
  function world(c,x0,x1,y0,y1){
  c.save();c.scale(s,s*ratio)
  const stroke=(k,color,width,alpha=1)=>{c.globalAlpha=alpha;c.strokeStyle=color;c.lineWidth=width/s;c.stroke(paths[k]);c.globalAlpha=1}
+ // 海深：大陆架、大陆坡、洋盆，一层比一层深
+ c.save();c.scale(.1,.1);c.fillStyle=night?'#000':ink;c.globalAlpha=night?.22:.07;for(const p of [shelf,slope,deep])c.fill(p,'evenodd');c.restore()
  // 海岸外的水纹
  if(era.style!=='plain')stroke('land',ink,9,.09)
  stroke('land',ink,4,.13)
  c.fillStyle=land;c.fill(paths.land,'evenodd')
+ if(hills){c.globalAlpha=(night?.26:.5)*Math.min(1,70/s);c.drawImage(hills,-180,-90,360,180);c.globalAlpha=1}
+ if(s>9&&year>=1990){c.save();c.scale(.01,.01);c.fillStyle=night?'#d9cfc0':ink;c.globalAlpha=night?.16:.26;c.fill(urban,'evenodd');c.restore()}
  stroke('rivers',ink,.7,s>6?.5:.28)
  if(s>4){c.fillStyle=sea;c.fill(paths.lakes,'evenodd')}
  stroke('land',ink,.8,.75)
@@ -80,19 +114,23 @@ export default function Atlas({points,selected,onPick,focus,region,night,year}){
  c.save();c.translate(x,y);c.scale(size,size);c.stroke(glyphs[era.style][kind]);c.restore()}}
  c.globalAlpha=1
  }
- // 全景时陆地很密，先画成一张底图，拖动时只平移；放大后只画视野内的部分
- const key=[s,ratio,d,night,era.from].join()
- if(s<4.5&&layer.current.key!==key){
- const o=document.createElement('canvas');o.width=Math.ceil((360*s+40)*d);o.height=Math.ceil((180*s*ratio+40)*d)
- const q=o.getContext('2d');q.scale(d,d);q.lineCap=q.lineJoin='round';q.translate(180*s+20,90*s*ratio+20);world(q,-1e9,1e9,-1e9,1e9);layer.current={key,o}
- }
- for(const turn of [-360,0,360]){
+ // 陆地很密，先画成底图，拖动时只平移。全景画整个世界，放大后只画视野内的部分
+ const key=[s,ratio,d,night,era.from,year>=1990,year>=1992,!!hills,s<4.5||[w,h]].join()
+ const sheet=(W,H,paint)=>{const o=document.createElement('canvas');o.width=Math.ceil(W*d);o.height=Math.ceil(H*d);const q=o.getContext('2d');q.scale(d,d);q.lineCap=q.lineJoin='round';paint(q);return o}
  // 视野越过 180° 经线时，把世界再画一份接上
- if(turn+180<-ox/s||turn-180>(w-ox)/s)continue
- const x=X(turn);c.save()
- if(s<4.5){c.setTransform(1,0,0,1,0,0);c.drawImage(layer.current.o,Math.round((x-180*s-20)*d),Math.round((oy-90*s*ratio-20)*d))}
- else{c.translate(x,oy);world(c,-x,w-x,-oy,h-oy)}
- c.restore()
+ const turns=(x0,x1)=>[-360,0,360].filter(a=>(a+180)*s>=x0&&(a-180)*s<=x1)
+ if(s<4.5){
+ if(layer.current.key!==key)layer.current={key,o:sheet(360*s+40,180*s*ratio+40,q=>{q.translate(180*s+20,90*s*ratio+20);world(q,-1e9,1e9,-1e9,1e9)})}
+ c.save();c.setTransform(1,0,0,1,0,0);for(const a of turns(-ox,w-ox))c.drawImage(layer.current.o,Math.round((X(a)-180*s-20)*d),Math.round((oy-90*s*ratio-20)*d));c.restore()
+ }else{
+ let l=layer.current
+ if(l.key!==key||-ox<l.x||w-ox>l.x+l.w||-oy<l.y||h-oy>l.y+l.h){
+ // 同一缩放下拖出了底图，说明正在平移，四周多画一圈
+ const m=l.key===key?.4:0
+ l=layer.current={key,x:-ox-w*m,y:-oy-h*m,w:w*(1+2*m),h:h*(1+2*m)}
+ l.o=sheet(l.w,l.h,q=>{q.translate(-l.x,-l.y);for(const a of turns(l.x,l.x+l.w)){q.save();q.translate(a*s,0);world(q,l.x-a*s,l.x+l.w-a*s,l.y,l.y+l.h);q.restore()}})
+ }
+ c.save();c.setTransform(1,0,0,1,0,0);c.drawImage(l.o,Math.round((l.x+ox)*d),Math.round((l.y+oy)*d));c.restore()
  }
  // 当年已开通的线路
  for(const r of routes)if(alive(year,r.from,r.to))for(const turn of [-360,0,360]){
@@ -101,7 +139,6 @@ export default function Atlas({points,selected,onPick,focus,region,night,year}){
  c.globalAlpha=r.kind==='rail'?.62:.42;c.lineCap='butt';c.lineWidth=r.kind==='rail'?1.1:1
  c.setLineDash({sail:[2,4],steam:[7,4],rail:[],air:[1,5]}[r.kind]);if(r.kind==='air')c.lineCap='round',c.lineWidth=1.6
  line();if(r.kind==='rail'){c.lineWidth=5;c.setLineDash([1,6]);line()}c.setLineDash([])
- if(s>4){const m=q.length>>1,[x0,y0]=q[m-1],[x1,y1]=q[m],x=(x0+x1)/2,y=(y0+y1)/2;if(!groups.some(g=>Math.abs(g.x-x)<70&&Math.abs(g.y-y)<34)){c.globalAlpha=.75;c.fillStyle=ink;c.font='11px sans-serif';c.textAlign='center';c.fillText(r.name,x,y-7)}}
  }
  // 小图
  c.lineCap='round';c.strokeStyle=ink;c.fillStyle=night?'#222':land
@@ -111,7 +148,7 @@ export default function Atlas({points,selected,onPick,focus,region,night,year}){
  if(year<1870){const x=X(-32),y=Y(-6);c.globalAlpha=.7;c.lineWidth=1;c.beginPath();c.arc(x,y,13,0,7);for(let i=0;i<8;i++){const r=i*Math.PI/4,k=i%2?8:17,e=.32;c.moveTo(x+Math.cos(r-e)*4,y+Math.sin(r-e)*4);c.lineTo(x+Math.cos(r)*k,y+Math.sin(r)*k);c.lineTo(x+Math.cos(r+e)*4,y+Math.sin(r+e)*4)}c.stroke()}
  c.globalAlpha=1
  if(from)t.run=glide(canvas,from.shot,from.view,view)
- },[w,h,s,ox,oy,night,ratio,year,points.length])
+ },[w,h,s,ox,oy,night,ratio,year,points.length,hills])
  // 缩放到能同时看见圆点内全部地点
  function fit(items){
  travel()
@@ -126,10 +163,10 @@ export default function Atlas({points,selected,onPick,focus,region,night,year}){
  drag.current[e.pointerId]=[e.clientX,e.clientY]}
  return <div className="atlas" data-era={era.from} style={night?undefined:{'--sea':era.sea}} onWheel={e=>{halt();zoom(e.deltaY<0?1.22:.82,e.clientX,e.clientY-ref.current.getBoundingClientRect().top)}}>
  <canvas ref={ref} onPointerDown={down} onPointerMove={move} onLostPointerCapture={e=>delete drag.current[e.pointerId]} onDoubleClick={e=>{travel();zoom(2,e.clientX,e.nativeEvent.offsetY)}}/>
- {labels.map(([a,b,n,from,to])=>{let x=ox+(a+360*Math.round((lon-a)/360))*s,y=oy-b*s*ratio,big=n.includes(' ');return alive(year,from,to)&&(!mobile||s>3)&&(s>7||big||s>2&&/帝国|大清|民国|苏联|英属|^俄|^中国$/.test(n))&&!groups.some(g=>Math.abs(x-g.x)<53&&Math.abs(y-g.y)<37)&&<span key={n+from} className={'geo '+(big?'big':'')} style={{left:x,top:y}}>{n}</span>})}
- <span className="era">{era.name}</span>
+ {texts.map(t=><span key={t.key} className={'geo '+t.kind} style={{left:t.x,top:t.y}}>{t.zh}{t.en&&<i lang="en">{t.en}</i>}</span>)}
+ <div className="era">{era.name}<i lang="en">{era.en}</i><small>{next?`${era.from}–${next.from-1} 年的地图`:`${era.from} 年至今的地图`}</small></div>
  {groups.map(({x,y,items})=>{let p=items[0],active=p.place===selected,count=new Set(items.flatMap(q=>q.books.map(b=>b.id))).size
- return <button key={p.place} aria-label={items.map(q=>q.place).join('、')+' · '+count+' 部'} className={'pin '+(p.continent==='南极洲'?'voyage ':'')+(active?'chosen':'')} style={{left:x,top:y}} title={items.map(t=>t.place).join('、')} onClick={()=>{onPick(p,items);if(items.length>1)fit(items)}}><span>{count}</span><em>{items.length>1?(!active&&s<5&&items.length>=3?p.continent:p.place+'等'):p.place}</em></button>})}
+ return <button key={p.place} aria-label={items.map(q=>q.place).join('、')+' · '+count+' 部'} className={'pin '+(p.continent==='南极洲'?'voyage ':'')+(active?'chosen':'')} style={{left:x,top:y}} title={items.map(t=>t.place).join('、')} onClick={()=>{onPick(p,items);if(items.length>1)fit(items)}}><span>{count}</span><em>{items.length>1?(!active&&s<5&&items.length>=3?p.continent:p.place+'等'):p.place}{s>9&&p.en&&<i lang="en">{p.en}</i>}</em></button>})}
  <div className="zoom"><button title="放大" onClick={()=>{travel();zoom(1.65)}}><Plus/></button><button title="缩小" onClick={()=>{travel();zoom(.61)}}><Minus/></button><button title="复位" onClick={()=>{travel();set(null)}}><LocateFixed/></button></div>
  </div>
 }

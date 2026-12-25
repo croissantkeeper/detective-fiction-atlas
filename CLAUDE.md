@@ -31,7 +31,7 @@
 - `src/main.jsx` 是页面与状态，`src/Map.jsx` 是地图，`src/search.js` 是检索，`src/scenes.js` 是各地插图，`src/Art.jsx` 按地点、国家、大洲依次选图。新增国家或特色城市时，在 `Art.jsx` 里指定用哪一张。
 - 中国作品多为虚构地点，`Art.jsx` 的 `themes` 按标签（年代、校园、海岛等）选图；香港、台湾另有各自的图。
 - 日本作品按 `wa` 的题材标签和年代选图。
-- `src/English.jsx` 的 `En` 显示中文旁的小号英文。列表只带英文书名，手机卡片不显示作者英文名。筛选项只给有通行说法的术语配英文，见 `facets.js` 的 `terms`。
+- `src/English.jsx` 的 `En` 显示中文旁的小号英文。列表只带英文书名，手机卡片不显示作者英文名。筛选标签的英文在 `facets.js` 的 `terms`，加标签时一并补；地区、筛选分组的英文在 `main.jsx` 开头，地图标题的英文在 `eras.js`。
 - 顶栏背后的远山在 `src/Ridge.jsx`，只作衬底，颜色要淡到不影响读字。小图标只用在栏目和筛选分组上，书单和标签不加。
 - `src/motion.jsx` 管所有转场：卡片换书、面板进退、地图推拉。只在旧画面和新画面之间做动画，状态立即更新。系统开启“减少动态效果”时全部跳过，浏览器测试也用这个方式，只有 `check_motion` 打开动画。
 - 标题用衬线字体，`npm run build` 时由 `scripts/font.py` 从 `fonts/` 的底本裁出 `src/title.woff`，不手改、不提交。提示底本缺字时，用完整的 Noto Serif SC 重做底本。
@@ -40,4 +40,8 @@
 - 年代滑块范围 1820–2025 写在 `src/main.jsx`，与 `scripts/data.py` 的 `YEARS` 要一起改。
 - `Map.jsx` 的 `presets` 决定各区域的视图范围。新增偏远地点后，要确认圆点仍在画面内，也不被右下角的缩放按钮挡住。
 - `src/eras.js` 决定各年代地图的配色、纹样、国名、线路和小图，跟随年代滑块切换。国名起止年和线路开通年要查证，线路走向只是示意。历史疆界目前没有可用的开放数据，不画、不编。
+- `src/relief.json`（海深、城区）、`src/gazetteer.json`（海、山、河、城市的中英文名与起止年份）、`src/shade.webp`（山影）由 `scripts/relief.py` 从 Natural Earth 生成，不手改；译名、建城年份、旧名改脚本里的表。要用的原始数据写在脚本开头。
+- 地图上的名字都走 `Map.jsx` 的 `put()`，它负责避让；国名英文在 `src/eras.js` 的 `english`，圆点地名的英文是 `data/places.json` 的 `en`。
+- 底部时间轴是 `src/River.jsx` 画的河，河面宽窄由各年作品数算出，加书后会自己变。
+- 首次进入的简介在 `src/Welcome.jsx`，看过后记在 `localStorage.mysteryWelcome`。加了新功能要顺手更新它。
 - `src/terrain.json` 由 `scripts/terrain.py` 从 Natural Earth 生成，不手改。全景底图先画好再平移，改 `Map.jsx` 的绘制后要试拖一下是否流畅。

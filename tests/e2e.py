@@ -82,6 +82,45 @@ def check_english(t):
     assert t.locator('nav .en').count() == 5
 
 
+def check_welcome(t):
+    # 第一次打开弹出功能简介，关掉后刷新不再弹；说明里可以重新打开
+    intro = t.locator('.welcome')
+    intro.locator('.primary').click()
+    intro.wait_for(state='detached')
+    t.reload()
+    t.locator('aside h1').wait_for()
+    assert intro.count() == 0
+    t.locator('.credit button').last.click()
+    t.locator('button', has_text='再看一次功能简介').click()
+    intro.wait_for()
+    t.keyboard.press('/')
+    assert t.locator('.field').count() == 0
+    t.keyboard.press('Escape')
+    intro.wait_for(state='detached')
+
+
+def check_labels(t):
+    # 放大后才标海名和城市；改过名的城市按年代写；名字互不重叠
+    t.locator('.logo').click()
+    assert t.locator('.geo.city').count() == 0
+    t.locator('.tools button', has_text='欧洲').click()
+    for _ in range(2):
+        t.locator('.zoom button').first.click()
+    t.wait_for_timeout(200)
+    # 手机屏幕窄，圆点占去大半，放得下的城市名少
+    least = 3 if t.viewport_size['width'] > 760 else 1
+    assert t.locator('.geo.sea').count() and t.locator('.geo.city').count() >= least
+    assert t.locator('.geo.sea i').count()
+    hits = t.evaluate('''() => {
+        const r = [...document.querySelectorAll('.geo')].map(e => Object.assign(e.getBoundingClientRect(), {name: e.textContent}))
+        return r.flatMap((a, i) => r.slice(i + 1).filter(b => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 6 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 6).map(b => a.name + ' × ' + b.name))}''')
+    assert not hits, hits
+    names = json.loads((ROOT / 'src/gazetteer.json').read_text(encoding='utf-8'))
+    for c in names['cities']:
+        assert len(c) == 6 or c[5] <= c[6], c
+    t.locator('.logo').click()
+
+
 def total(t):
     return int(t.locator('section p', has_text='部作品').first.inner_text().split(' ')[0])
 
@@ -144,6 +183,8 @@ def check_backup(t, base):
     key = next(iter(books))
     other = t.context.browser.new_context(viewport={'width': 1400, 'height': 900}, reduced_motion='reduce').new_page()
     other.goto(base)
+    other.locator('.welcome .primary').click()
+    other.locator('.welcome').wait_for(state='detached')
     open_tab(other, '我的书房')
     pick = other.locator('.file input')
     pick.set_input_files({'name': 'a.json', 'mimeType': 'application/json', 'buffer': b'{"999999":{"want":true},"x":1}'})
@@ -197,9 +238,9 @@ def check_eras(t):
         assert t.locator('.era').inner_text()
         seen.add(t.evaluate("document.querySelector('.atlas canvas').toDataURL()"))
     assert len(seen) == 2
-    label = t.locator('.slider small', has_text='1930')
+    label = t.locator('.slider small', has_text='1900')
     label.click()
-    t.locator('.atlas[data-era="1930"]').wait_for()
+    t.locator('.atlas[data-era="1900"]').wait_for()
     t.locator('.slider input').press('End')
 
 
@@ -240,6 +281,8 @@ def main():
             t.on('pageerror', lambda e: errors.append(str(e)))
             t.goto(f'http://127.0.0.1:{server.server_port}/')
             t.locator('aside h1').wait_for()
+            check_welcome(t)
+            check_labels(t)
             check_continents(t)
             check_search(t)
             check_english(t)

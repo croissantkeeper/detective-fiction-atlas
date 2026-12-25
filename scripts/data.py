@@ -65,6 +65,7 @@ def load():
     errors += [f'places.json：{k} 没有作品使用' for k in places if k not in used]
     errors += [f'sources.json：{k} 没有作品使用' for k in sources if k not in refs]
     spots = {}
+    errors += [f'places.json：{k} 的 en 应为西文地名' for k, p in places.items() if 'en' in p and not latin(p['en'])]
     for k, p in places.items():
         lng, lat = p.get('lng'), p.get('lat')
         if not p.get('name') or not p.get('kind'):
@@ -186,7 +187,7 @@ def build(books, places, sources, topics):
         scenes, seen = [], set()
         for s in b['scenes']:
             p, url = places[s['place']], sources[s['source']]['url']
-            scenes.append({'place': p['name'], 'kind': p['kind'], 'lng': p['lng'], 'lat': p['lat'],
+            scenes.append({'place': p['name'], **({'en': p['en']} if p.get('en') else {}), 'kind': p['kind'], 'lng': p['lng'], 'lat': p['lat'],
                            'role': s['role'], 'grade': s['grade'], 'url': url, 'geo': p['geo']})
             evidence.append([b['id'], b['title'], b['author'], b['year'], b['continent'], b['country'], p['name'], p['kind'],
                              s['role'], s['grade'], s['locator'], url, p['lng'], p['lat'], p['geo'], b['meta']['batch']])
