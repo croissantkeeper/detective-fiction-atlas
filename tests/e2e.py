@@ -238,9 +238,9 @@ def check_eras(t):
         assert t.locator('.era').inner_text()
         seen.add(t.evaluate("document.querySelector('.atlas canvas').toDataURL()"))
     assert len(seen) == 2
-    label = t.locator('.slider small', has_text='1930')
+    label = t.locator('.slider small', has_text='1900')
     label.click()
-    t.locator('.atlas[data-era="1930"]').wait_for()
+    t.locator('.atlas[data-era="1900"]').wait_for()
     t.locator('.slider input').press('End')
 
 
