@@ -1,0 +1,33 @@
+{
+  "id": 839,
+  "title": "傀儡村事件",
+  "author": "时晨",
+  "year": 2018,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "村庄",
+    "诅咒",
+    "失踪"
+  ],
+  "intro": "以傀儡闻名的弇山村一夜之间空无一人，原因至今没人说得清。多年后韩晋随探险队进村，死亡又跟着人偶一起出现。",
+  "keys": "时晨 韩晋",
+  "detective": "陈爝",
+  "scenes": [
+    {
+      "place": "scene-839-弇山村",
+      "role": "村民集体消失处",
+      "grade": "出版方",
+      "source": "zh-db-30261633",
+      "locator": "以制作傀儡闻名于世的弇山村"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

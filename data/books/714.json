@@ -1,0 +1,32 @@
+{
+  "id": 714,
+  "title": "罪与罚",
+  "author": "Fyodor Dostoyevsky",
+  "year": 1866,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "心理",
+    "经典",
+    "犯罪"
+  ],
+  "intro": "圣彼得堡的穷大学生用斧头杀了放债的老妇，自认有理。预审官不急着抓他，只是一次次找他聊天，等他自己开口。",
+  "keys": "陀思妥耶夫斯基 Преступление и наказание 拉斯柯尔尼科夫",
+  "scenes": [
+    {
+      "place": "498817",
+      "role": "干草市场一带",
+      "grade": "原著",
+      "source": "pg-2554",
+      "locator": "Hay Market"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

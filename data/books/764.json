@@ -1,0 +1,32 @@
+{
+  "id": 764,
+  "title": "Prague Fatale",
+  "author": "Philip Kerr",
+  "year": 2011,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "捷克",
+  "tags": [
+    "历史",
+    "纳粹",
+    "封闭空间"
+  ],
+  "intro": "1941年，贡特尔被海德里希召到布拉格城外的庄园。满屋都是纳粹高官，一名副官死在反锁的房间里，他得逐个盘问。",
+  "keys": "Bernie Gunther 布拉格",
+  "scenes": [
+    {
+      "place": "3067696",
+      "role": "城外庄园",
+      "grade": "出版方",
+      "source": "apple-prague-fatale",
+      "locator": "country estate outside Prague"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

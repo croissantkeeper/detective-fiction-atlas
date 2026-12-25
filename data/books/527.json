@@ -1,0 +1,33 @@
+{
+  "id": 527,
+  "title": "H庄园的午餐",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1940,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "法庭",
+    "毒杀",
+    "遗产"
+  ],
+  "intro": "埃莉诺站在被告席上，动机、机会和毒药都指向她。法庭里人人认定她有罪，只有波洛还愿意再查一遍。",
+  "keys": "Sad Cypress 柏棺",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-527-法庭",
+      "role": "受审处",
+      "grade": "出版方",
+      "source": "christie-sad-cypress",
+      "locator": "inside the hostile courtroom"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

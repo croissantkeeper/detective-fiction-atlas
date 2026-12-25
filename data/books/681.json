@@ -1,0 +1,32 @@
+{
+  "id": 681,
+  "title": "荒野侦探",
+  "author": "Roberto Bolaño",
+  "year": 1998,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "墨西哥",
+  "tags": [
+    "诗人",
+    "寻人",
+    "公路"
+  ],
+  "intro": "1975年除夕，两位诗人开着借来的白色轿车离开墨西哥城，去沙漠寻找一位消失的女诗人。此后二十年，人人都在讲他们。",
+  "keys": "罗贝托·波拉尼奥 Los detectives salvajes",
+  "scenes": [
+    {
+      "place": "3530597",
+      "role": "出发地",
+      "grade": "出版方",
+      "source": "apple-the-savage-detectives",
+      "locator": "leave Mexico City"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 552,
+  "title": "魔鬼之足",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1910,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "海岸",
+    "短篇"
+  ],
+  "intro": "福尔摩斯在康沃尔养病，附近一家人围坐牌桌，一夜之间一死两疯。屋里没有外人的痕迹，只留下满脸的恐惧。",
+  "keys": "The Devil's Foot 最后致意 Cornwall",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2641976",
+      "role": "以邻近村落示意波尔杜湾",
+      "grade": "原著",
+      "source": "pg-2349",
+      "locator": "a small cottage near Poldhu Bay"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

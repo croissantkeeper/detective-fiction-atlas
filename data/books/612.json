@@ -1,0 +1,33 @@
+{
+  "id": 612,
+  "title": "Still Life",
+  "author": "Louise Penny",
+  "year": 2005,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "村庄",
+    "警探",
+    "旧怨"
+  ],
+  "intro": "蒙特利尔以南的小村三松镇，退休女教师死在林中，村民都说是猎人误射。加马什探长不急着下结论，先坐下来听人说话。",
+  "keys": "Three Pines Quebec 路易丝·彭妮 魁北克",
+  "detective": "加马什探长",
+  "scenes": [
+    {
+      "place": "scene-612-三松镇",
+      "role": "魁北克南部村庄",
+      "grade": "出版方",
+      "source": "apple-still-life",
+      "locator": "tiny hamlet of Three Pines"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

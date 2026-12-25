@@ -1,0 +1,33 @@
+{
+  "id": 572,
+  "title": "奥西里斯之眼",
+  "author": "R.奥斯汀·弗里曼",
+  "year": 1911,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "科学侦查",
+    "失踪",
+    "考古"
+  ],
+  "intro": "古埃及学者在伦敦凭空消失，两年后各处水塘陆续发现人骨。桑代克医生从一份古怪的遗嘱和一具木乃伊入手。",
+  "keys": "The Eye of Osiris The Vanishing Man",
+  "detective": "桑代克医生",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "费特巷内维尔院",
+      "grade": "原著",
+      "source": "pg-24201",
+      "locator": "49, Nevill's Court"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

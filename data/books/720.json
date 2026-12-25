@@ -1,0 +1,33 @@
+{
+  "id": 720,
+  "title": "高尔基公园",
+  "author": "Martin Cruz Smith",
+  "year": 1981,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "警探",
+    "冷战",
+    "经典"
+  ],
+  "intro": "莫斯科高尔基公园的积雪下，发现三具被毁去面容的尸体。伦科探长想查明死者身份，克格勃和美国商人却都不愿他查清。",
+  "keys": "马丁·克鲁兹·史密斯 Arkady Renko",
+  "detective": "阿尔卡季·伦科",
+  "scenes": [
+    {
+      "place": "524901",
+      "role": "高尔基公园命案",
+      "grade": "出版方",
+      "source": "apple-gorky-park",
+      "locator": "Moscow amusement center"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

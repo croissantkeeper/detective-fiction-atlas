@@ -1,0 +1,33 @@
+{
+  "id": 579,
+  "title": "谁的尸体",
+  "author": "多萝西·L.塞耶斯",
+  "year": 1923,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "贵族侦探",
+    "伦敦",
+    "经典"
+  ],
+  "intro": "巴特西的建筑师在自家浴缸里发现一具陌生男尸，只戴着一副夹鼻眼镜。同一夜，城里一位金融家也失踪了。",
+  "keys": "Whose Body?",
+  "detective": "彼得·温西勋爵",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "巴特西的公寓",
+      "grade": "原著",
+      "source": "pg-58820",
+      "locator": "he lives in Battersea"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

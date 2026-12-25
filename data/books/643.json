@@ -1,0 +1,32 @@
+{
+  "id": 643,
+  "title": "The Neruda Case",
+  "author": "Roberto Ampuero",
+  "year": 2008,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "智利",
+  "tags": [
+    "私家侦探",
+    "诗人",
+    "历史"
+  ],
+  "intro": "1973年，病重的聂鲁达请一个古巴移民替他找人，还塞给他一叠梅格雷小说当教材。智利的局势，正一天天坏下去。",
+  "keys": "El caso Neruda Cayetano Brulé Valparaíso 聂鲁达",
+  "scenes": [
+    {
+      "place": "scene-643-智利",
+      "role": "聂鲁达病中托付",
+      "grade": "出版方",
+      "source": "apple-the-neruda-case",
+      "locator": "In 1970's Chile Pablo Neruda"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 761,
+  "title": "水的形状",
+  "author": "Andrea Camilleri",
+  "year": 1994,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "意大利",
+  "tags": [
+    "警探",
+    "黑手党",
+    "西西里"
+  ],
+  "intro": "西西里小城的大人物死在风化区的车里，人人都想快点结案。蒙塔巴诺偏要求宽限两天，因为太顺的事总有问题。",
+  "keys": "Montalbano 安德烈亚·卡米莱里 La forma dell'acqua",
+  "scenes": [
+    {
+      "place": "scene-761-维加塔",
+      "role": "虚构的西西里小城",
+      "grade": "出版方",
+      "source": "apple-the-shape-of-water",
+      "locator": "Vigàta"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

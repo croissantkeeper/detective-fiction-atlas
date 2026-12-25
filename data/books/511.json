@@ -1,0 +1,32 @@
+{
+  "id": 511,
+  "title": "赌台管理员",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1927,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "摩纳哥",
+  "tags": [
+    "短篇",
+    "赌场",
+    "旧爱"
+  ],
+  "intro": "萨特思韦特先生照例到蒙特卡洛过冬，在赌场里又遇见神秘的奎因先生。一位伯爵夫人和一名赌台管理员之间，似乎有段旧事。",
+  "keys": "The Soul of the Croupier Mr Quin 奎因先生",
+  "scenes": [
+    {
+      "place": "2992741",
+      "role": "赌场",
+      "grade": "出版方",
+      "source": "christie-the-soul-of-the-croupier",
+      "locator": "annual trip to Monte Carlo"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

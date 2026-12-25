@@ -1,0 +1,32 @@
+{
+  "id": 648,
+  "title": "坠物之声",
+  "author": "Juan Gabriel Vásquez",
+  "year": 2011,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "哥伦比亚",
+  "tags": [
+    "毒品",
+    "记忆",
+    "枪击"
+  ],
+  "intro": "波哥大的台球厅里，安东尼奥结识了一个沉默的男人，不久两人在街头遭枪击。他活了下来，开始追问那人的过去。",
+  "keys": "胡安·加夫列尔·巴斯克斯 El ruido de las cosas al caer",
+  "scenes": [
+    {
+      "place": "3688689",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-the-sound-of-things-falling",
+      "locator": "In the city of Bogotá"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

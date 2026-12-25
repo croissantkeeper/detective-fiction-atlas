@@ -1,0 +1,33 @@
+{
+  "id": 524,
+  "title": "黑麦奇案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1953,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "童谣",
+    "家族",
+    "毒杀"
+  ],
+  "intro": "富商在办公室喝茶时暴毙，衣袋里装着一把谷粒。家中接连出事，马普尔小姐听出，这一切都合着一首童谣。",
+  "keys": "A Pocket Full of Rye",
+  "detective": "马普尔小姐",
+  "scenes": [
+    {
+      "place": "scene-524-福蒂斯丘的办公室",
+      "role": "富商中毒处",
+      "grade": "出版方",
+      "source": "christie-a-pocket-full-of-rye",
+      "locator": "sipping tea in his 'counting house'"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1133,
+  "title": "夜蝉",
+  "author": "北村薰",
+  "year": 1990,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "日常",
+    "短篇",
+    "兄妹"
+  ],
+  "intro": "女大学生又攒了几件想不通的小事，去说给落语大师圆紫听。书店里被放颠倒的书、姐姐的失恋，都牵着人的心事。",
+  "keys": "落语 姐妹",
+  "detective": "春樱亭圆紫",
+  "scenes": [
+    {
+      "place": "scene-1133-六月的聚会",
+      "role": "短篇中的场合",
+      "grade": "出版方",
+      "source": "zh-db-37183412",
+      "locator": "六月新娘"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

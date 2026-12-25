@@ -1,0 +1,33 @@
+{
+  "id": 855,
+  "title": "空城计",
+  "author": "呼延云",
+  "year": 2022,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "限时追踪",
+    "医院",
+    "都市"
+  ],
+  "intro": "旧城区几乎搬空，只剩儿童医院的急诊科还亮着灯。跨年夜里神秘送餐员接连袭击孩子，六小时内必须有人守住这里。",
+  "keys": "呼延雲 平州 急诊",
+  "detective": "呼延云",
+  "scenes": [
+    {
+      "place": "scene-855-平州市",
+      "role": "旧城区急诊科",
+      "grade": "出版方",
+      "source": "zh-db-35714005",
+      "locator": "平州市的城市整体搬迁"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1054,
+  "title": "红手指",
+  "author": "东野圭吾",
+  "year": 2006,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "社会派",
+    "家族",
+    "刑警"
+  ],
+  "intro": "上有痴呆的老母亲，下有未成年的儿子，前原家在一个下午乱了套。儿子犯下大错，夫妻俩决定隐瞒，加贺找上了门。",
+  "keys": "前原 松宫",
+  "detective": "加贺恭一郎",
+  "scenes": [
+    {
+      "place": "scene-1054-前原家",
+      "role": "夫妻隐瞒真相之处",
+      "grade": "出版方",
+      "source": "zh-db-26651926",
+      "locator": "前原和妻子"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

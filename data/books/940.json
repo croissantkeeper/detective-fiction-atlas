@@ -1,0 +1,33 @@
+{
+  "id": 940,
+  "title": "校园惨剧",
+  "author": "水天一色",
+  "year": 2008,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "校园",
+    "现实",
+    "大学"
+  ],
+  "intro": "大学校园里突然发生谋杀，同学们的生活从此变了样。破案的不是天才，只是住在上铺的普通朋友。",
+  "keys": "水天一色",
+  "detective": "杜落寒",
+  "scenes": [
+    {
+      "place": "scene-940-大学校园",
+      "role": "谋杀闯入日常处",
+      "grade": "出版方",
+      "source": "zh-db-3901485",
+      "locator": "校园惨剧"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

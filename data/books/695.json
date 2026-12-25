@@ -1,0 +1,32 @@
+{
+  "id": 695,
+  "title": "The Ghost Runner",
+  "author": "Parker Bilal",
+  "year": 2014,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "埃及",
+  "tags": [
+    "私家侦探",
+    "沙漠",
+    "旧案"
+  ],
+  "intro": "2002年，马卡纳因一名少女惨死离开开罗，去西部沙漠的绿洲追查她的家世。镇上的人很客气，却没有一个愿意帮他。",
+  "keys": "Makana Siwa Cairo",
+  "scenes": [
+    {
+      "place": "360630",
+      "role": "侦探居所与案发城市",
+      "grade": "出版方",
+      "source": "apple-the-ghost-runner",
+      "locator": "Cairo's streets"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

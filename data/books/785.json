@@ -1,0 +1,32 @@
+{
+  "id": 785,
+  "title": "A Corpse in the Koryo",
+  "author": "James Church",
+  "year": 2006,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "朝鲜",
+  "tags": [
+    "警探",
+    "冷战",
+    "间谍"
+  ],
+  "intro": "O警官奉命在清晨的山坡上拍一辆车，相机却没有电池。之后平壤的高丽饭店出现尸体，他夹在几个部门之间，谁也不能信。",
+  "keys": "Inspector O Pyongyang 平壤",
+  "scenes": [
+    {
+      "place": "1871859",
+      "role": "高丽饭店",
+      "grade": "出版方",
+      "source": "apple-a-corpse-in-the-koryo",
+      "locator": "Pyongyang's main hotel"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

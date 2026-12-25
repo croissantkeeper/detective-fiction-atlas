@@ -1,0 +1,32 @@
+{
+  "id": 807,
+  "title": "大唐梵天记",
+  "author": "陈渐",
+  "year": 2018,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "印度",
+  "tags": [
+    "历史",
+    "辩经",
+    "玄奘"
+  ],
+  "intro": "玄奘在天竺修行十二年，名声极大。万人辩经大会上，波斯与天竺都有所图，大唐使者王玄策赶到时，杀局已经摆好。",
+  "keys": "西游八十一案 王玄策 天竺",
+  "scenes": [
+    {
+      "place": "scene-807-天竺",
+      "role": "辩经大会",
+      "grade": "出版方",
+      "source": "zh-fantian",
+      "locator": "前往天竺"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

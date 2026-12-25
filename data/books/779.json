@@ -1,0 +1,32 @@
+{
+  "id": 779,
+  "title": "A Curse on Dostoevsky",
+  "author": "Atiq Rahimi",
+  "year": 2011,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "阿富汗",
+  "tags": [
+    "战争",
+    "赎罪",
+    "互文"
+  ],
+  "intro": "内战中的喀布尔，读过《罪与罚》的青年举斧杀了放债的老妇，随后去自首。可是这座城市天天死人，没人有空给他定罪。",
+  "keys": "阿提克·拉希米 Maudit soit Dostoïevski Kabul 该死的陀思妥耶夫斯基",
+  "scenes": [
+    {
+      "place": "1138958",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-a-curse-on-dostoevsky",
+      "locator": "In Kabul"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

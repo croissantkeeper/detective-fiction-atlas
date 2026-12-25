@@ -1,0 +1,33 @@
+{
+  "id": 1131,
+  "title": "半七捕物帐",
+  "author": "冈本绮堂",
+  "year": 1917,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "历史",
+    "江户",
+    "短篇"
+  ],
+  "intro": "半七是江户有名的捕吏，专管神神鬼鬼的怪案。六十八个故事里，吓人的往往不是妖怪，而是藏在后面的人。",
+  "keys": "江户 捕吏 怪谈",
+  "detective": "半七",
+  "scenes": [
+    {
+      "place": "scene-1131-江户",
+      "role": "半七办案之处",
+      "grade": "出版方",
+      "source": "zh-db-37002894",
+      "locator": "江户时代"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

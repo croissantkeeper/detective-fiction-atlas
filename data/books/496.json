@@ -1,0 +1,32 @@
+{
+  "id": 496,
+  "title": "Bloodhounds",
+  "author": "Peter Lovesey",
+  "year": 1996,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "密室",
+    "推理社",
+    "邮票"
+  ],
+  "intro": "巴斯的推理迷俱乐部里，失窃的珍邮忽然现身，接着船屋里多了一具尸体。门上挂着锁，唯一的钥匙属于有铁证不在场的人。",
+  "keys": "彼得·拉佛西 Peter Diamond Bath",
+  "scenes": [
+    {
+      "place": "2656173",
+      "role": "俱乐部与船屋所在城市",
+      "grade": "出版方",
+      "source": "soho-bloodhounds",
+      "locator": "are discovered in Bath"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

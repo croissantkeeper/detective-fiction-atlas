@@ -1,0 +1,32 @@
+{
+  "id": 478,
+  "title": "Murder in the Marais",
+  "author": "Cara Black",
+  "year": 1999,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "女侦探",
+    "二战",
+    "旧事"
+  ],
+  "intro": "艾梅·勒迪克发誓只接技术调查，还是答应替犹太老人送一张旧照片。收件人已经死了，玛黑区的战时往事随之翻开。",
+  "keys": "Aimée Leduc Paris 玛黑区",
+  "scenes": [
+    {
+      "place": "2988507",
+      "role": "玛黑区",
+      "grade": "出版方",
+      "source": "soho-murder-in-the-marais",
+      "locator": "Parisian private investigator"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

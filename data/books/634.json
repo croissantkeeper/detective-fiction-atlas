@@ -1,0 +1,32 @@
+{
+  "id": 634,
+  "title": "Thursday Night Widows",
+  "author": "Claudia Piñeiro",
+  "year": 2005,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "社会派",
+    "社区",
+    "经济"
+  ],
+  "intro": "布宜诺斯艾利斯郊外的高墙社区里，三个男人死在自家泳池中。每周四聚会的几家人都知道些什么，却没有人愿意先说。",
+  "keys": "Las viudas de los jueves",
+  "scenes": [
+    {
+      "place": "scene-634-高墙社区",
+      "role": "布宜诺斯艾利斯郊外",
+      "grade": "出版方",
+      "source": "apple-thursday-night-widows",
+      "locator": "Buenos Aires"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

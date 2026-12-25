@@ -1,0 +1,32 @@
+{
+  "id": 569,
+  "title": "玫瑰别墅",
+  "author": "A.E.W.梅森",
+  "year": 1910,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "温泉",
+    "珠宝",
+    "经典"
+  ],
+  "intro": "艾克斯莱班的富孀在别墅里遇害，珠宝不见，年轻的女伴也失踪了。度假的阿诺探长接下案子，不肯只看表面证据。",
+  "keys": "At the Villa Rose Hanaud 阿诺探长",
+  "scenes": [
+    {
+      "place": "3038350",
+      "role": "别墅所在温泉城",
+      "grade": "原著",
+      "source": "pg-4745",
+      "locator": "to travel to Aix-les-Bains, in Savoy"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

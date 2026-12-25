@@ -1,0 +1,32 @@
+{
+  "id": 493,
+  "title": "The Sleeping Nymph",
+  "author": "Ilaria Tuti",
+  "year": 2019,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "意大利",
+  "tags": [
+    "冷案",
+    "绘画",
+    "山区"
+  ],
+  "intro": "一幅二战末期的画作里检出人类心脏的组织。泰蕾莎警司循着线索，走进意大利最与世隔绝的雷西亚山谷。",
+  "keys": "Ninfa dormiente Teresa Battaglia Resia",
+  "scenes": [
+    {
+      "place": "3169911",
+      "role": "线索所在的山谷",
+      "grade": "出版方",
+      "source": "soho-the-sleeping-nymph",
+      "locator": "trace the evidence to Val Resia"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

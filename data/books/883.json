@@ -1,0 +1,33 @@
+{
+  "id": 883,
+  "title": "璇玑图",
+  "author": "吴蔚",
+  "year": 2011,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "唐代",
+    "冤案",
+    "密码"
+  ],
+  "intro": "王之涣与四位好友游历到蒲州，竟被当成刺客。同伴写信向狄仁杰求救，反让一场谋逆大案牵连到京城。",
+  "keys": "吴蔚 吳蔚 王翰 狄仁杰",
+  "detective": "狄郊",
+  "scenes": [
+    {
+      "place": "1784818",
+      "role": "蒲州命案",
+      "grade": "出版方",
+      "source": "zh-db-5502392",
+      "locator": "在蒲州卷入一起离奇命案"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

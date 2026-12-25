@@ -1,0 +1,32 @@
+{
+  "id": 482,
+  "title": "Detective Inspector Huss",
+  "author": "Helene Tursten",
+  "year": 1998,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "瑞典",
+  "tags": [
+    "女侦探",
+    "刑警",
+    "上流社会"
+  ],
+  "intro": "哥德堡一位名流在雨夜从阳台坠落，起初被当成自杀。女警探胡斯一查，才发现这是一场精心安排的谋杀。",
+  "keys": "Den krossade tanghästen Irene Huss Göteborg",
+  "scenes": [
+    {
+      "place": "2711537",
+      "role": "坠楼案发生的城市",
+      "grade": "出版方",
+      "source": "soho-detective-inspector-huss",
+      "locator": "most prominent citizens of Göteborg"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

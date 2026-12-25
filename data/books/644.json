@@ -1,0 +1,32 @@
+{
+  "id": 644,
+  "title": "红色四月",
+  "author": "Santiago Roncagliolo",
+  "year": 2006,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "秘鲁",
+  "tags": [
+    "检察官",
+    "战争",
+    "宗教"
+  ],
+  "intro": "圣周前夕，阿亚库乔发现一具烧焦的尸体。做事刻板的副检察官照章追查，却发现没有哪个机关希望他写下真相。",
+  "keys": "Abril rojo Ayacucho 圣地亚哥·龙卡略洛",
+  "scenes": [
+    {
+      "place": "scene-644-检察官辖区",
+      "role": "圣周期间的焦尸案",
+      "grade": "出版方",
+      "source": "apple-red-april",
+      "locator": "Peru's Holy Week"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

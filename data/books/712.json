@@ -1,0 +1,33 @@
+{
+  "id": 712,
+  "title": "The State Counsellor",
+  "author": "Boris Akunin",
+  "year": 1999,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "历史",
+    "革命党",
+    "列车"
+  ],
+  "intro": "暴风雪中的专列上，有人自称凡多林，一刀刺死了将军。真正的凡多林只好一边洗清嫌疑，一边追查地下组织。",
+  "keys": "Статский советник 鲍里斯·阿库宁",
+  "detective": "凡多林",
+  "scenes": [
+    {
+      "place": "524901",
+      "role": "专列驶向的旧都",
+      "grade": "出版方",
+      "source": "apple-the-state-counsellor",
+      "locator": "Moscow"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

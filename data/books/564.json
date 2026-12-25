@@ -1,0 +1,33 @@
+{
+  "id": 564,
+  "title": "水晶瓶塞",
+  "author": "莫里斯·勒布朗",
+  "year": 1912,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "怪盗",
+    "政治",
+    "阴谋"
+  ],
+  "intro": "罗宾夜闯昂吉安湖边的别墅，手下却失手杀人被捕。为了救人，他得找到一只水晶瓶塞，而握着它的议员从不慌张。",
+  "keys": "Le Bouchon de cristal The Crystal Stopper",
+  "detective": "亚森·罗宾",
+  "scenes": [
+    {
+      "place": "3020188",
+      "role": "湖边别墅",
+      "grade": "原著",
+      "source": "pg-1563",
+      "locator": "The Enghien Casino opposite"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

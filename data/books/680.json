@@ -1,0 +1,32 @@
+{
+  "id": 680,
+  "title": "It Would Be Night in Caracas",
+  "author": "Karina Sainz Borgo",
+  "year": 2019,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "委内瑞拉",
+  "tags": [
+    "惊悚",
+    "身份",
+    "社会派"
+  ],
+  "intro": "阿德莱达刚安葬母亲，家就被一伙人强占。隔壁邻居死在屋里，桌上有一本外国护照，她必须决定要不要变成另一个人。",
+  "keys": "La hija de la española Caracas",
+  "scenes": [
+    {
+      "place": "3646738",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-it-would-be-night-in-caracas",
+      "locator": "In Caracas, Venezuela"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

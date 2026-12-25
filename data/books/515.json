@@ -1,0 +1,33 @@
+{
+  "id": 515,
+  "title": "设拉子的房子",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1933,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "伊朗",
+  "tags": [
+    "短篇",
+    "隐居",
+    "旧事"
+  ],
+  "intro": "一位英国贵族小姐隐居在设拉子，拒见所有同胞。德国飞行员对她念念不忘，请帕克·派恩去弄清她为何变成这样。",
+  "keys": "The House at Shiraz Persia 波斯",
+  "detective": "帕克·派恩",
+  "scenes": [
+    {
+      "place": "115019",
+      "role": "隐居者的房子",
+      "grade": "出版方",
+      "source": "christie-the-house-at-shiraz",
+      "locator": "living alone in a house in Shiraz"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

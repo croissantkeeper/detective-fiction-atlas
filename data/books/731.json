@@ -1,0 +1,32 @@
+{
+  "id": 731,
+  "title": "消失的大地",
+  "author": "Julia Phillips",
+  "year": 2019,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "俄罗斯",
+  "tags": [
+    "失踪",
+    "群像",
+    "女性"
+  ],
+  "intro": "八月的堪察加海边，一对小姐妹上了陌生人的车，从此不见。此后一年，半岛上许多女人的生活都被这件事改变。",
+  "keys": "茱莉娅·菲利普斯 Kamchatka Petropavlovsk 堪察加",
+  "scenes": [
+    {
+      "place": "2122104",
+      "role": "姐妹失踪的海滨城市",
+      "grade": "出版方",
+      "source": "apple-disappearing-earth",
+      "locator": "Kamchatka"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

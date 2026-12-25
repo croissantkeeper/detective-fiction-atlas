@@ -1,0 +1,32 @@
+{
+  "id": 692,
+  "title": "Devil's Peak",
+  "author": "Deon Meyer",
+  "year": 2004,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "南非",
+  "tags": [
+    "警探",
+    "私刑",
+    "都市"
+  ],
+  "intro": "开普敦有人用长矛处死伤害儿童的罪犯，市民拍手叫好。酗酒的格里塞尔被派去抓他，自己的家庭也快要散了。",
+  "keys": "Benny Griessel Infanta Cape Town",
+  "scenes": [
+    {
+      "place": "3369157",
+      "role": "私刑案发城市",
+      "grade": "出版方",
+      "source": "apple-devil-s-peak",
+      "locator": "Cape Town"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

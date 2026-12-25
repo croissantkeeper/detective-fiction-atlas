@@ -1,0 +1,33 @@
+{
+  "id": 1098,
+  "title": "恶魔的纹章",
+  "author": "江户川乱步",
+  "year": 1937,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "复仇",
+    "连环案",
+    "古典"
+  ],
+  "intro": "实业家收到复仇信，对方留下带三个漩涡的怪指纹。明智正巧出国，法医学家宗像博士先接下了这个案子。",
+  "keys": "川手庄太郎 宗像 三重漩涡",
+  "detective": "明智小五郎",
+  "scenes": [
+    {
+      "place": "scene-1098-川手家",
+      "role": "收到恐吓信之处",
+      "grade": "出版方",
+      "source": "apple-6749753873",
+      "locator": "川手庄太郎"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

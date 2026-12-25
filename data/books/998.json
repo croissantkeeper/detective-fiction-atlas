@@ -1,0 +1,32 @@
+{
+  "id": 998,
+  "title": "OUT",
+  "author": "桐野夏生",
+  "year": 1997,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "黑色小说",
+    "女性群像",
+    "工厂"
+  ],
+  "intro": "四个女人在便当工厂上夜班，各有各的难处。一桩临时起意的谋杀把她们绑到一起，日子从此没有退路。",
+  "keys": "雅子 弥生 良江 邦子",
+  "scenes": [
+    {
+      "place": "scene-998-便当工厂",
+      "role": "四人上夜班的地方",
+      "grade": "出版方",
+      "source": "zh-db-30200873",
+      "locator": "便当工厂"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

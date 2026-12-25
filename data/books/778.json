@@ -1,0 +1,32 @@
+{
+  "id": 778,
+  "title": "The Adversary",
+  "author": "Michael Walters",
+  "year": 2007,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "蒙古",
+  "tags": [
+    "黑帮",
+    "腐败",
+    "警探"
+  ],
+  "intro": "控制乌兰巴托街头二十年的黑帮头目终于落网，审判却当场垮掉。纳尔古伊和徒弟只好承认，问题出在自己人里面。",
+  "keys": "Nergui Doripalam Ulan Baatar",
+  "scenes": [
+    {
+      "place": "2028462",
+      "role": "黑帮与审判",
+      "grade": "出版方",
+      "source": "apple-the-adversary",
+      "locator": "backstreets of Ulan Baatar"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

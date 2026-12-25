@@ -1,0 +1,32 @@
+{
+  "id": 467,
+  "title": "Razorhurst",
+  "author": "Justine Larbalestier",
+  "year": 2014,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "帮派",
+    "幽灵",
+    "历史"
+  ],
+  "intro": "1932年的悉尼贫民区，两大帮派靠剃刀维持着脆弱的和平。流浪女孩凯尔碧能看见鬼魂，偏偏撞上了一具刚断气的尸体。",
+  "keys": "Sydney Australia",
+  "scenes": [
+    {
+      "place": "2147714",
+      "role": "帮派盘踞的街区",
+      "grade": "出版方",
+      "source": "soho-razorhurst",
+      "locator": "Sydney's deadly Razorhurst neighborhood"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

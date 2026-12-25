@@ -1,0 +1,32 @@
+{
+  "id": 669,
+  "title": "An Easy Thing",
+  "author": "Paco Ignacio Taibo II",
+  "year": 1977,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "墨西哥",
+  "tags": [
+    "私家侦探",
+    "政治",
+    "都市"
+  ],
+  "intro": "独立侦探贝拉斯科兰同时接下三件事：工厂命案、受威胁的少女，还有传说中没有死的革命领袖萨帕塔。",
+  "keys": "Belascoarán Shayne Cosa fácil Mexico City",
+  "scenes": [
+    {
+      "place": "3530597",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-an-easy-thing",
+      "locator": "contemporary Mexico City"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

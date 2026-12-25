@@ -1,0 +1,32 @@
+{
+  "id": 537,
+  "title": "烟囱别墅之谜",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1925,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "庄园",
+    "阴谋",
+    "冒险"
+  ],
+  "intro": "安东尼替朋友跑腿，把一包手稿送到英国乡间大宅。巴尔干小国的王位之争也跟着到了，宅子里很快有人中枪。",
+  "keys": "The Secret of Chimneys",
+  "scenes": [
+    {
+      "place": "scene-537-烟囱别墅",
+      "role": "命案现场",
+      "grade": "出版方",
+      "source": "christie-the-secret-of-chimneys",
+      "locator": "the final murder at Chimneys"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

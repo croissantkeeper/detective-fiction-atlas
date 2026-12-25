@@ -1,0 +1,32 @@
+{
+  "id": 726,
+  "title": "第44个孩子",
+  "author": "Tom Rob Smith",
+  "year": 2008,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "连环案",
+    "极权",
+    "警探"
+  ],
+  "intro": "斯大林时代不承认有连环杀手，铁路沿线却不断有孩子遇害。安全官员列奥因为较真被贬，只能带着妻子暗中追查。",
+  "keys": "汤姆·罗伯·史密斯 Child 44 列奥",
+  "scenes": [
+    {
+      "place": "scene-726-铁路沿线的城镇",
+      "role": "连环案发地",
+      "grade": "出版方",
+      "source": "apple-child-44",
+      "locator": "Stalin's Soviet Union"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

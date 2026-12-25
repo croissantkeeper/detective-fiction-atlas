@@ -1,0 +1,32 @@
+{
+  "id": 624,
+  "title": "Murder in a Cold Climate",
+  "author": "Scott Young",
+  "year": 1988,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "北极",
+    "原住民",
+    "警探"
+  ],
+  "intro": "一架小飞机在西北地区失踪，不久又有原住民活动家遇害。因纽特警探马蒂西怀疑，两件事出自同一伙人之手。",
+  "keys": "Matteesie Northwest Territories Inuit",
+  "scenes": [
+    {
+      "place": "scene-624-加拿大西北地区",
+      "role": "北极圈内",
+      "grade": "出版方",
+      "source": "apple-murder-in-a-cold-climate",
+      "locator": "Inuit police inspector Matteesie Kitologitak"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

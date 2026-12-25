@@ -1,0 +1,32 @@
+{
+  "id": 763,
+  "title": "Total Chaos",
+  "author": "Jean-Claude Izzo",
+  "year": 1995,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "硬汉",
+    "移民",
+    "黑帮"
+  ],
+  "intro": "马赛的三个穷孩子，一个当了警察，两个走上黑道。朋友先后死去，法比奥决定用自己的办法查清是谁动的手。",
+  "keys": "Fabio Montale Total Khéops Marseille",
+  "scenes": [
+    {
+      "place": "2995469",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-total-chaos",
+      "locator": "the city of Marseilles"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

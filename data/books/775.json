@@ -1,0 +1,32 @@
+{
+  "id": 775,
+  "title": "Yeruldelgger",
+  "author": "Ian Manook",
+  "year": 2013,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "蒙古",
+  "tags": [
+    "警探",
+    "草原",
+    "复仇"
+  ],
+  "intro": "牧民在草原上挖出一具孩子的遗骸，身下还压着小三轮车。警长叶鲁德尔格的女儿当年也遭杀害，旧案和新案慢慢连到一起。",
+  "keys": "Oulan-Bator Mongolie 乌兰巴托",
+  "scenes": [
+    {
+      "place": "2028462",
+      "role": "底层街区",
+      "grade": "出版方",
+      "source": "apple-yeruldelgger",
+      "locator": "bas-fonds d'Oulan-Bator"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

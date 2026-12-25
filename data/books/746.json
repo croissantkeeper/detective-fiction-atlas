@@ -1,0 +1,32 @@
+{
+  "id": 746,
+  "title": "Finding Nouf",
+  "author": "Zoë Ferraris",
+  "year": 2008,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "沙特阿拉伯",
+  "tags": [
+    "沙漠",
+    "女性",
+    "法医"
+  ],
+  "intro": "沙特富家少女努芙出走沙漠，找到时已经溺水身亡。虔诚的向导和女法医技师联手调查，先得学会怎样同处一室说话。",
+  "keys": "Nayir Katya Hijazi Jeddah The Night of the Mi'raj",
+  "scenes": [
+    {
+      "place": "scene-746-沙特沙漠",
+      "role": "搜救之地",
+      "grade": "出版方",
+      "source": "apple-finding-nouf",
+      "locator": "desert guide Nayir al-Sharqi"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

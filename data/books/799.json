@@ -1,0 +1,32 @@
+{
+  "id": 799,
+  "title": "The Interior",
+  "author": "Lisa See",
+  "year": 1999,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "卧底",
+    "工厂",
+    "乡村"
+  ],
+  "intro": "旧友来信说女儿死得不明不白，刘湖兰回到插队时的村庄，混进玩具厂当女工。她的恋人恰好在替这家厂做收购律师。",
+  "keys": "邝丽莎 Liu Hulan",
+  "scenes": [
+    {
+      "place": "scene-799-大水村",
+      "role": "玩具厂所在村庄",
+      "grade": "出版方",
+      "source": "apple-the-interior",
+      "locator": "the rural village of Da Shui"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 994,
+  "title": "独眼少女",
+  "author": "麻耶雄嵩",
+  "year": 2010,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "本格",
+    "村庄",
+    "少女"
+  ],
+  "intro": "深山村落供奉着一脉神女，继承人却被人砍下了头。旅人静马成了嫌犯，替他解围的是一位戴水晶义眼的少女侦探。",
+  "keys": "栖苅 琴折家 种田静马",
+  "detective": "御陵御影",
+  "scenes": [
+    {
+      "place": "scene-994-栖苅村",
+      "role": "神女一族的村落",
+      "grade": "出版方",
+      "source": "zh-db-36944376",
+      "locator": "琴折家的女儿"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

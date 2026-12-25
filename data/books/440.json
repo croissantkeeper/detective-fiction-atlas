@@ -1,0 +1,32 @@
+{
+  "id": 440,
+  "title": "For the Dead",
+  "author": "Timothy Hallinan",
+  "year": 2014,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "泰国",
+  "tags": [
+    "家庭",
+    "警察",
+    "阴谋"
+  ],
+  "intro": "女儿帮男友买下一部来路不明的手机，里面存着两名警察的照片，而两人都已遇害。拉弗蒂刚安稳下来的家，又被拖进险境。",
+  "keys": "Thailand Poke Rafferty",
+  "scenes": [
+    {
+      "place": "1609350",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-for-the-dead",
+      "locator": "After seven years in Bangkok"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

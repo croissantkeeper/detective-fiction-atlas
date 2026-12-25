@@ -1,0 +1,33 @@
+{
+  "id": 543,
+  "title": "跳舞的人",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1903,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "暗号",
+    "短篇"
+  ],
+  "intro": "诺福克乡绅的庄园里不断出现孩子涂鸦似的跳舞小人，妻子一见就吓得发抖。福尔摩斯看出这是密码，急忙动身北上。",
+  "keys": "The Adventure of the Dancing Men 归来记 Norfolk",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2641233",
+      "role": "庄园最近的车站",
+      "grade": "原著",
+      "source": "v2_R",
+      "locator": "North Walsham"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

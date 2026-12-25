@@ -1,0 +1,32 @@
+{
+  "id": 914,
+  "title": "山椒鱼",
+  "author": "拟南芥",
+  "year": 2018,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "监狱",
+    "灾难",
+    "密室"
+  ],
+  "intro": "地震把一座监狱整个埋进地下，狱警和囚犯被迫一起求生。余震不断，幸存者之间又接连有人被杀。",
+  "keys": "擬南芥",
+  "scenes": [
+    {
+      "place": "scene-914-地下监狱",
+      "role": "地震后的求生处",
+      "grade": "出版方",
+      "source": "zh-db-30182605",
+      "locator": "整座监狱被埋入地下"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

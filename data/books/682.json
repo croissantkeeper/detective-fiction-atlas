@@ -1,0 +1,32 @@
+{
+  "id": 682,
+  "title": "2666",
+  "author": "Roberto Bolaño",
+  "year": 2004,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "墨西哥",
+  "tags": [
+    "连环案",
+    "边境",
+    "群像"
+  ],
+  "intro": "美墨边境的圣特雷莎，年轻女工接连失踪遇害。追寻隐世作家的学者、记者和警察先后来到这里，谁也看不清全貌。",
+  "keys": "罗贝托·波拉尼奥 Ciudad Juárez",
+  "scenes": [
+    {
+      "place": "scene-682-圣特雷莎",
+      "role": "虚构的边境城市",
+      "grade": "出版方",
+      "source": "apple-2666",
+      "locator": "urban sprawl of SantaTeresa"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

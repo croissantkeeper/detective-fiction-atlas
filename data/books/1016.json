@@ -1,0 +1,33 @@
+{
+  "id": 1016,
+  "title": "魔眼之匣谜案",
+  "author": "今村昌弘",
+  "year": 2019,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "暴风雪山庄",
+    "预言",
+    "村庄"
+  ],
+  "intro": "深山里住着会预言的老妇，她说两天内这里会死四个人。村民害怕，烧断了唯一的桥，来访的人全被困住。",
+  "keys": "叶村让 预言",
+  "detective": "剑崎比留子",
+  "scenes": [
+    {
+      "place": "scene-1016-魔眼之匣",
+      "role": "老妇的居所",
+      "grade": "出版方",
+      "source": "zh-db-35049753",
+      "locator": "魔眼之匣"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

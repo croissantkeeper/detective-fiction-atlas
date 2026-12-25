@@ -1,0 +1,33 @@
+{
+  "id": 904,
+  "title": "雪祭",
+  "author": "孙沁文",
+  "year": 2022,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "密室",
+    "短篇",
+    "本格"
+  ],
+  "intro": "十个短篇各造一间密室，有的用胶带封死，有的凶器不翼而飞。三位侦探轮流登场，专拆看似不可能的手法。",
+  "keys": "孫沁文 鸡丁 雞丁",
+  "detective": "赫子飞、夏时、慕小影",
+  "scenes": [
+    {
+      "place": "scene-904-棺材密室",
+      "role": "《凶棺》的案发处",
+      "grade": "出版方",
+      "source": "zh-db-36127454",
+      "locator": "棺材密室"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

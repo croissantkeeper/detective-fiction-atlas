@@ -1,0 +1,32 @@
+{
+  "id": 744,
+  "title": "巴格达黑色故事集",
+  "author": "Samuel Shimon 编",
+  "year": 2018,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "伊拉克",
+  "tags": [
+    "短篇",
+    "都市",
+    "战争"
+  ],
+  "intro": "伊拉克人说自己的生活一直都是黑色的。十四篇故事写巴格达战时与战后的罪案，也写悔恨、阴谋与迟来的报复。",
+  "keys": "Baghdad Noir Akashic",
+  "scenes": [
+    {
+      "place": "98182",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-baghdad-noir",
+      "locator": "centuries-old city of Baghdad"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

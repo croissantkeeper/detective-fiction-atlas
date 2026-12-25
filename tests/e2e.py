@@ -9,6 +9,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 BOOKS = json.loads((ROOT / 'src/books.json').read_text(encoding='utf-8'))
+TOPICS = json.loads((ROOT / 'src/topics.json').read_text(encoding='utf-8'))
 CONTINENTS = ['', '亚洲', '欧洲', '非洲', '北美洲', '南美洲', '大洋洲', '南极洲']
 
 
@@ -51,10 +52,100 @@ def check_search(t):
         t.wait_for_timeout(80)
         count = t.locator('.result').count()
         assert count == 0 if least == 0 else count >= least, (query, count, least)
+    # 各地作品配不同的插图
+    t.locator('.field').fill('黑色故事集')
+    t.wait_for_timeout(80)
+    kinds = t.locator('.result .art').evaluate_all('a => new Set(a.map(x => x.dataset.scene)).size')
+    assert kinds >= 10, kinds
     t.locator('.field').fill('数学老师')
     t.locator('.result').first.click()
     assert '嫌疑人X' in t.locator('section h1').inner_text()
     t.keyboard.press('Escape')
+    t.keyboard.press('Escape')
+
+
+def total(t):
+    return int(t.locator('section p', has_text='部作品').first.inner_text().split(' ')[0])
+
+
+def check_filters(t):
+    # 按风格、套路筛选：数字对得上，条件叠加后变少，还能带到地图上
+    t.locator('.logo').click()
+    t.locator('.search').click()
+    everything = total(t)
+    chip = t.locator('.chips button', has_text='暴风雪山庄')
+    expected = int(chip.locator('small').inner_text())
+    assert expected == sum('暴风雪山庄' in b['tags'] for b in BOOKS) >= 10
+    chip.click()
+    assert total(t) == expected < everything
+    t.locator('details', has_text='年代').last.locator('summary').click()
+    era = t.locator('.chips button', has_text='1990–2009')
+    both = int(era.locator('small').inner_text())
+    era.click()
+    assert total(t) == both < expected
+    t.locator('.sort button', has_text='在地图上看').click()
+    assert '暴风雪山庄' in t.locator('.scope').inner_text()
+    t.locator('.scope').click()
+    assert t.locator('.scope').count() == 0
+
+
+def open_tab(t, name):
+    if t.locator('nav').is_visible():
+        t.locator('nav button', has_text=name).click()
+    else:
+        t.locator('header .mobile').click()
+        t.locator('.result', has_text=name).click()
+
+
+def check_topics(t):
+    for topic in TOPICS:
+        open_tab(t, '专题')
+        assert t.locator('.topic').count() == len(TOPICS)
+        t.locator('.topic', has_text=topic['title']).click()
+        assert t.locator('section .result').count() == len(topic['books'])
+        assert t.locator('.era-note a').count() == len(topic['scenes'])
+        t.locator('section .primary').click()
+        assert topic['title'] in t.locator('.scope').inner_text()
+        listed = [b for b in BOOKS if b['id'] in {x['id'] for x in topic['books']}]
+        assert f'{sum(map(mapped, listed))} 部' in t.locator('.credit button').last.inner_text()
+        assert t.locator('.pin').count()
+        t.locator('.scope').click()
+
+
+def check_backup(t, base):
+    # 备份导出后，在全新的浏览器里能导回来；书房链接也能带走标记，笔记留在原处
+    t.locator('aside .primary').click()
+    t.locator('.note textarea').fill('笔记/一')
+    t.keyboard.press('Escape')
+    open_tab(t, '我的书房')
+    with t.expect_download() as info:
+        t.locator('button', has_text='导出备份').click()
+    saved = info.value.path()
+    books = json.loads(Path(saved).read_text(encoding='utf-8'))['books']
+    assert [v.get('note') for v in books.values()] == ['笔记/一'], books
+    key = next(iter(books))
+    other = t.context.browser.new_context(viewport={'width': 1400, 'height': 900}).new_page()
+    other.goto(base)
+    open_tab(other, '我的书房')
+    pick = other.locator('.file input')
+    pick.set_input_files({'name': 'a.json', 'mimeType': 'application/json', 'buffer': b'{"999999":{"want":true},"x":1}'})
+    other.locator('[role=status]', has_text='没有找到').wait_for()
+    pick.set_input_files({'name': 'b.json', 'mimeType': 'application/json', 'buffer': Path(saved).read_bytes()})
+    other.locator('section .result').wait_for()
+    assert other.evaluate('localStorage.mystery') == t.evaluate('localStorage.mystery')
+    third = t.context.browser.new_context(viewport={'width': 1400, 'height': 900}).new_page()
+    code = ''
+    n = int(key)
+    while n:
+        n, d = divmod(n, 36)
+        code = '0123456789abcdefghijklmnopqrstuvwxyz'[d] + code
+    third.goto(f'{base}#shelf={code}~')
+    third.locator('.toast .primary').click()
+    assert third.locator('section .result').count() == 1
+    assert json.loads(third.evaluate('localStorage.mystery')) == {key: {'want': True}}
+    assert '#' not in third.url
+    other.context.close()
+    third.context.close()
     t.keyboard.press('Escape')
 
 
@@ -64,11 +155,29 @@ def check_shelf(t):
     t.reload()
     t.locator('nav button').last.click()
     assert t.locator('.result').count() == 1
+    assert '浏览器' in t.locator('section').inner_text()
     t.keyboard.press('Escape')
     t.locator('.slider input').press('Home')
     t.locator('.slider input').press('End')
+    slider = t.locator('.slider')
+    assert abs(slider.locator('div').bounding_box()['width'] - slider.bounding_box()['width']) < 2
     t.locator('.dice').click()
     assert t.locator('article h1').inner_text()
+
+
+def check_eras(t):
+    t.locator('.logo').click()
+    seen = set()
+    for key, era in [('Home', '1820'), ('End', '1990')]:
+        t.locator('.slider input').press(key)
+        t.locator(f'.atlas[data-era="{era}"]').wait_for()
+        assert t.locator('.era').inner_text()
+        seen.add(t.evaluate("document.querySelector('.atlas canvas').toDataURL()"))
+    assert len(seen) == 2
+    label = t.locator('.slider small', has_text='1930')
+    label.click()
+    t.locator('.atlas[data-era="1930"]').wait_for()
+    t.locator('.slider input').press('End')
 
 
 def main():
@@ -86,8 +195,13 @@ def main():
             t.locator('aside h1').wait_for()
             check_continents(t)
             check_search(t)
+            check_filters(t)
+            check_topics(t)
             if width > 760:
                 check_shelf(t)
+                t.locator('.logo').click()
+                check_backup(t, f'http://127.0.0.1:{server.server_port}/')
+            check_eras(t)
             assert t.evaluate('document.body.scrollWidth') <= width
             assert not errors, errors
             print(f'✓ {width}×{height}')

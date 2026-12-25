@@ -1,0 +1,32 @@
+{
+  "id": 668,
+  "title": "飓风季节",
+  "author": "Fernanda Melchor",
+  "year": 2017,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "墨西哥",
+  "tags": [
+    "村庄",
+    "群像",
+    "暴力"
+  ],
+  "intro": "孩子们在水渠里发现了女巫的尸体。村里人轮流开口，每个人都带来一部分真相，也带来自己的贫穷和愤怒。",
+  "keys": "费尔南达·梅尔乔 Temporada de huracanes",
+  "scenes": [
+    {
+      "place": "scene-668-墨西哥村庄",
+      "role": "女巫遇害处",
+      "grade": "出版方",
+      "source": "apple-hurricane-season",
+      "locator": "the whole village investigating the murder"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

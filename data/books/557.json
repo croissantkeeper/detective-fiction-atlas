@@ -1,0 +1,33 @@
+{
+  "id": 557,
+  "title": "蓝宝石十字架",
+  "author": "G.K.切斯特顿",
+  "year": 1910,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "布朗神父",
+    "短篇",
+    "怪盗"
+  ],
+  "intro": "巴黎警探追捕大盗弗朗博来到伦敦，一路上有两位神父留下古怪的痕迹。他跟着打翻的汤和多付的账，追到汉普斯特德荒原。",
+  "keys": "The Blue Cross 蓝十字",
+  "detective": "布朗神父",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "汉普斯特德荒原一带",
+      "grade": "原著",
+      "source": "pg-204",
+      "locator": "them that go to Hampstead"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

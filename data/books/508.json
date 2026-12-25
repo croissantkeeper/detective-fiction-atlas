@@ -1,0 +1,33 @@
+{
+  "id": 508,
+  "title": "罗德岛三角",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1936,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "希腊",
+  "tags": [
+    "短篇",
+    "岛屿",
+    "婚姻"
+  ],
+  "intro": "波洛在罗德岛度假，旁观两对夫妇之间越来越紧张的关系。他看出了危险，劝人离开，却没有人听他的。",
+  "keys": "Triangle at Rhodes 罗得岛",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "400666",
+      "role": "度假海岛",
+      "grade": "出版方",
+      "source": "christie-triangle-at-rhodes",
+      "locator": "Triangle at Rhodes"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

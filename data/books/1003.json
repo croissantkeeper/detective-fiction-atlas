@@ -1,0 +1,33 @@
+{
+  "id": 1003,
+  "title": "针的诱惑",
+  "author": "土屋隆夫",
+  "year": 1970,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "本格",
+    "绑架",
+    "检察官"
+  ],
+  "intro": "刚满周岁的女儿被人绑走，母亲带着赎金赴约，却在警察眼前遇刺。周围那么多双眼睛，没有一双看见凶手。",
+  "keys": "千草泰辅 赎金",
+  "detective": "千草检察官",
+  "scenes": [
+    {
+      "place": "scene-1003-交付赎金处",
+      "role": "母亲遇刺之地",
+      "grade": "出版方",
+      "source": "zh-db-11533542",
+      "locator": "前往交付赎金"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

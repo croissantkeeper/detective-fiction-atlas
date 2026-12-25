@@ -1,0 +1,32 @@
+{
+  "id": 536,
+  "title": "悬崖上的谋杀",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1934,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "海岸",
+    "遗言",
+    "冒险"
+  ],
+  "intro": "鲍比打高尔夫时把球打下悬崖，下去一看，有人奄奄一息。那人只问了一句为什么不找埃文斯，便死了。",
+  "keys": "Why Didn't They Ask Evans?",
+  "scenes": [
+    {
+      "place": "scene-536-高尔夫球场旁的悬崖",
+      "role": "发现垂死者处",
+      "grade": "出版方",
+      "source": "christie-why-didnt-they-ask-evans",
+      "locator": "over the edge of a cliff"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

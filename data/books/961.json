@@ -1,0 +1,33 @@
+{
+  "id": 961,
+  "title": "蜘蛛男",
+  "author": "江户川乱步",
+  "year": 1929,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "连环案",
+    "都市",
+    "惊悚"
+  ],
+  "intro": "一位绅士租下事务所，专挑年轻姑娘来应聘。报上接连出现骇人的消息，犯罪学者屡屡落败，众人只盼明智早日回国。",
+  "keys": "畔柳博士 稻垣",
+  "detective": "明智小五郎",
+  "scenes": [
+    {
+      "place": "scene-961-美术店事务所",
+      "role": "案件开始的地方",
+      "grade": "出版方",
+      "source": "zh-db-10467108",
+      "locator": "事务所"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -3,4 +3,5 @@ node_modules/
 dist/
 exports/
 src/books.json
+src/topics.json
 __pycache__/

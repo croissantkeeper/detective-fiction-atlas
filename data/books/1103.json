@@ -1,0 +1,33 @@
+{
+  "id": 1103,
+  "title": "蝴蝶杀人事件",
+  "author": "横沟正史",
+  "year": 1946,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "本格",
+    "音乐",
+    "暗号"
+  ],
+  "intro": "《蝴蝶夫人》开演在即，主演不见了，低音提琴也没了踪影。琴箱在后台被找到，打开一看，里面正是她。",
+  "keys": "原樱 歌剧 低音提琴",
+  "detective": "由利麟太郎",
+  "scenes": [
+    {
+      "place": "scene-1103-歌剧后台",
+      "role": "发现琴箱之处",
+      "grade": "出版方",
+      "source": "zh-db-26165829",
+      "locator": "舞台后门"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

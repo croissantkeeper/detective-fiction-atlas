@@ -1,0 +1,32 @@
+{
+  "id": 705,
+  "title": "Like Clockwork",
+  "author": "Margie Orford",
+  "year": 2006,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "南非",
+  "tags": [
+    "侧写师",
+    "记者",
+    "连环案"
+  ],
+  "intro": "开普敦海滨步道上，一名年轻女子的尸体被精心布置过。记者兼侧写师克莱尔追查下去，碰到了妹妹当年的旧伤。",
+  "keys": "Clare Hart Cape Town Sea Point",
+  "scenes": [
+    {
+      "place": "3369157",
+      "role": "海滨步道",
+      "grade": "出版方",
+      "source": "apple-like-clockwork",
+      "locator": "Cape Town's Sea Point promenade"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 459,
+  "title": "Gold of Our Fathers",
+  "author": "Kwei Quartey",
+  "year": 2016,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "加纳",
+  "tags": [
+    "警探",
+    "金矿",
+    "环境"
+  ],
+  "intro": "刚升职的达科·道森被调到阿散蒂的矿区，非法采金已把当地弄得千疮百孔。一名矿主被埋在泥土里，等着他去查。",
+  "keys": "Darko Dawson Ghana",
+  "scenes": [
+    {
+      "place": "2296606",
+      "role": "调任的矿区城市",
+      "grade": "出版方",
+      "source": "soho-gold-of-our-fathers",
+      "locator": "remote Obuasi in the Ashanti region"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1017,
+  "title": "体育馆之谜",
+  "author": "青崎有吾",
+  "year": 2012,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "校园",
+    "密室",
+    "本格"
+  ],
+  "intro": "大雨天，高中的旧体育馆里出了命案，现场是密室，在场的乒乓球队长成了嫌犯。队员去求一位住在学校里的宅男。",
+  "keys": "风之丘高中 柚乃",
+  "detective": "里染天马",
+  "scenes": [
+    {
+      "place": "scene-1017-风之丘高中",
+      "role": "旧体育馆所在",
+      "grade": "出版方",
+      "source": "zh-db-27054451",
+      "locator": "风之丘高中"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

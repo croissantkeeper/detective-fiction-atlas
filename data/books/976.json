@@ -1,0 +1,33 @@
+{
+  "id": 976,
+  "title": "狂骨之梦",
+  "author": "京极夏彦",
+  "year": 1995,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "怪谈",
+    "身份",
+    "心理"
+  ],
+  "intro": "女人说自己杀过丈夫四次，可死人每次都会回来。海上漂着金色骷髅，山里有人集体自尽，几个人被同样的怪梦缠住。",
+  "keys": "中禅寺秋彦 朱美 骷髅",
+  "detective": "京极堂",
+  "scenes": [
+    {
+      "place": "scene-976-朱美的居所",
+      "role": "讲述梦境之处",
+      "grade": "出版方",
+      "source": "zh-db-3316174",
+      "locator": "女人朱美"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

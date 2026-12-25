@@ -1,0 +1,33 @@
+{
+  "id": 507,
+  "title": "蓝色列车之谜",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1928,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "列车",
+    "珠宝",
+    "经典"
+  ],
+  "intro": "百万富翁的女儿死在开往里维埃拉的豪华列车上，随身的名贵珠宝不翼而飞。同车的波洛被请来，重演那一夜的旅程。",
+  "keys": "The Mystery of the Blue Train Riviera",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-507-蓝色列车",
+      "role": "伦敦至里维埃拉",
+      "grade": "出版方",
+      "source": "christie-the-mystery-of-the-blue-train",
+      "locator": "running from London to the Riviera"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

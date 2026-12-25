@@ -1,0 +1,32 @@
+{
+  "id": 698,
+  "title": "小偷与狗",
+  "author": "Naguib Mahfouz",
+  "year": 1961,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "埃及",
+  "tags": [
+    "复仇",
+    "心理",
+    "经典"
+  ],
+  "intro": "小偷赛义德出狱，妻子改嫁，女儿不认他，昔日导师也成了名流。他要一个个讨回公道，子弹却总打错人。",
+  "keys": "纳吉布·马哈福兹 盗贼与狗 اللص والكلاب",
+  "scenes": [
+    {
+      "place": "scene-698-埃及",
+      "role": "革命之后的社会",
+      "grade": "出版方",
+      "source": "apple-the-thief-and-the-dogs",
+      "locator": "post-revolutionary Egypt"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

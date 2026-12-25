@@ -1,0 +1,32 @@
+{
+  "id": 732,
+  "title": "Death of a Dissident",
+  "author": "Stuart M. Kaminsky",
+  "year": 1981,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "警探",
+    "冷战",
+    "政治"
+  ],
+  "intro": "莫斯科一名异见者在受审前夕被人用镰刀刺死。罗斯特尼科夫探长要找出真凶，也得掂量哪些真相可以写进报告。",
+  "keys": "Porfiry Rostnikov Moscow",
+  "scenes": [
+    {
+      "place": "524901",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-death-of-a-dissident",
+      "locator": "Moscow"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

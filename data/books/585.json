@@ -1,0 +1,33 @@
+{
+  "id": 585,
+  "title": "班森杀人事件",
+  "author": "S.S.范·达因",
+  "year": 1926,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "心理",
+    "都市",
+    "经典"
+  ],
+  "intro": "股票经纪人班森头部中弹，端坐在自家椅子上。万斯对物证毫无兴趣，坚称看懂了凶手的性格就等于看见了凶手。",
+  "keys": "The Benson Murder Case Van Dine",
+  "detective": "菲洛·万斯",
+  "scenes": [
+    {
+      "place": "5128581",
+      "role": "西四十八街的住宅",
+      "grade": "原著",
+      "source": "pg-70634",
+      "locator": "He lived in West Forty-eighth Street"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 530,
+  "title": "沉睡谋杀案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1976,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "旧案",
+    "老宅",
+    "记忆"
+  ],
+  "intro": "新婚的格温达买下海边的房子，却对它熟悉得可怕。她每次上楼都莫名恐惧，马普尔小姐劝她别去惊动往事。",
+  "keys": "Sleeping Murder",
+  "detective": "马普尔小姐",
+  "scenes": [
+    {
+      "place": "scene-530-海边别墅（沉睡谋杀案）",
+      "role": "新婚夫妇的住处",
+      "grade": "出版方",
+      "source": "christie-sleeping-murder",
+      "locator": "a seaside villa is plagued by strange feelings"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

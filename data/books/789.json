@@ -1,0 +1,32 @@
+{
+  "id": 789,
+  "title": "The Frangipani Tree Mystery",
+  "author": "Ovidia Yu",
+  "year": 2017,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "新加坡",
+  "tags": [
+    "殖民地",
+    "女侦探",
+    "历史"
+  ],
+  "intro": "1936年，代理总督家的保姆离奇坠亡，想当记者的苏琳顶了她的位子。照看孩子之余，她把宅子里的人看得一清二楚。",
+  "keys": "Chen Su Lin Singapore",
+  "scenes": [
+    {
+      "place": "1880252",
+      "role": "代理总督官邸",
+      "grade": "出版方",
+      "source": "apple-the-frangipani-tree-mystery",
+      "locator": "Crown Colony of Singapore"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

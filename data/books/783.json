@@ -1,0 +1,32 @@
+{
+  "id": 783,
+  "title": "African Psycho",
+  "author": "Alain Mabanckou",
+  "year": 2003,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "刚果共和国",
+  "tags": [
+    "黑色幽默",
+    "模仿犯",
+    "独白"
+  ],
+  "intro": "孤儿格雷瓜尔崇拜已故的大盗，立志也当一名杀人犯，常去墓地向偶像汇报。他精心策划的头一桩案子，却总办不成。",
+  "keys": "阿兰·马邦库 Grégoire",
+  "scenes": [
+    {
+      "place": "scene-783-名为他人即地狱的街区",
+      "role": "主人公的街区",
+      "grade": "出版方",
+      "source": "apple-african-psycho",
+      "locator": "the protagonist of African Psycho"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

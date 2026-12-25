@@ -1,0 +1,32 @@
+{
+  "id": 444,
+  "title": "刺青杀人事件",
+  "author": "高木彬光",
+  "year": 1948,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "密室",
+    "战后",
+    "经典"
+  ],
+  "intro": "战后东京，一名以全身刺青闻名的女子陈尸上锁的房间，有刺青的那部分躯体不见了。最先发现现场的年轻医生，还藏着一个秘密。",
+  "keys": "刺青殺人事件 The Tattoo Murder Case",
+  "scenes": [
+    {
+      "place": "1850147",
+      "role": "案发城市",
+      "grade": "出版方",
+      "source": "soho-the-tattoo-murder-case",
+      "locator": "only to be murdered in Tokyo"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

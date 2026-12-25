@@ -1,0 +1,32 @@
+{
+  "id": 736,
+  "title": "The Janissary Tree",
+  "author": "Jason Goodwin",
+  "year": 2006,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "土耳其",
+  "tags": [
+    "历史",
+    "宫廷",
+    "宦官"
+  ],
+  "intro": "1836年的伊斯坦布尔，苏丹即将宣布改革，四名年轻军官却接连失踪遇害。宦官侦探亚希姆出入后宫与市井，寻找其中关联。",
+  "keys": "杰森·古德温 Yashim 奥斯曼 The Janissary Tree",
+  "scenes": [
+    {
+      "place": "745044",
+      "role": "皇宫与街市",
+      "grade": "出版方",
+      "source": "apple-the-janissary-tree",
+      "locator": "Istanbul's teeming streets"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

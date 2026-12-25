@@ -1,0 +1,32 @@
+{
+  "id": 713,
+  "title": "Sister Pelagia and the White Bulldog",
+  "author": "Boris Akunin",
+  "year": 2000,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "修女",
+    "外省",
+    "历史"
+  ],
+  "intro": "伏尔加河畔的外省小城，将军遗孀的珍贵白犬接连被害。主教派修女佩拉吉娅去看看，她爱摔东西，也爱刨根问底。",
+  "keys": "Пелагия и белый бульдог 鲍里斯·阿库宁",
+  "scenes": [
+    {
+      "place": "scene-713-扎沃尔日斯克",
+      "role": "外省小城",
+      "grade": "出版方",
+      "source": "apple-sister-pelagia-and-the-white-bulldog",
+      "locator": "Pelagia"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

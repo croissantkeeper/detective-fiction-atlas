@@ -1,0 +1,32 @@
+{
+  "id": 765,
+  "title": "March Violets",
+  "author": "Philip Kerr",
+  "year": 1989,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "德国",
+  "tags": [
+    "历史",
+    "纳粹",
+    "私家侦探"
+  ],
+  "intro": "1936年的柏林，前警察贡特尔专门找失踪的人，生意好得不正常。一位钢铁大亨雇他追回珠宝，他查到了党内高层。",
+  "keys": "Bernie Gunther 柏林黑色三部曲 Berlin",
+  "scenes": [
+    {
+      "place": "2950159",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-march-violets",
+      "locator": "pre-World War 2 Berlin"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

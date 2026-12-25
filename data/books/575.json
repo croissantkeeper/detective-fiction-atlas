@@ -1,0 +1,32 @@
+{
+  "id": 575,
+  "title": "马克斯·卡拉多斯",
+  "author": "欧内斯特·布拉玛",
+  "year": 1914,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "盲人侦探",
+    "短篇",
+    "经典"
+  ],
+  "intro": "卡拉多斯双目失明，却能凭触觉读报、凭声音认人。老朋友带来一枚可疑的古币，请他试试侦探这门行当。",
+  "keys": "Max Carrados Ernest Bramah",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "里士满的住处",
+      "grade": "原著",
+      "source": "pg-34732",
+      "locator": "Carrados living at Richmond"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

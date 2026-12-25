@@ -1,0 +1,39 @@
+{
+  "id": 755,
+  "title": "The Lost Man of Bombay",
+  "author": "Vaseem Khan",
+  "year": 2022,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "印度",
+  "tags": [
+    "历史",
+    "女警",
+    "密码"
+  ],
+  "intro": "1950年，喜马拉雅山麓的冰里发现一具白人男尸，本子上写着谜题。孟买的女警官帕西丝接手，城里又接连死人。",
+  "keys": "Persis Wadia Malabar House",
+  "scenes": [
+    {
+      "place": "1275339",
+      "role": "帕西丝任职的城市",
+      "grade": "出版方",
+      "source": "apple-the-lost-man-of-bombay",
+      "locator": "Bombay, 1950"
+    },
+    {
+      "place": "scene-755-喜马拉雅山麓",
+      "role": "冰中男尸",
+      "grade": "出版方",
+      "source": "apple-the-lost-man-of-bombay",
+      "locator": "the Himalayan foothills"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

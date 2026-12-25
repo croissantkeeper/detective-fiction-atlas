@@ -1,0 +1,32 @@
+{
+  "id": 797,
+  "title": "Dragon Bones",
+  "author": "Lisa See",
+  "year": 2003,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "考古",
+    "水库",
+    "夫妻搭档"
+  ],
+  "intro": "三峡大坝蓄水前，美国考古学家浮尸长江，文物也不断流失。女警官刘湖兰和律师丈夫同去，一个查命案，一个查赃物。",
+  "keys": "邝丽莎 Liu Hulan Three Gorges 三峡 重庆",
+  "scenes": [
+    {
+      "place": "Q673287",
+      "role": "大坝与考古现场",
+      "grade": "出版方",
+      "source": "apple-dragon-bones",
+      "locator": "the Three Gorges"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

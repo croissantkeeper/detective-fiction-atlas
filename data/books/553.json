@@ -1,0 +1,33 @@
+{
+  "id": 553,
+  "title": "弗朗西丝·卡法克斯女士失踪案",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1911,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "瑞士",
+  "tags": [
+    "福尔摩斯",
+    "失踪",
+    "短篇"
+  ],
+  "intro": "独自旅居欧洲的贵族女士忽然断了音信，随身还带着祖传珠宝。华生先去洛桑打听，一路追问旅馆和女仆。",
+  "keys": "The Disappearance of Lady Frances Carfax 最后致意",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2659994",
+      "role": "最后一处已知住地",
+      "grade": "原著",
+      "source": "pg-2348",
+      "locator": "paid her bill at Lausanne"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

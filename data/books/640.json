@@ -1,0 +1,32 @@
+{
+  "id": 640,
+  "title": "Sweet Money",
+  "author": "Ernesto Mallo",
+  "year": 2007,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "警探",
+    "腐败",
+    "劫案"
+  ],
+  "intro": "独裁刚结束，伤愈的拉斯卡诺警司发现局里正在争夺地盘。他想带着一笔劫款去找失散的恋人，两边都不肯放过他。",
+  "keys": "Lascano Delincuente argentino",
+  "scenes": [
+    {
+      "place": "3435910",
+      "role": "警界内斗的城市",
+      "grade": "出版方",
+      "source": "apple-sweet-money",
+      "locator": "the Buenos Aires chief of police"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

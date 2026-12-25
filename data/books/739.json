@@ -1,0 +1,32 @@
+{
+  "id": 739,
+  "title": "Patasana",
+  "author": "Ahmet Ümit",
+  "year": 2000,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "土耳其",
+  "tags": [
+    "考古",
+    "历史",
+    "边境"
+  ],
+  "intro": "土耳其东南部的考古队挖出两千七百年前的泥板，记着一位宫廷书吏的忏悔。发掘还没结束，附近村镇接连死人。",
+  "keys": "艾哈迈德·乌米特 Hittite Antep",
+  "scenes": [
+    {
+      "place": "scene-739-幼发拉底河畔的发掘地",
+      "role": "考古营地",
+      "grade": "出版方",
+      "source": "apple-patasana",
+      "locator": "Südosten der Türkei"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

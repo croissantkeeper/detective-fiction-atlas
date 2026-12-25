@@ -1,0 +1,32 @@
+{
+  "id": 752,
+  "title": "Murder on a Kibbutz",
+  "author": "Batya Gur",
+  "year": 1991,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "以色列",
+  "tags": [
+    "警探",
+    "集体农庄",
+    "封闭空间"
+  ],
+  "intro": "以色列的集体农庄里人人相识，新来的女书记却中毒身亡。奥哈永探长走进这个凡事公开的地方，才发现秘密最多。",
+  "keys": "Michael Ohayon kibbutz לינה משותפת",
+  "scenes": [
+    {
+      "place": "scene-752-集体农庄",
+      "role": "封闭社区",
+      "grade": "出版方",
+      "source": "apple-murder-on-a-kibbutz",
+      "locator": "the kibbutz"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 438,
+  "title": "The Rat Catchers' Olympics",
+  "author": "Colin Cotterill",
+  "year": 2017,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "体育",
+    "冷战",
+    "法医"
+  ],
+  "intro": "1980年，老挝首次参加奥运会，队员却在莫斯科被控杀人。西里医生和老搭档们身处异国，得赶在事态升级前找出真相。",
+  "keys": "Moscow Olympics 奥运会 苏联",
+  "detective": "西里医生",
+  "scenes": [
+    {
+      "place": "524901",
+      "role": "奥运会举办地",
+      "grade": "出版方",
+      "source": "soho-the-rat-catchers-olympics",
+      "locator": "1980 Olympic Games in Moscow"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

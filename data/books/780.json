@@ -1,0 +1,32 @@
+{
+  "id": 780,
+  "title": "A House Without Windows",
+  "author": "Nadia Hashimi",
+  "year": 2016,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "阿富汗",
+  "tags": [
+    "女囚",
+    "法庭",
+    "乡村"
+  ],
+  "intro": "阿富汗村妇泽芭满手是血坐在院里，丈夫死在斧下，她什么也不肯说。归国的年轻律师发现，她的沉默是在护着别人。",
+  "keys": "纳迪娅·哈希米 Zeba Afghanistan",
+  "scenes": [
+    {
+      "place": "scene-780-阿富汗乡村",
+      "role": "院中命案",
+      "grade": "出版方",
+      "source": "apple-a-house-without-windows",
+      "locator": "like Afghanistan itself"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

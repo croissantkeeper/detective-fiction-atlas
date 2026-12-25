@@ -1,0 +1,32 @@
+{
+  "id": 450,
+  "title": "Hour of the Rat",
+  "author": "Lisa Brackmann",
+  "year": 2013,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "失踪",
+    "艺术",
+    "追踪"
+  ],
+  "intro": "埃莉在北京替一位下落不明的艺术家打理作品，又答应帮战友找弟弟。寻人之路把她引向一家神秘的生物技术公司。",
+  "keys": "Ellie McEnroe Beijing",
+  "scenes": [
+    {
+      "place": "1816670",
+      "role": "主角的住处",
+      "grade": "出版方",
+      "source": "soho-hour-of-the-rat",
+      "locator": "has a pretty good life in Beijing"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

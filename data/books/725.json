@@ -1,0 +1,33 @@
+{
+  "id": 725,
+  "title": "The Siberian Dilemma",
+  "author": "Martin Cruz Smith",
+  "year": 2019,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "俄罗斯",
+  "tags": [
+    "警探",
+    "寡头",
+    "冬季"
+  ],
+  "intro": "记者塔季扬娜去西伯利亚采访后音讯全无，伦科只身去找。从贝加尔湖到赤塔，他碰到石油寡头、熊和一场场意外。",
+  "keys": "Arkady Renko Siberia Baikal Chita 贝加尔湖",
+  "detective": "阿尔卡季·伦科",
+  "scenes": [
+    {
+      "place": "2025339",
+      "role": "寻人途中",
+      "grade": "出版方",
+      "source": "apple-the-siberian-dilemma",
+      "locator": "rundown Chita"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

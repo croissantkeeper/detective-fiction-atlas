@@ -1,0 +1,32 @@
+{
+  "id": 574,
+  "title": "弓区之谜",
+  "author": "伊斯雷尔·赞格威尔",
+  "year": 1892,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "密室",
+    "伦敦",
+    "古典"
+  ],
+  "intro": "冬日清晨，房东太太叫不醒房客，请来退休警探破门而入。那人喉咙被割，门窗都从里面锁着，找不到凶器。",
+  "keys": "The Big Bow Mystery Israel Zangwill",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "弓区格洛弗街11号",
+      "grade": "原著",
+      "source": "pg-28164",
+      "locator": "11 Glover Street, Bow"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

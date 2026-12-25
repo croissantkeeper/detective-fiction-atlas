@@ -1,0 +1,32 @@
+{
+  "id": 578,
+  "title": "弗伦奇探长最大的案件",
+  "author": "F.W.克劳夫兹",
+  "year": 1924,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "警探",
+    "珠宝",
+    "追踪"
+  ],
+  "intro": "哈顿花园的珠宝商行里，老书记员倒在空了的保险柜旁。弗伦奇探长跟着一条条细小的线索，追遍了半个欧洲。",
+  "keys": "Inspector French's Greatest Case Freeman Wills Crofts",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "哈顿花园",
+      "grade": "原著",
+      "source": "pg-65553",
+      "locator": "surrounding Hatton Garden"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

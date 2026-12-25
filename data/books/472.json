@@ -1,0 +1,32 @@
+{
+  "id": 472,
+  "title": "One-Shot Harry",
+  "author": "Gary Phillips",
+  "year": 2022,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "摄影师",
+    "民权",
+    "都市"
+  ],
+  "intro": "1963年的洛杉矶，黑人摄影师哈里专拍案发现场。老战友死于车祸，他从自己冲洗的照片里看出，那不像意外。",
+  "keys": "Harry Ingram Los Angeles",
+  "scenes": [
+    {
+      "place": "5368361",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-one-shot-harry",
+      "locator": "1963 Los Angeles"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

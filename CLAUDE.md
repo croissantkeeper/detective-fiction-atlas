@@ -4,7 +4,7 @@
 
 ## 约定
 
-- 只改 `data/` 里的数据。`src/books.json`、`exports/`、`dist/` 是生成物，不手改、不提交。
+- 只改 `data/` 里的数据。`src/books.json`、`src/topics.json`、`exports/`、`dist/` 是生成物，不手改、不提交。
 - 改完数据运行 `python3 scripts/data.py check`；改完界面运行 `npm run build`。CI 会再跑浏览器测试 `tests/e2e.py`。
 - 在分支上改并开 PR，CI 通过后再合并到 main。
 - 调整 `data.py` 的校验规则要有理由，不要为了让数据通过而放宽。
@@ -13,11 +13,26 @@
 
 - 地点和情节必须有出处，不凭记忆补。查不到就把坐标留空，等级如实写“二手”或“目录”。
 - 只有“原著”“出版方”等级默认上图。
+- 出版方在书店页面提供的简介（如 Apple Books）按“出版方”记，出处填书店页面网址。简介没写到城市的，只记场景名，不补坐标；写明了大区域（如长江三峡、戈壁）的，可用区域中心坐标，类型记“区域示意”。
 - 简介写两句左右，约 45–60 字，交代处境和悬念，不透露凶手、手法或结局。自己概括，不照抄出版方文案。
 - `keys` 只放检索词，不显示在有简介的卡片上。作家译名和侦探别名写进 `data/aliases.json`。
 
+- 首发年要与作家年表或出处核对，豆瓣页上的年份多是中译本的年份。核对不到的，在 `meta.review` 写“首发年待核”。
+
+## 专题
+
+- 一个专题一个文件：`data/topics/名称.json`，字段见现有文件，`data.py check` 会校验。要上新专题，加一个文件即可，不用改界面。
+- `books` 的 `note` 是不剧透的梗概，10–60 字，只写已有简介或出处里有的内容。`scenes` 写当时当地的风貌，每条都要有资料链接。
+- `year` 决定专题地图用哪个年代的底图，`cover` 填 `src/scenes.js` 里的插画名，`order` 决定先后。
+
 ## 界面
 
-- `src/main.jsx` 是页面与状态，`src/Map.jsx` 是地图，`src/search.js` 是检索，`src/Art.jsx` 是插画。
-- 年代滑块上限 2025 写在 `src/main.jsx`，与 `scripts/data.py` 的 `YEARS` 要一起改。
-- `Map.jsx` 的 `presets` 决定各区域的视图范围。新增偏远地点后，要确认圆点仍在画面内。
+- `src/main.jsx` 是页面与状态，`src/Map.jsx` 是地图，`src/search.js` 是检索，`src/scenes.js` 是各地插图，`src/Art.jsx` 按地点、国家、大洲依次选图。新增国家或特色城市时，在 `Art.jsx` 里指定用哪一张。
+- 中国作品多为虚构地点，`Art.jsx` 的 `themes` 按标签（年代、校园、海岛等）选图；香港、台湾另有各自的图。
+- 日本作品按 `wa` 的题材标签和年代选图。
+- `src/facets.js` 是风格、套路、舞台等筛选项，按标签归类。新增标签后看看该归到哪一项。叙述性诡计一类的手法一标就剧透，不设筛选。
+- `src/store.js` 管书房的保存、备份与分享链接。`localStorage.mystery` 的格式是 `{编号: {want, done, note}}`，旧数据要一直能读。
+- 年代滑块范围 1820–2025 写在 `src/main.jsx`，与 `scripts/data.py` 的 `YEARS` 要一起改。
+- `Map.jsx` 的 `presets` 决定各区域的视图范围。新增偏远地点后，要确认圆点仍在画面内，也不被右下角的缩放按钮挡住。
+- `src/eras.js` 决定各年代地图的配色、纹样、国名、线路和小图，跟随年代滑块切换。国名起止年和线路开通年要查证，线路走向只是示意。历史疆界目前没有可用的开放数据，不画、不编。
+- `src/terrain.json` 由 `scripts/terrain.py` 从 Natural Earth 生成，不手改。全景底图先画好再平移，改 `Map.jsx` 的绘制后要试拖一下是否流畅。

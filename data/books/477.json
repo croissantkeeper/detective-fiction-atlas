@@ -1,0 +1,32 @@
+{
+  "id": 477,
+  "title": "Outsider in Amsterdam",
+  "author": "Janwillem van de Wetering",
+  "year": 1975,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "荷兰",
+  "tags": [
+    "警探",
+    "宗教",
+    "都市"
+  ],
+  "intro": "阿姆斯特丹一条安静的街上，新兴教团的创办人吊死在自家卧室。两名警探来处理这桩看似简单的自杀，越看越觉得不对。",
+  "keys": "Grijpstra de Gier Amsterdam",
+  "scenes": [
+    {
+      "place": "2759794",
+      "role": "案发城市",
+      "grade": "出版方",
+      "source": "soho-outsider-in-amsterdam",
+      "locator": "On a quiet street in downtown Amsterdam"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

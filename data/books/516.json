@@ -1,0 +1,33 @@
+{
+  "id": 516,
+  "title": "埃及古墓历险记",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1923,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "埃及",
+  "tags": [
+    "短篇",
+    "考古",
+    "诅咒"
+  ],
+  "intro": "法老墓刚刚打开，发掘者便接连死去，报纸都在谈论诅咒。波洛忍着晕船前往埃及，要看看迷信背后是谁在受益。",
+  "keys": "The Adventure of the Egyptian Tomb",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-516-法老墓",
+      "role": "发掘现场",
+      "grade": "出版方",
+      "source": "christie-the-adventure-of-the-egyptian-tomb",
+      "locator": "tomb of Pharaoh Men-her-Ra"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

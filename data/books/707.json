@@ -1,0 +1,32 @@
+{
+  "id": 707,
+  "title": "Wife of the Gods",
+  "author": "Kwei Quartey",
+  "year": 2009,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "加纳",
+  "tags": [
+    "警探",
+    "乡村",
+    "信仰"
+  ],
+  "intro": "加纳小镇的树林里，一名防治艾滋病的女学生遇害。首都来的道森警探会说当地话，而他母亲当年也在这里失踪。",
+  "keys": "Darko Dawson Ketanu Ghana",
+  "scenes": [
+    {
+      "place": "scene-707-凯塔努",
+      "role": "案发小镇",
+      "grade": "出版方",
+      "source": "apple-wife-of-the-gods",
+      "locator": "Ketanu"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 566,
+  "title": "勒鲁日案件",
+  "author": "埃米尔·加博里奥",
+  "year": 1866,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "乡村",
+    "身世",
+    "古典"
+  ],
+  "intro": "狂欢节过后，布吉瓦尔附近一位寡妇死在自家小屋。业余侦探塔巴雷从现场细节认定，凶手是个体面的年轻人。",
+  "keys": "L'Affaire Lerouge The Widow Lerouge",
+  "scenes": [
+    {
+      "place": "3031277",
+      "role": "报案的警局",
+      "grade": "原著",
+      "source": "pg-3802",
+      "locator": "at the police station at Bougival"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

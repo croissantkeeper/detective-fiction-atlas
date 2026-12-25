@@ -1,0 +1,32 @@
+{
+  "id": 673,
+  "title": "The Good Cripple",
+  "author": "Rodrigo Rey Rosa",
+  "year": 1996,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "危地马拉",
+  "tags": [
+    "绑架",
+    "复仇",
+    "父子"
+  ],
+  "intro": "富家子弟被绑匪关进废弃加油站的油罐，父亲迟迟不回应赎金。多年以后，他遇见了当年的一个绑匪。",
+  "keys": "El cojo bueno Guatemala",
+  "scenes": [
+    {
+      "place": "3598132",
+      "role": "绑架发生地",
+      "grade": "出版方",
+      "source": "apple-the-good-cripple",
+      "locator": "kidnapped in Guatemala City"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

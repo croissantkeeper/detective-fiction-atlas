@@ -1,0 +1,32 @@
+{
+  "id": 654,
+  "title": "Poso Wells",
+  "author": "Gabriela Alemán",
+  "year": 2007,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "厄瓜多尔",
+  "tags": [
+    "失踪",
+    "政治",
+    "荒诞"
+  ],
+  "intro": "破败的聚居区里不断有女人失踪，当局不闻不问。总统候选人在集会上触电身亡后，一名记者开始往地下查。",
+  "keys": "Guayaquil Ecuador",
+  "scenes": [
+    {
+      "place": "scene-654-波索韦尔斯",
+      "role": "聚居区",
+      "grade": "出版方",
+      "source": "apple-poso-wells",
+      "locator": "the squalid settlement of Poso Wells"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 814,
+  "title": "The North Shore Mystery",
+  "author": "Henry Fletcher",
+  "year": 1899,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "警探",
+    "都市",
+    "古典"
+  ],
+  "intro": "悉尼北岸的富有赌马经纪人死在家中床上，妻子立刻受到怀疑。随后城里的办公室又遭人撬窃，两件事似乎连在一起。",
+  "keys": "Sydney 悉尼",
+  "scenes": [
+    {
+      "place": "2147714",
+      "role": "北岸命案",
+      "grade": "原著",
+      "source": "pg-67735",
+      "locator": "North Shore"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

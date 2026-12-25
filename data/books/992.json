@@ -1,0 +1,33 @@
+{
+  "id": 992,
+  "title": "一的悲剧",
+  "author": "法月纶太郎",
+  "year": 1991,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "本格",
+    "绑架",
+    "家族"
+  ],
+  "intro": "孩子死于绑架，父亲心里却压着一件说不出口的事。一旦说破，多年来苦苦保护的家庭就会垮掉。",
+  "keys": "山仓史朗 富泽茂",
+  "detective": "法月纶太郎",
+  "scenes": [
+    {
+      "place": "scene-992-山仓家",
+      "role": "绑架电话打来之处",
+      "grade": "出版方",
+      "source": "zh-db-10535905",
+      "locator": "富泽茂"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

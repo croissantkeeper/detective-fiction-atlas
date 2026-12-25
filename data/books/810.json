@@ -1,0 +1,33 @@
+{
+  "id": 810,
+  "title": "迷宫案",
+  "author": "Robert van Gulik",
+  "year": 1956,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "公案",
+    "密室",
+    "古代"
+  ],
+  "intro": "狄公到西北边城兰坊上任，县衙空空，豪强当道。退休将军死在反锁的书房，前任总督又留下一幅画和一座迷宫，谜底都等他来解。",
+  "keys": "高罗佩 Judge Dee 兰坊 大唐狄公案",
+  "detective": "狄公",
+  "scenes": [
+    {
+      "place": "scene-810-兰坊",
+      "role": "总督的花园迷宫",
+      "grade": "出版方",
+      "source": "apple-the-chinese-maze-murders",
+      "locator": "the Governor's garden maze"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

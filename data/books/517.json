@@ -1,0 +1,33 @@
+{
+  "id": 517,
+  "title": "大都会酒店珠宝失窃案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1923,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "短篇",
+    "珠宝",
+    "盗窃"
+  ],
+  "intro": "波洛与黑斯廷斯到布赖顿度周末，同店客人的珍珠项链在房内失窃。能下手的只有两人，偏偏都说得清自己的行踪。",
+  "keys": "The Jewel Robbery at the Grand Metropolitan Brighton",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "2654710",
+      "role": "海滨酒店",
+      "grade": "出版方",
+      "source": "christie-the-jewel-robbery-at-the-grand-metropolitan",
+      "locator": "holidaying in Brighton with Hastings"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

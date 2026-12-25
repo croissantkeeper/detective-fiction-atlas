@@ -1,0 +1,32 @@
+{
+  "id": 694,
+  "title": "The Golden Scales",
+  "author": "Parker Bilal",
+  "year": 2012,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "埃及",
+  "tags": [
+    "私家侦探",
+    "流亡",
+    "都市"
+  ],
+  "intro": "苏丹流亡警探马卡纳住在尼罗河的旧船上，受开罗富豪之托寻找失踪球星。他还碰上一位多年寻女的英国母亲。",
+  "keys": "Makana Cairo 开罗",
+  "scenes": [
+    {
+      "place": "360630",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "apple-the-golden-scales",
+      "locator": "ancient city of Cairo"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 770,
+  "title": "Fever",
+  "author": "Deon Meyer",
+  "year": 2016,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "南非",
+  "tags": [
+    "末日",
+    "父子",
+    "成长"
+  ],
+  "intro": "瘟疫夺走了绝大多数人，威廉带着儿子在南非荒原上重建一个小镇。多年后儿子写下回忆，要说清是谁杀了父亲。",
+  "keys": "Koors Nico Storm",
+  "scenes": [
+    {
+      "place": "scene-770-荒原上的新镇",
+      "role": "幸存者聚居地",
+      "grade": "出版方",
+      "source": "apple-fever",
+      "locator": "a desolate land"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

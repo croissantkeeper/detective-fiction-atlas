@@ -1,0 +1,32 @@
+{
+  "id": 715,
+  "title": "卡拉马佐夫兄弟",
+  "author": "Fyodor Dostoyevsky",
+  "year": 1880,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "弑父",
+    "法庭",
+    "经典"
+  ],
+  "intro": "外省小城里，放荡的老父亲被杀，与他争风吃醋的长子成了头号嫌犯。三兄弟各有心事，法庭上人人都说得像真的。",
+  "keys": "陀思妥耶夫斯基 Братья Карамазовы",
+  "scenes": [
+    {
+      "place": "scene-715-斯科托普里贡耶夫斯克",
+      "role": "外省小城",
+      "grade": "原著",
+      "source": "pg-28054",
+      "locator": "Skotoprigonyevsk"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

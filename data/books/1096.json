@@ -1,0 +1,33 @@
+{
+  "id": 1096,
+  "title": "妖怪博士",
+  "author": "江户川乱步",
+  "year": 1938,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "少年",
+    "怪盗",
+    "惊悚"
+  ],
+  "intro": "古旧洋馆里住着一位古怪的老人，侦探团的孩子被关了进去。明智与小林少年赶去营救，对手正是二十面相。",
+  "keys": "小林少年 怪人二十面相",
+  "detective": "明智小五郎",
+  "scenes": [
+    {
+      "place": "scene-1096-老人的洋馆",
+      "role": "少年受困之处",
+      "grade": "出版方",
+      "source": "apple-6450495996",
+      "locator": "妖怪博士"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

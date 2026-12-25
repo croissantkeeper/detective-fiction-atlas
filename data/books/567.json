@@ -1,0 +1,33 @@
+{
+  "id": 567,
+  "title": "奥尔西瓦尔罪案",
+  "author": "埃米尔·加博里奥",
+  "year": 1867,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "庄园",
+    "古典",
+    "刑侦"
+  ],
+  "intro": "塞纳河边发现伯爵夫人的尸体，伯爵下落不明，当地人很快抓了嫌犯。巴黎来的勒考克却说，现场是有人布置过的。",
+  "keys": "Le Crime d'Orcival The Mystery of Orcival",
+  "detective": "勒考克",
+  "scenes": [
+    {
+      "place": "3023763",
+      "role": "奥尔西瓦尔邻近的城市",
+      "grade": "原著",
+      "source": "pg-1651",
+      "locator": "a mile or more from Corbeil"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

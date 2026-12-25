@@ -1,0 +1,33 @@
+{
+  "id": 550,
+  "title": "证券经纪人的书记员",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1893,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "骗局",
+    "短篇"
+  ],
+  "intro": "失业的书记员忽然得到高薪职位，被派到伯明翰抄写名录。新老板和介绍人都镶着同一颗金牙，他越想越怕。",
+  "keys": "The Stockbroker's Clerk 回忆录",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2655603",
+      "role": "新雇主的办公室",
+      "grade": "原著",
+      "source": "GB3",
+      "locator": "come to Birmingham"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 674,
+  "title": "海地黑色故事集",
+  "author": "Edwidge Danticat 编",
+  "year": 2010,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "海地",
+  "tags": [
+    "短篇",
+    "黑色小说",
+    "岛屿"
+  ],
+  "intro": "从乡间村落到太子港的棚户区，海地作家们写绑架、复仇与鬼魂。部分篇目写于大地震之后，废墟也成了现场。",
+  "keys": "Haiti Noir Akashic Port-au-Prince",
+  "scenes": [
+    {
+      "place": "Q790",
+      "role": "城乡各地",
+      "grade": "出版方",
+      "source": "apple-haiti-noir",
+      "locator": "Haiti Noir"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

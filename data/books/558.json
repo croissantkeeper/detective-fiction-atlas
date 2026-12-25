@@ -1,0 +1,39 @@
+{
+  "id": 558,
+  "title": "月亮宝石",
+  "author": "威尔基·柯林斯",
+  "year": 1868,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "珠宝",
+    "家族",
+    "经典"
+  ],
+  "intro": "一颗来自印度的黄钻作为生日礼物送到约克郡庄园，当晚便消失了。多位当事人轮流讲述，每个人都只知道一部分。",
+  "keys": "The Moonstone 月光石 Wilkie Collins",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "蒙塔古广场的宅子",
+      "grade": "原著",
+      "source": "pg-155",
+      "locator": "Aunt Verinder's house in Montagu Square"
+    },
+    {
+      "place": "scene-558-约克郡",
+      "role": "宝石失踪的庄园",
+      "grade": "原著",
+      "source": "pg-155",
+      "locator": "my aunt's house in Yorkshire"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

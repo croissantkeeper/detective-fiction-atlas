@@ -1,0 +1,32 @@
+{
+  "id": 691,
+  "title": "Thirteen Hours",
+  "author": "Deon Meyer",
+  "year": 2008,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "南非",
+  "tags": [
+    "警探",
+    "限时",
+    "追逐"
+  ],
+  "intro": "清晨的开普敦，一名美国女孩遇害，同伴正在城里逃命。戒了酒的格里塞尔警探，必须赶在凶手之前找到她。",
+  "keys": "Benny Griessel 13 Uur Cape Town",
+  "scenes": [
+    {
+      "place": "3369157",
+      "role": "追逐发生的城市",
+      "grade": "出版方",
+      "source": "apple-thirteen-hours",
+      "locator": "dawns in Cape Town"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

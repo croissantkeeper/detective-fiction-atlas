@@ -1,0 +1,32 @@
+{
+  "id": 584,
+  "title": "下铺十号",
+  "author": "玛丽·罗伯茨·莱因哈特",
+  "year": 1909,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "列车",
+    "律师",
+    "文件"
+  ],
+  "intro": "律师带着重要文件，从匹兹堡乘夜车回华盛顿，醒来发现睡错了铺位。文件不见，原来的铺上躺着一个死人。",
+  "keys": "The Man in Lower Ten Mary Roberts Rinehart",
+  "scenes": [
+    {
+      "place": "5206379",
+      "role": "夜车出发地",
+      "grade": "原著",
+      "source": "pg-1869",
+      "locator": "between Washington and Pittsburg"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

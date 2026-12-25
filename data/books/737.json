@@ -1,0 +1,32 @@
+{
+  "id": 737,
+  "title": "Belshazzar's Daughter",
+  "author": "Barbara Nadel",
+  "year": 1999,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "土耳其",
+  "tags": [
+    "警探",
+    "移民",
+    "都市"
+  ],
+  "intro": "伊斯坦布尔老城，一名犹太老人惨死，墙上留着巨大的血符号。烟酒不离手的伊克曼警探，把线索查到一户俄国流亡贵族。",
+  "keys": "Çetin İkmen Istanbul 伊斯坦布尔",
+  "scenes": [
+    {
+      "place": "745044",
+      "role": "案发城市",
+      "grade": "出版方",
+      "source": "apple-belshazzar-s-daughter",
+      "locator": "present-day Istanbul"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

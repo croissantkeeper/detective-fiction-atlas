@@ -1,0 +1,32 @@
+{
+  "id": 468,
+  "title": "Kittyhawk Down",
+  "author": "Garry Disher",
+  "year": 2003,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "警探",
+    "半岛",
+    "旧案"
+  ],
+  "intro": "幼童失踪案悬了十个月，海里的无名尸也没有着落，如今一位航拍摄影师的飞机又遭人破坏。查利斯督察在半岛上几头奔走。",
+  "keys": "Hal Challis Australia",
+  "scenes": [
+    {
+      "place": "scene-468-莫宁顿半岛",
+      "role": "凶案组辖区",
+      "grade": "出版方",
+      "source": "soho-kittyhawk-down",
+      "locator": "Hal Challis of the Mornington Peninsula Police Force"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

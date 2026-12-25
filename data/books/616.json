@@ -1,0 +1,32 @@
+{
+  "id": 616,
+  "title": "Forty Words for Sorrow",
+  "author": "Giles Blunt",
+  "year": 2000,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "冬季",
+    "连环案",
+    "刑警"
+  ],
+  "intro": "冰封的矿井口发现了失踪数月的少女。警探卡迪纳尔当初坚持她不是离家出走，还因此被调离；如今案子回到他手里。",
+  "keys": "John Cardinal Algonquin Bay Ontario",
+  "scenes": [
+    {
+      "place": "scene-616-阿尔冈昆湾",
+      "role": "安大略北部小城",
+      "grade": "出版方",
+      "source": "apple-forty-words-for-sorrow",
+      "locator": "Algonquin Bay"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

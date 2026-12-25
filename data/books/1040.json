@@ -1,0 +1,33 @@
+{
+  "id": 1040,
+  "title": "北方夕鹤2/3杀人",
+  "author": "岛田庄司",
+  "year": 1985,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "刑警",
+    "铁路",
+    "情感"
+  ],
+  "intro": "前妻忽然来电，刑警吉敷赶到车站，只看见她坐在开动的夜行列车上。第二天，那节车厢里发现了一具女尸。",
+  "keys": "通子 夕鹤号",
+  "detective": "吉敷竹史",
+  "scenes": [
+    {
+      "place": "scene-1040-夕鹤九号",
+      "role": "夜行列车",
+      "grade": "出版方",
+      "source": "zh-db-3753043",
+      "locator": "夕鹤九号"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

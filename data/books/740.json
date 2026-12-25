@@ -1,0 +1,32 @@
+{
+  "id": 740,
+  "title": "伊斯坦布尔黑色故事集",
+  "author": "Mustafa Ziyalan & Amy Spangler 编",
+  "year": 2008,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "土耳其",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "横跨两洲的伊斯坦布尔，像明信片一样美，底下却压着火气。十六篇故事写它的政治、信仰与情欲，各占一个街区。",
+  "keys": "Istanbul Noir Akashic",
+  "scenes": [
+    {
+      "place": "745044",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-istanbul-noir",
+      "locator": "Istanbul Noir presents"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

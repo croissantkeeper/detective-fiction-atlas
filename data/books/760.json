@@ -1,0 +1,32 @@
+{
+  "id": 760,
+  "title": "Snowblind",
+  "author": "Ragnar Jónasson",
+  "year": 2010,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "冰岛",
+  "tags": [
+    "冬季",
+    "小镇",
+    "警探"
+  ],
+  "intro": "冰岛最北的渔镇，家家不锁门。新来的年轻警察刚到，雪地里就躺着一名女子，老作家也摔死在剧场，而进出的路已被雪封住。",
+  "keys": "Ari Thór Siglufjörður Snjóblinda",
+  "scenes": [
+    {
+      "place": "2627130",
+      "role": "封雪的渔镇",
+      "grade": "出版方",
+      "source": "apple-snowblind",
+      "locator": "northern Iceland"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

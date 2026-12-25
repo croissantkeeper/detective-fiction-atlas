@@ -1,0 +1,32 @@
+{
+  "id": 449,
+  "title": "The Museum Detective",
+  "author": "Maha Khan Phillips",
+  "year": 2025,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "巴基斯坦",
+  "tags": [
+    "考古",
+    "失踪",
+    "女侦探"
+  ],
+  "intro": "深夜，警方请考古学家古尔去辨认一具来历可疑的木乃伊。查着查着，线索竟连到了她多年来寻找的失踪亲人。",
+  "keys": "Pakistan Gul Delani",
+  "scenes": [
+    {
+      "place": "1174872",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-the-museum-detective",
+      "locator": "densely populated city of Karachi"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

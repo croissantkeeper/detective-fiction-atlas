@@ -1,0 +1,32 @@
+{
+  "id": 796,
+  "title": "暗算",
+  "author": "麦家",
+  "year": 2003,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "密码",
+    "谍战",
+    "群像"
+  ],
+  "intro": "代号701的秘密单位里，有听力惊人的瞎子，有放肆的女数学家，也有潜伏敌营的人。他们破译了密码，却算不准自己的命。",
+  "keys": "听风者 看风者 捕风者",
+  "scenes": [
+    {
+      "place": "scene-796-701",
+      "role": "秘密单位",
+      "grade": "出版方",
+      "source": "zh-ansuan",
+      "locator": "那个神秘之地——\"701\""
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

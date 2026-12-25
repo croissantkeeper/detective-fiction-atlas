@@ -1,0 +1,32 @@
+{
+  "id": 464,
+  "title": "Blood of the Wicked",
+  "author": "Leighton Gage",
+  "year": 2008,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "警探",
+    "土地",
+    "社会派"
+  ],
+  "intro": "主教刚走下直升机，就在巴西内陆的小城遭人枪杀。联邦警探席尔瓦赶到时，地主与无地农民的冲突已一触即发。",
+  "keys": "Mario Silva Brazil",
+  "scenes": [
+    {
+      "place": "scene-464-卡斯卡塔斯-杜庞塔尔",
+      "role": "内陆小城",
+      "grade": "出版方",
+      "source": "soho-blood-of-the-wicked",
+      "locator": "the city of Cascatas do Pontal"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

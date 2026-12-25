@@ -1,0 +1,32 @@
+{
+  "id": 491,
+  "title": "Death on Delos",
+  "author": "Gary Corby",
+  "year": 2017,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "希腊",
+  "tags": [
+    "古希腊",
+    "岛屿",
+    "宗教"
+  ],
+  "intro": "提洛岛是圣地，不准在岛上出生，也不准死去。尼科陪着临产的妻子登岛，偏偏命案就在这时发生，查案的差事落到了他头上。",
+  "keys": "Nicolaos Diotima Delos",
+  "scenes": [
+    {
+      "place": "Q173148",
+      "role": "案发圣岛",
+      "grade": "出版方",
+      "source": "soho-death-on-delos",
+      "locator": "Set on the sacred island of Delos"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

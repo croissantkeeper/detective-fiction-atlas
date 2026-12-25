@@ -1,0 +1,32 @@
+{
+  "id": 630,
+  "title": "多伦多黑色故事集",
+  "author": "Janine Armin & Nathaniel G. Moore 编",
+  "year": 2008,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "多伦多向来以规矩体面著称，这本合集专写它不愿示人的一面。骗局、丑闻和命案，就藏在寻常街区里。",
+  "keys": "Toronto Noir Akashic",
+  "scenes": [
+    {
+      "place": "6167865",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-toronto-noir",
+      "locator": "Toronto Noir proves that Ontario"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

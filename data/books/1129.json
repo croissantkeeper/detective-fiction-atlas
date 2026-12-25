@@ -1,0 +1,32 @@
+{
+  "id": 1129,
+  "title": "怪画谜案",
+  "author": "雨穴",
+  "year": 2022,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "惊悚",
+    "家族",
+    "画师"
+  ],
+  "intro": "男子在博客上写妻子怀孕的日子，还贴了她画的画，后来忽然不再更新。看画的人慢慢觉得，画里藏着另一层意思。",
+  "keys": "REN YUKI 博客",
+  "scenes": [
+    {
+      "place": "scene-1129-REN的博客",
+      "role": "画作的来处",
+      "grade": "出版方",
+      "source": "zh-db-36858240",
+      "locator": "博客网站上"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

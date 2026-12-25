@@ -1,0 +1,39 @@
+{
+  "id": 484,
+  "title": "Hunting Game",
+  "author": "Helene Tursten",
+  "year": 2014,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "瑞典",
+  "tags": [
+    "狩猎",
+    "封闭空间",
+    "女侦探"
+  ],
+  "intro": "女警探恩布拉回乡参加一年一度的狩猎聚会，营地里多了一张陌生面孔。不祥的小事接连发生，随后有人再没从林中回来。",
+  "keys": "Jaktmark Embla Nyström Dalsland",
+  "scenes": [
+    {
+      "place": "scene-484-达尔斯兰",
+      "role": "狩猎营地",
+      "grade": "出版方",
+      "source": "soho-hunting-game",
+      "locator": "her uncle's cabin in rural Dalsland"
+    },
+    {
+      "place": "2711537",
+      "role": "主角任职地",
+      "grade": "出版方",
+      "source": "soho-hunting-game",
+      "locator": "mobile unit in Gothenburg, Sweden"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 551,
+  "title": "布鲁斯-帕廷顿计划",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1908,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "间谍",
+    "地铁"
+  ],
+  "intro": "兵工厂职员死在地铁轨道旁，衣袋里有潜艇图纸，最要紧的三张却不见了。迈克罗夫特亲自登门，请弟弟出马。",
+  "keys": "The Bruce-Partington Plans 最后致意 Mycroft",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "阿尔德盖特站外",
+      "grade": "原著",
+      "source": "pg-2346",
+      "locator": "just outside Aldgate Station"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

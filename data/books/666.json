@@ -1,0 +1,32 @@
+{
+  "id": 666,
+  "title": "Perfect Days",
+  "author": "Raphael Montes",
+  "year": 2014,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "绑架",
+    "心理",
+    "公路"
+  ],
+  "intro": "孤僻的医学生迷上了一个自由散漫的女孩，把她塞进行李箱带走。两人沿着她剧本里的路线旅行，他坚信她会爱上自己。",
+  "keys": "Dias perfeitos",
+  "scenes": [
+    {
+      "place": "scene-666-横穿巴西的公路",
+      "role": "绑架旅程",
+      "grade": "出版方",
+      "source": "apple-perfect-days",
+      "locator": "road trip across Brazil"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

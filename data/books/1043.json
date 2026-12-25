@@ -1,0 +1,32 @@
+{
+  "id": 1043,
+  "title": "震度0",
+  "author": "横山秀夫",
+  "year": 2005,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "警察",
+    "失踪",
+    "地震"
+  ],
+  "intro": "神户大地震那天清晨，六百公里外的县警本部也乱了套，一位要员失踪了。高层各怀心事，都攥着线索不肯说。",
+  "keys": "N县警 不破 椎野",
+  "scenes": [
+    {
+      "place": "scene-1043-N县警本部",
+      "role": "高层角力之处",
+      "grade": "出版方",
+      "source": "zh-db-6510996",
+      "locator": "N县警本部"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

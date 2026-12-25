@@ -1,0 +1,32 @@
+{
+  "id": 672,
+  "title": "The She-Devil in the Mirror",
+  "author": "Horacio Castellanos Moya",
+  "year": 2000,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "萨尔瓦多",
+  "tags": [
+    "上流社会",
+    "独白",
+    "阴谋"
+  ],
+  "intro": "好友在自家客厅里当着女儿的面被枪杀，劳拉逢人便讲这件事。她越说越多，听的人也越来越怀疑她。",
+  "keys": "La diabla en el espejo San Salvador",
+  "scenes": [
+    {
+      "place": "Q792",
+      "role": "上流社会命案",
+      "grade": "出版方",
+      "source": "apple-the-she-devil-in-the-mirror",
+      "locator": "Salvadorean society is shocked"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 608,
+  "title": "途上",
+  "author": "谷崎润一郎",
+  "year": 1920,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "短篇",
+    "心理",
+    "经典"
+  ],
+  "intro": "年末傍晚，公司职员在街头被一位私家侦探叫住，两人边走边聊。话题落到他亡妻的几次生病，每一句都像在收网。",
+  "keys": "途上 谷崎潤一郎 Tanizaki",
+  "scenes": [
+    {
+      "place": "1850147",
+      "role": "金杉桥电车道",
+      "grade": "原著",
+      "source": "aozora-56849_60145",
+      "locator": "金杉橋の電車通り"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

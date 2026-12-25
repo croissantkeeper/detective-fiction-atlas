@@ -1,0 +1,33 @@
+{
+  "id": 920,
+  "title": "刑警罗宋",
+  "author": "空城",
+  "year": 2020,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "刑警",
+    "社会派",
+    "短篇"
+  ],
+  "intro": "老刑警罗宋不靠灵光一现，只是一步步把话问明白。四个案子里，留守儿童和空巢老人的处境比凶手更让人难忘。",
+  "keys": "空城",
+  "detective": "罗宋",
+  "scenes": [
+    {
+      "place": "scene-920-罗宋的辖区",
+      "role": "四桩本土案件",
+      "grade": "出版方",
+      "source": "zh-db-35025926",
+      "locator": "以刑警罗宋为主角的小说集"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

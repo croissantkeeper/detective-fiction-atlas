@@ -1,0 +1,32 @@
+{
+  "id": 494,
+  "title": "Murder in Chianti",
+  "author": "Camilla Trinchieri",
+  "year": 2020,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "意大利",
+  "tags": [
+    "前警察",
+    "乡村",
+    "美食"
+  ],
+  "intro": "丧妻的纽约前警探搬到妻子的故乡，只想在基安蒂的葡萄园间安静疗伤。一声枪响和一条小狗，把他领到一具尸体旁。",
+  "keys": "Nico Doyle Tuscany 托斯卡纳",
+  "scenes": [
+    {
+      "place": "scene-494-格拉维尼亚",
+      "role": "基安蒂山区小镇",
+      "grade": "出版方",
+      "source": "soho-murder-in-chianti",
+      "locator": "hometown of Gravigna"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

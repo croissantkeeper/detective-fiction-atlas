@@ -1,0 +1,32 @@
+{
+  "id": 627,
+  "title": "A Killer in King's Cove",
+  "author": "Iona Whishaw",
+  "year": 2016,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "战后",
+    "村庄",
+    "女侦探"
+  ],
+  "intro": "1946年，做过情报工作的莱恩搬到不列颠哥伦比亚的小村，只想安静写作。她家水渠里却漂来尸体，口袋里写着她的名字。",
+  "keys": "Lane Winslow British Columbia",
+  "scenes": [
+    {
+      "place": "scene-627-国王湾",
+      "role": "内陆小村",
+      "grade": "出版方",
+      "source": "apple-a-killer-in-king-s-cove",
+      "locator": "the interior of British Columbia"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

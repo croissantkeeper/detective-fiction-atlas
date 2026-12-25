@@ -1,0 +1,33 @@
+{
+  "id": 938,
+  "title": "太阳黑子",
+  "author": "须一瓜",
+  "year": 2010,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "旧案",
+    "赎罪",
+    "警察"
+  ],
+  "intro": "三个男人住在偏僻处，合力抚养一个弃婴，从不与人深交。其中一人还是协警，而他的上司已经起了疑心。",
+  "keys": "須一瓜 烈日灼心",
+  "detective": "伊谷春",
+  "scenes": [
+    {
+      "place": "scene-938-城郊小屋",
+      "role": "三人抚养弃婴处",
+      "grade": "出版方",
+      "source": "zh-db-4799445",
+      "locator": "常与两人汇合于城郊小屋"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

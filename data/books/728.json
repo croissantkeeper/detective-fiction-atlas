@@ -1,0 +1,32 @@
+{
+  "id": 728,
+  "title": "Punishment of a Hunter",
+  "author": "Yulia Yakovleva",
+  "year": 2017,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "警探",
+    "名画",
+    "极权"
+  ],
+  "intro": "三十年代的列宁格勒，死者被摆成奇怪的姿势，身边放着不相称的物件。警探扎伊采夫看出了门道，自己却也被盯上。",
+  "keys": "Вдруг охотник выбегает Zaitsev Leningrad",
+  "scenes": [
+    {
+      "place": "498817",
+      "role": "三十年代的列宁格勒",
+      "grade": "出版方",
+      "source": "apple-punishment-of-a-hunter",
+      "locator": "Leningrad"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

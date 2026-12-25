@@ -1,0 +1,33 @@
+{
+  "id": 532,
+  "title": "顺水推舟",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1948,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "遗产",
+    "家族",
+    "战后"
+  ],
+  "intro": "富翁新婚不久死于伦敦空袭，全部家产落到年轻的遗孀手里。有人来找波洛，说她的前夫其实还活着。",
+  "keys": "Taken at the Flood",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "空袭发生地",
+      "grade": "出版方",
+      "source": "christie-taken-at-the-flood",
+      "locator": "in the London blitz"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

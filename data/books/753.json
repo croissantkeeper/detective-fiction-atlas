@@ -1,0 +1,32 @@
+{
+  "id": 753,
+  "title": "The Saturday Morning Murder",
+  "author": "Batya Gur",
+  "year": 1988,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "以色列",
+  "tags": [
+    "警探",
+    "心理分析",
+    "学会"
+  ],
+  "intro": "周六清晨，耶路撒冷精神分析学会的元老死在扶手椅里，当天她正要演讲。奥哈永探长得学会怎样让分析师们开口。",
+  "keys": "Michael Ohayon Jerusalem רצח בשבת בבוקר",
+  "scenes": [
+    {
+      "place": "scene-753-精神分析学会",
+      "role": "命案现场",
+      "grade": "出版方",
+      "source": "apple-the-saturday-morning-murder",
+      "locator": "the Psychoanalytic Society"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

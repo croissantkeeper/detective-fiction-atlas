@@ -1,0 +1,33 @@
+{
+  "id": 905,
+  "title": "罪之断章",
+  "author": "时晨",
+  "year": 2011,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "本格",
+    "推理",
+    "连环案"
+  ],
+  "intro": "侦探肖晨面对一桩看似完整的案子，却只摸到其中一段。每个人都以为看清了全貌，凶手也因此藏得更深。",
+  "keys": "奎因",
+  "detective": "肖晨",
+  "scenes": [
+    {
+      "place": "scene-905-案发现场",
+      "role": "断章般的案件",
+      "grade": "出版方",
+      "source": "zh-db-6390871",
+      "locator": "那只是\"断章\"而已"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

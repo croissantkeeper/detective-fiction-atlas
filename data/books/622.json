@@ -1,0 +1,32 @@
+{
+  "id": 622,
+  "title": "Cold Mourning",
+  "author": "Brenda Chapman",
+  "year": 2014,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "女侦探",
+    "原住民",
+    "失踪"
+  ],
+  "intro": "圣诞前一周，渥太华的富商不见了，盼他死的人不止一个。原住民女警斯通柴尔德刚从北方调来，搭档还是个刺头。",
+  "keys": "Kala Stonechild Ottawa 渥太华",
+  "scenes": [
+    {
+      "place": "6094817",
+      "role": "专案组所在城市",
+      "grade": "出版方",
+      "source": "apple-cold-mourning",
+      "locator": "specialized Ottawa crime unit"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

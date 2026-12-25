@@ -1,0 +1,32 @@
+{
+  "id": 686,
+  "title": "阿克拉黑色故事集",
+  "author": "Nana-Ama Danquah 编",
+  "year": 2020,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "加纳",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "加纳首都阿克拉热闹又拥挤，人人都有想瞒住的事。这本合集按街区展开，写欲望、谎言和随之而来的代价。",
+  "keys": "Accra Noir Akashic",
+  "scenes": [
+    {
+      "place": "2306104",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-accra-noir",
+      "locator": "Accra joins Lagos"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

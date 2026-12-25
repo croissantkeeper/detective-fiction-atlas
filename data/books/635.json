@@ -1,0 +1,32 @@
+{
+  "id": 635,
+  "title": "Elena Knows",
+  "author": "Claudia Piñeiro",
+  "year": 2007,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "母女",
+    "疾病",
+    "心理"
+  ],
+  "intro": "女儿吊死在教堂钟楼，警方说是自杀，患帕金森病的埃莱娜不信。她算着药效的时间，独自穿过整座城市去找一个人帮忙。",
+  "keys": "Elena sabe",
+  "scenes": [
+    {
+      "place": "3435910",
+      "role": "埃莱娜横穿的郊区",
+      "grade": "出版方",
+      "source": "apple-elena-knows",
+      "locator": "across the suburbs of the city"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

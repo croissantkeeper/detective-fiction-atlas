@@ -1,0 +1,33 @@
+{
+  "id": 1035,
+  "title": "如厌魅附体之物",
+  "author": "三津田信三",
+  "year": 2006,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "民俗",
+    "村庄",
+    "怪谈"
+  ],
+  "intro": "山村里两大家族世代不和，都说对方有东西附身。作家刀城言耶来收集怪谈，少女们一个个撞邪，巫女也开始死去。",
+  "keys": "神神栉村 厌魅",
+  "detective": "刀城言耶",
+  "scenes": [
+    {
+      "place": "scene-1035-神神栉村",
+      "role": "两大家族所在",
+      "grade": "出版方",
+      "source": "zh-db-36713235",
+      "locator": "神神栉村"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

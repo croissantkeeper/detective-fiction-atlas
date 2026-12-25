@@ -1,0 +1,39 @@
+{
+  "id": 792,
+  "title": "天吾手记",
+  "author": "双雪涛",
+  "year": 2016,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "警察",
+    "失踪",
+    "幻想"
+  ],
+  "intro": "北方小城的刑警李天吾一直在找失踪的同桌安歌，搭档又在大雪天遇袭。线索莫名指向台北，他带着疑问去了那座陌生的城市。",
+  "keys": "双雪涛 沈阳 东北",
+  "scenes": [
+    {
+      "place": "scene-792-北方小城",
+      "role": "重案现场",
+      "grade": "出版方",
+      "source": "zh-tianwu",
+      "locator": "奔波在北方小城的重案现场"
+    },
+    {
+      "place": "1668341",
+      "role": "寻人之地",
+      "grade": "出版方",
+      "source": "zh-tianwu",
+      "locator": "似乎都指向台北这座万里之外的城市"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

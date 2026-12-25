@@ -1,0 +1,32 @@
+{
+  "id": 499,
+  "title": "Collusion",
+  "author": "Stuart Neville",
+  "year": 2010,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "北爱尔兰",
+    "杀手",
+    "警探"
+  ],
+  "intro": "一名杀手在贝尔法斯特逐个清除旧案的知情人。伦农警探追查时发现，前女友和女儿也在名单上。",
+  "keys": "Jack Lennon Belfast",
+  "scenes": [
+    {
+      "place": "2655984",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-collusion",
+      "locator": "A merciless assassin stalks Belfast"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

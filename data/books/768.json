@@ -1,0 +1,32 @@
+{
+  "id": 768,
+  "title": "风之影",
+  "author": "Carlos Ruiz Zafón",
+  "year": 2001,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "西班牙",
+  "tags": [
+    "书",
+    "历史",
+    "成长"
+  ],
+  "intro": "战后的巴塞罗那，少年在遗忘书之墓里挑中一本小说。有人正四处搜寻并烧毁这位作者的书，而他手上这本可能是最后一册。",
+  "keys": "卡洛斯·鲁依斯·萨丰 La sombra del viento Barcelona",
+  "scenes": [
+    {
+      "place": "3128760",
+      "role": "遗忘书之墓",
+      "grade": "出版方",
+      "source": "apple-the-shadow-of-the-wind",
+      "locator": "Barcelona"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

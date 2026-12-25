@@ -1,0 +1,32 @@
+{
+  "id": 738,
+  "title": "Baksheesh",
+  "author": "Esmahan Aykol",
+  "year": 2003,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "土耳其",
+  "tags": [
+    "书店",
+    "女侦探",
+    "幽默"
+  ],
+  "intro": "德国女子在伊斯坦布尔开着一家侦探小说书店，房租涨得离谱。她看中一处便宜公寓，刚和占屋的人吵完，那人就死了。",
+  "keys": "Kati Hirschel Kitapçı Dükkânı Istanbul",
+  "scenes": [
+    {
+      "place": "745044",
+      "role": "侦探书店所在城市",
+      "grade": "出版方",
+      "source": "apple-baksheesh",
+      "locator": "Istanbul's only mystery book store"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

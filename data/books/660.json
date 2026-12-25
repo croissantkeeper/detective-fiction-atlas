@@ -1,0 +1,32 @@
+{
+  "id": 660,
+  "title": "The Night",
+  "author": "Rodrigo Blanco Calderón",
+  "year": 2016,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "委内瑞拉",
+  "tags": [
+    "停电",
+    "连环案",
+    "作家"
+  ],
+  "intro": "能源危机让加拉加斯一次次陷入黑暗，接连有女性遇害。精神科医生和作家朋友谈论这些案子，各自的说法却对不上。",
+  "keys": "Caracas Venezuela",
+  "scenes": [
+    {
+      "place": "3646738",
+      "role": "停电的城市",
+      "grade": "出版方",
+      "source": "apple-the-night",
+      "locator": "blackouts envelop Caracas"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

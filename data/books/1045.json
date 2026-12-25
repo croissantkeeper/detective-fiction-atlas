@@ -1,0 +1,33 @@
+{
+  "id": 1045,
+  "title": "濡湿面颊的雨",
+  "author": "桐野夏生",
+  "year": 1993,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "私家侦探",
+    "女侦探",
+    "都市"
+  ],
+  "intro": "好友带着一亿日元不见了，黑道和她的男友都找上门来。美露没有退路，只好跟着这个男人在东京四处找人。",
+  "keys": "耀子 成濑 乱步奖",
+  "detective": "村野美露",
+  "scenes": [
+    {
+      "place": "scene-1045-美露的住处",
+      "role": "黑道上门之处",
+      "grade": "出版方",
+      "source": "zh-db-1523817",
+      "locator": "闖進我家"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

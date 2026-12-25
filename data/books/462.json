@@ -1,0 +1,32 @@
+{
+  "id": 462,
+  "title": "Queen of Bones",
+  "author": "Teresa Dovalpage",
+  "year": 2019,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "古巴",
+  "tags": [
+    "旧友",
+    "旧爱",
+    "旧事"
+  ],
+  "intro": "胡安乘木筏离开古巴二十年后，带着美国妻子重返哈瓦那。他想见老友，也想打听两位旧日恋人的下落，命案却先来了。",
+  "keys": "Cuba Havana",
+  "scenes": [
+    {
+      "place": "3553478",
+      "role": "重返的故乡",
+      "grade": "出版方",
+      "source": "soho-queen-of-bones",
+      "locator": "returns to Havana for the first time"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 470,
+  "title": "The Red Scare Murders",
+  "author": "Con Lehane",
+  "year": 2025,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "硬汉",
+    "冤案",
+    "冷战"
+  ],
+  "intro": "1950年，被列入黑名单的漫画师改行在纽约当侦探。第一单生意是替死囚翻案，离行刑只剩两周。",
+  "keys": "Mick Mulligan New York Hell's Kitchen",
+  "scenes": [
+    {
+      "place": "5128581",
+      "role": "地狱厨房的事务所",
+      "grade": "出版方",
+      "source": "soho-the-red-scare-murders",
+      "locator": "New York's sweaty Hell's Kitchen"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

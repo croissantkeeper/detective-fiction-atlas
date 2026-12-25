@@ -1,0 +1,32 @@
+{
+  "id": 784,
+  "title": "遗忘通论",
+  "author": "José Eduardo Agualusa",
+  "year": 2012,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "安哥拉",
+  "tags": [
+    "战争",
+    "幽居",
+    "谜团"
+  ],
+  "intro": "安哥拉独立前夕，卢多把自己砌进罗安达的公寓里，一住三十年，靠鸽子和菜苗活命。失踪者和钻石的去向，最终都绕到她门前。",
+  "keys": "若泽·爱德华多·阿瓜卢萨 Teoria Geral do Esquecimento Luanda",
+  "scenes": [
+    {
+      "place": "2240449",
+      "role": "砌死的公寓",
+      "grade": "出版方",
+      "source": "apple-a-general-theory-of-oblivion",
+      "locator": "her Luandan apartment"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

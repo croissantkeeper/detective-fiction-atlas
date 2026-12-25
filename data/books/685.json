@@ -1,0 +1,32 @@
+{
+  "id": 685,
+  "title": "亚的斯亚贝巴黑色故事集",
+  "author": "Maaza Mengiste 编",
+  "year": 2020,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "埃塞俄比亚",
+  "tags": [
+    "短篇",
+    "都市",
+    "历史"
+  ],
+  "intro": "埃塞俄比亚革命留下的失踪者和告密者，还活在亚的斯亚贝巴的街巷里。十四篇故事，多半与内疚和复仇有关。",
+  "keys": "Addis Ababa Noir Akashic",
+  "scenes": [
+    {
+      "place": "344979",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-addis-ababa-noir",
+      "locator": "Addis Ababa Noir"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

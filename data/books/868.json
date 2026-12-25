@@ -1,0 +1,32 @@
+{
+  "id": 868,
+  "title": "荒村公寓",
+  "author": "蔡骏",
+  "year": 2004,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "惊悚",
+    "古物",
+    "都市"
+  ],
+  "intro": "四名大学生执意去荒村探险，回来后接连出事。写下荒村故事的作家，也收到了自称聂小倩的女子来信。",
+  "keys": "蔡骏 蔡駿 聂小倩",
+  "scenes": [
+    {
+      "place": "scene-868-荒村",
+      "role": "四人探险之地",
+      "grade": "出版方",
+      "source": "zh-db-1019431",
+      "locator": "执意去荒村探险"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 613,
+  "title": "Bury Your Dead",
+  "author": "Louise Penny",
+  "year": 2010,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "冬季",
+    "历史",
+    "警探"
+  ],
+  "intro": "冬季狂欢节期间，加马什到魁北克城养伤，却在一座老图书馆撞上命案。死者一生都在寻找城市创建者的遗骨。",
+  "keys": "Quebec City 路易丝·彭妮 魁北克",
+  "detective": "加马什探长",
+  "scenes": [
+    {
+      "place": "scene-613-魁北克文史学会",
+      "role": "图书馆命案现场",
+      "grade": "出版方",
+      "source": "apple-bury-your-dead",
+      "locator": "the Literary and Historical Society"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

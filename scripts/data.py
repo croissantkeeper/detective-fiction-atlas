@@ -2,7 +2,7 @@
 """数据校验与导出，仅用标准库。
 
   python scripts/data.py check   校验 data/
-  python scripts/data.py build   校验，并生成 src/books.json 与 exports/
+  python scripts/data.py build   校验，并生成 src/books.json、src/topics.json 与 exports/
 
 data/ 是唯一数据源；生成的文件不要手改，也不提交。
 """
@@ -18,7 +18,7 @@ CONTINENTS = {'亚洲', '欧洲', '非洲', '北美洲', '南美洲', '大洋洲
 REGIONS = CONTINENTS | {'日本', '中国', '世界'}
 GRADES = {'原著', '出版方', '目录', '二手'}
 MAPPED = {'原著', '出版方'}  # 默认上图的来源等级
-YEARS = (1840, 2025)  # 与 src/main.jsx 的年代滑块一致
+YEARS = (1820, 2025)  # 与 src/main.jsx 的年代滑块一致
 TYPES = {'id': int, 'title': str, 'author': str, 'year': int, 'region': str, 'continent': str,
          'country': str, 'tags': list, 'intro': str, 'keys': str, 'scenes': list, 'meta': dict}
 OPTIONAL = {'detective', 'editions'}
@@ -77,12 +77,48 @@ def load():
     for k, s in sources.items():
         if not str(s.get('url', '')).startswith('https://'):
             errors.append(f'sources.json：{k} 需要 https 链接')
+    topics, ids = [], {b.get('id') for b in books}
+    for path in sorted(DATA.glob('topics/*.json')):
+        t = read(path)
+        if t:
+            topics.append(t)
+            errors += [f'topics/{path.name}：{e}' for e in check_topic(t, path.stem, ids)]
     authors = {b.get('author') for b in books}
     errors += [f'aliases.json：没有作家“{a}”' for a in aliases.get('authors', {}) if a not in authors]
     if errors:
         print('\n'.join('✗ ' + e for e in errors), file=sys.stderr)
         sys.exit(f'共 {len(errors)} 处问题，未生成任何文件')
-    return sorted(books, key=lambda b: b['id']), places, sources
+    return sorted(books, key=lambda b: b['id']), places, sources, sorted(topics, key=lambda t: t['order'])
+
+
+def check_topic(t, stem, ids):
+    kinds = {'id': str, 'title': str, 'lead': str, 'year': int, 'region': str, 'cover': str, 'order': int,
+             'text': list, 'scenes': list, 'books': list}
+    bad = [f'{k} 缺失或类型不对' for k, v in kinds.items() if type(t.get(k)) is not v]
+    bad += [f'未知字段 {k}' for k in t if k not in kinds]
+    if bad:
+        return bad
+    if stem != t['id']:
+        bad.append(f'文件名应为 {t["id"]}.json')
+    if not YEARS[0] <= t['year'] <= YEARS[1] or t['region'] not in REGIONS | {'全球'}:
+        bad.append('year 或 region 不在允许范围内')
+    if not t['text'] or not t['scenes'] or not t['books']:
+        bad.append('text、scenes、books 都不能为空')
+    seen = set()
+    for x in t['books']:
+        if x.get('id') not in ids:
+            bad.append(f'没有编号为 {x.get("id")} 的作品')
+        if x.get('id') in seen:
+            bad.append(f'作品 {x.get("id")} 重复')
+        seen.add(x.get('id'))
+        if not 10 <= len(x.get('note', '')) <= 60:
+            bad.append(f'作品 {x.get("id")} 的梗概应为 10–60 字')
+    if f' {t["cover"]}:{{sun:' not in (ROOT / 'src/scenes.js').read_text(encoding='utf-8'):
+        bad.append(f'src/scenes.js 里没有插画 {t["cover"]}')
+    for s in t['scenes']:
+        if not all(s.get(k) for k in ('title', 'text', 'source')) or not str(s.get('url', '')).startswith('https://'):
+            bad.append(f'风貌“{s.get("title")}”需要标题、正文、资料名和 https 链接')
+    return bad
 
 
 def check_book(b, stem, places, sources, aliases):
@@ -133,7 +169,7 @@ def write_csv(path, head, rows):
         w.writerows(rows)
 
 
-def build(books, places, sources):
+def build(books, places, sources, topics):
     OUT.mkdir(exist_ok=True)
     web, points, evidence = [], [], []
     for b in books:
@@ -154,6 +190,7 @@ def build(books, places, sources):
         web.append({k: v for k, v in b.items() if k not in ('scenes', 'editions', 'meta')} | {'scenes': scenes})
     mapped = {f['properties']['id'] for f in points}
     write_json(ROOT / 'src/books.json', web, separators=(',', ':'))
+    write_json(ROOT / 'src/topics.json', topics, separators=(',', ':'))
     write_json(OUT / '七洲地图.geojson', {'type': 'FeatureCollection', 'features': points})
     write_csv(OUT / '全部书目.csv', ['编号', '作品', '作家', '参考年', '大洲', '国家或地区', '批次', '场景', '进入主图', '简介'],
               [[b['id'], b['title'], b['author'], b['year'], b['continent'], b['country'], b['meta']['batch'],

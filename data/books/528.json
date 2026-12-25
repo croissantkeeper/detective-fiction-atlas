@@ -1,0 +1,33 @@
+{
+  "id": 528,
+  "title": "魔手",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1942,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "村庄",
+    "匿名信",
+    "经典"
+  ],
+  "intro": "兄妹俩到乡下养伤，很快收到一封恶毒的匿名信。全村人都收到过，等到有人因此丧命，信的背后才显出别的用意。",
+  "keys": "The Moving Finger",
+  "detective": "马普尔小姐",
+  "scenes": [
+    {
+      "place": "scene-528-匿名信流传的村庄",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "christie-the-moving-finger",
+      "locator": "wreaks havoc on an English village"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

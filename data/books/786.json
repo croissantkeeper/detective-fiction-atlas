@@ -1,0 +1,32 @@
+{
+  "id": 786,
+  "title": "Hidden Moon",
+  "author": "James Church",
+  "year": 2007,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "朝鲜",
+  "tags": [
+    "警探",
+    "劫案",
+    "政治"
+  ],
+  "intro": "平壤发生了史上第一桩银行劫案，上司催O警官快查。可他很快察觉，有人盼他破案，也有人盼他永远别破。",
+  "keys": "Inspector O Pyongyang 平壤",
+  "scenes": [
+    {
+      "place": "1871859",
+      "role": "银行劫案",
+      "grade": "出版方",
+      "source": "apple-hidden-moon",
+      "locator": "the first ever in Pyongyang"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

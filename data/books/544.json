@@ -1,0 +1,33 @@
+{
+  "id": 544,
+  "title": "孤身骑车人",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1903,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "跟踪",
+    "短篇"
+  ],
+  "intro": "家庭教师每周骑车去车站，总有个蓄须男子远远跟着，从不靠近。福尔摩斯让华生先去查看，自己随后赶到。",
+  "keys": "The Adventure of the Solitary Cyclist 归来记",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2649660",
+      "role": "雇主家附近的城镇",
+      "grade": "原著",
+      "source": "v2_R",
+      "locator": "near Farnham, on the borders of Surrey"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

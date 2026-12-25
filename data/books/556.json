@@ -1,0 +1,33 @@
+{
+  "id": 556,
+  "title": "雷神桥之谜",
+  "author": "阿瑟·柯南·道尔",
+  "year": 1922,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "福尔摩斯",
+    "庄园",
+    "短篇"
+  ],
+  "intro": "金矿大亨的妻子死在桥头，头部中弹，手里攥着女教师的字条。手枪在女教师的衣柜里找到，福尔摩斯却觉得一切太过凑巧。",
+  "keys": "The Problem of Thor Bridge 新探案",
+  "detective": "夏洛克·福尔摩斯",
+  "scenes": [
+    {
+      "place": "2633858",
+      "role": "巡回法庭所在地",
+      "grade": "原著",
+      "source": "pg-69700",
+      "locator": "referred to the Assizes at Winchester"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

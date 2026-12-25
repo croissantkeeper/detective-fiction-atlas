@@ -1,0 +1,32 @@
+{
+  "id": 773,
+  "title": "Bone Mountain",
+  "author": "Eliot Pattison",
+  "year": 2002,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国西藏",
+  "tags": [
+    "僧侣",
+    "荒野",
+    "流亡"
+  ],
+  "intro": "流亡西藏的前调查员单，护送一件圣物回到山谷，带路的僧人却在途中遇害。追兵和石油公司，都在找同一块石头。",
+  "keys": "Shan Tao Yun Tibet",
+  "scenes": [
+    {
+      "place": "Q179842",
+      "role": "护送圣物之路",
+      "grade": "出版方",
+      "source": "apple-bone-mountain",
+      "locator": "heart of Tibet"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

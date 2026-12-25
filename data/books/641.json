@@ -1,0 +1,32 @@
+{
+  "id": 641,
+  "title": "布宜诺斯艾利斯黑色故事集",
+  "author": "Ernesto Mallo 编",
+  "year": 2017,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "豪宅和棚户区之间，有时只隔一条街。阿根廷作家们沿着布宜诺斯艾利斯的街区，写下情欲、政治与仇恨引出的案子。",
+  "keys": "Buenos Aires Noir Akashic",
+  "scenes": [
+    {
+      "place": "3435910",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-buenos-aires-noir",
+      "locator": "Buenos Aires"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

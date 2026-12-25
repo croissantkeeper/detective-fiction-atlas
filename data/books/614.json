@@ -1,0 +1,33 @@
+{
+  "id": 614,
+  "title": "The Beautiful Mystery",
+  "author": "Louise Penny",
+  "year": 2012,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "修道院",
+    "音乐",
+    "封闭空间"
+  ],
+  "intro": "魁北克荒野深处的修道院从不接待外人，修士们却因圣歌录音闻名世界。唱诗班指挥遇害后，院门才第一次为警探打开。",
+  "keys": "Gamache Quebec 路易丝·彭妮",
+  "detective": "加马什探长",
+  "scenes": [
+    {
+      "place": "scene-614-狼间圣吉尔伯特修道院",
+      "role": "荒野修道院",
+      "grade": "出版方",
+      "source": "apple-the-beautiful-mystery",
+      "locator": "monastery of Saint-Gilbert-Entre-les-Loups"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

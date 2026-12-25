@@ -1,0 +1,32 @@
+{
+  "id": 754,
+  "title": "特拉维夫黑色故事集",
+  "author": "Etgar Keret & Assaf Gavron 编",
+  "year": 2014,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "以色列",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "特拉维夫有海滩、夜店和彻夜的灯光，也有孤独的人和说不出口的事。以色列作家们各写一个街区，冷幽默里见血。",
+  "keys": "Tel Aviv Noir Akashic",
+  "scenes": [
+    {
+      "place": "293397",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-tel-aviv-noir",
+      "locator": "For Tel Aviv Noir"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

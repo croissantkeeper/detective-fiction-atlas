@@ -1,0 +1,32 @@
+{
+  "id": 665,
+  "title": "圣保罗黑色故事集",
+  "author": "Tony Bellotto 编",
+  "year": 2018,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "圣保罗曾被叫作细雨之城，如今高楼与贫困的外围彼此相望。巴西作家们从各个街区写起，讲人怎样滑进罪案。",
+  "keys": "São Paulo Noir Akashic",
+  "scenes": [
+    {
+      "place": "3448439",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-sao-paulo-noir",
+      "locator": "set in São Paulo, Brazil"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

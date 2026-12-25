@@ -1,0 +1,33 @@
+{
+  "id": 709,
+  "title": "The Winter Queen",
+  "author": "Boris Akunin",
+  "year": 1998,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "历史",
+    "沙俄",
+    "密谋"
+  ],
+  "intro": "1876年5月，莫斯科的公园里，富家大学生当众开枪自尽。新入职的凡多林觉得蹊跷，从一份遗嘱查到一个庞大组织。",
+  "keys": "Азазель 鲍里斯·阿库宁 Erast Fandorin 莫斯科",
+  "detective": "凡多林",
+  "scenes": [
+    {
+      "place": "524901",
+      "role": "亚历山大花园",
+      "grade": "出版方",
+      "source": "apple-the-winter-queen",
+      "locator": "Moscow, May 1876"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

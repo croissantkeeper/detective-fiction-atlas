@@ -1,0 +1,32 @@
+{
+  "id": 646,
+  "title": "利图马在安第斯山",
+  "author": "Mario Vargas Llosa",
+  "year": 1993,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "秘鲁",
+  "tags": [
+    "山区",
+    "失踪",
+    "战争"
+  ],
+  "intro": "安第斯山的筑路营地里，三个男人先后失踪。利图马班长怀疑游击队，酒馆老板娘却总提起山里的神灵。",
+  "keys": "巴尔加斯·略萨 Lituma en los Andes",
+  "scenes": [
+    {
+      "place": "scene-646-安第斯山营地",
+      "role": "筑路营地",
+      "grade": "出版方",
+      "source": "apple-death-in-the-andes",
+      "locator": "Three men disappear in the Peruvian Andes"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 813,
+  "title": "Memorias de un vigilante",
+  "author": "Fray Mocho",
+  "year": 1897,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "警察",
+    "骗术",
+    "纪实风"
+  ],
+  "intro": "一名从乡下来的巡警，讲述自己在布宜诺斯艾利斯街头认识的小偷和骗子。他把各行当的手法与黑话，记得清清楚楚。",
+  "keys": "José S. Álvarez 布宜诺斯艾利斯",
+  "scenes": [
+    {
+      "place": "3435910",
+      "role": "巡警值勤的城市",
+      "grade": "原著",
+      "source": "pg-19543",
+      "locator": "Buenos Aires"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

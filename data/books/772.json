@@ -1,0 +1,32 @@
+{
+  "id": 772,
+  "title": "The Fox Wife",
+  "author": "Yangsze Choo",
+  "year": 2024,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "历史",
+    "狐仙",
+    "双线"
+  ],
+  "intro": "清朝末年，一名妓女冻死在门口，城里传说是狐狸作祟。会听谎话的老侦探去查她的身份，一只狐狸也在找杀子仇人。",
+  "keys": "朱洋熹 Manchuria 满洲 东北",
+  "scenes": [
+    {
+      "place": "Q81126",
+      "role": "清末满洲",
+      "grade": "出版方",
+      "source": "apple-the-fox-wife",
+      "locator": "Manchuria"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

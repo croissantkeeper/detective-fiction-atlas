@@ -1,0 +1,32 @@
+{
+  "id": 490,
+  "title": "The Pericles Commission",
+  "author": "Gary Corby",
+  "year": 2010,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "希腊",
+  "tags": [
+    "古希腊",
+    "历史",
+    "政治"
+  ],
+  "intro": "公元前461年，一具尸体从天而降，落在尼科脚边。死者是民主的奠基人，伯里克利当场雇这个年轻人去查刺客。",
+  "keys": "Nicolaos Pericles Athens 雅典",
+  "scenes": [
+    {
+      "place": "264371",
+      "role": "案发城市",
+      "grade": "出版方",
+      "source": "soho-the-pericles-commission",
+      "locator": "Athens, 461 BC"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

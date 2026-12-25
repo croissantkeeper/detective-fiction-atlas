@@ -1,0 +1,33 @@
+{
+  "id": 909,
+  "title": "悲悼",
+  "author": "陆秋槎",
+  "year": 2023,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "民国",
+    "女侦探",
+    "失踪"
+  ],
+  "intro": "一九三四年，女侦探刘雅弦受富家小姐委托，去找一名失踪的女学生。大亨的手下出面阻拦，她自己也因命案入狱。",
+  "keys": "陸秋槎 冷硬派",
+  "detective": "刘雅弦",
+  "scenes": [
+    {
+      "place": "scene-909-省城",
+      "role": "寻找失踪女学生",
+      "grade": "出版方",
+      "source": "zh-db-36545724",
+      "locator": "一九三四年，省城"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 637,
+  "title": "隧道",
+  "author": "Ernesto Sabato",
+  "year": 1948,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "心理",
+    "自白",
+    "经典"
+  ],
+  "intro": "画家卡斯特尔在牢里自述，他为何杀死了唯一懂他画的女人。从画展上的一瞥开始，他一步步把爱情推理成了罪证。",
+  "keys": "El túnel 埃内斯托·萨瓦托",
+  "scenes": [
+    {
+      "place": "scene-637-画家的牢房",
+      "role": "讲述者所在处",
+      "grade": "出版方",
+      "source": "apple-the-tunnel",
+      "locator": "recounts from his prison cell"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

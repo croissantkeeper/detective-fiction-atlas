@@ -1,0 +1,33 @@
+{
+  "id": 533,
+  "title": "第三个女郎",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1966,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "公寓",
+    "失踪",
+    "都市"
+  ],
+  "intro": "一个姑娘闯进来打断波洛的早餐，说自己可能杀了人，随即又跑掉了。她与两名女子合租伦敦的公寓，而命案还没人听说过。",
+  "keys": "Third Girl",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "三人合租的公寓",
+      "grade": "出版方",
+      "source": "christie-third-girl",
+      "locator": "share a London flat"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

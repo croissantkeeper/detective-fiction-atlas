@@ -1,0 +1,32 @@
+{
+  "id": 733,
+  "title": "A Cold Red Sunrise",
+  "author": "Stuart M. Kaminsky",
+  "year": 1988,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "俄罗斯",
+  "tags": [
+    "警探",
+    "冷战",
+    "冬季"
+  ],
+  "intro": "去西伯利亚小镇查案的官员，自己反被冰锥刺死。罗斯特尼科夫奉命前往，上级却只许他查一桩，不许过问另一桩。",
+  "keys": "Porfiry Rostnikov Siberia",
+  "scenes": [
+    {
+      "place": "scene-733-西伯利亚小镇",
+      "role": "官员遇刺处",
+      "grade": "出版方",
+      "source": "apple-a-cold-red-sunrise",
+      "locator": "deep into Siberia"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

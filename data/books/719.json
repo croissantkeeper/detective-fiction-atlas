@@ -1,0 +1,32 @@
+{
+  "id": 719,
+  "title": "The Pointing Man",
+  "author": "Marjorie Douie",
+  "year": 1917,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "缅甸",
+  "tags": [
+    "殖民地",
+    "失踪",
+    "古典"
+  ],
+  "intro": "缅甸的一座港口城市里，基督徒男孩在雨夜失踪，几位英国人都说没见过他。警官哈特利查下去，发现人人都在隐瞒什么。",
+  "keys": "Burma Mangadone 缅甸",
+  "scenes": [
+    {
+      "place": "scene-719-曼加多内",
+      "role": "港口城市",
+      "grade": "原著",
+      "source": "pg-14049",
+      "locator": "native quarter of Mangadone"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

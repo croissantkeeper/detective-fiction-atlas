@@ -1,0 +1,33 @@
+{
+  "id": 587,
+  "title": "法国粉末之谜",
+  "author": "埃勒里·奎因",
+  "year": 1930,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "百货店",
+    "本格",
+    "经典"
+  ],
+  "intro": "第五大道百货公司的橱窗里正在演示新式家具，墙内折叠床一放下来，滚出老板夫人的尸体。奎因父子随即封锁了整栋楼。",
+  "keys": "The French Powder Mystery 法兰西白粉之谜",
+  "detective": "埃勒里·奎因",
+  "scenes": [
+    {
+      "place": "5128581",
+      "role": "第五大道的百货公司",
+      "grade": "原著",
+      "source": "pg-78823",
+      "locator": "facing Fifth Avenue"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

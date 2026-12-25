@@ -1,0 +1,32 @@
+{
+  "id": 678,
+  "title": "圣胡安黑色故事集",
+  "author": "Mayra Santos-Febres 编",
+  "year": 2016,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "波多黎各（美）",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "旅游宣传册里没有的圣胡安。经济衰退之下，作家们写老城、海滩酒店和住宅区里，人们为钱和爱铤而走险。",
+  "keys": "San Juan Noir Akashic Puerto Rico",
+  "scenes": [
+    {
+      "place": "4568127",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-san-juan-noir",
+      "locator": "one of San Juan's best-known authors"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

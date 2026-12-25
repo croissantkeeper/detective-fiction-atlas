@@ -1,0 +1,32 @@
+{
+  "id": 742,
+  "title": "德黑兰黑色故事集",
+  "author": "Salar Abdoh 编",
+  "year": 2014,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "伊朗",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "德黑兰的富人住在山坡上，南城的人在低处讨生活。伊朗作家们写宗教警察、毒贩和告密者，日常里处处是险。",
+  "keys": "Tehran Noir Akashic",
+  "scenes": [
+    {
+      "place": "112931",
+      "role": "各篇所在街区",
+      "grade": "出版方",
+      "source": "apple-tehran-noir",
+      "locator": "Tehran Noir"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

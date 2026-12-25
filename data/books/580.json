@@ -1,0 +1,33 @@
+{
+  "id": 580,
+  "title": "高尔夫球场命案",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1923,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "别墅",
+    "旧案",
+    "经典"
+  ],
+  "intro": "波洛收到法国富翁的求救信，赶到海边别墅时，对方已死在未完工的球场沙坑里。现场让他想起多年前的另一桩案子。",
+  "keys": "The Murder on the Links",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-580-梅兰维尔",
+      "role": "热纳维耶芙别墅",
+      "grade": "原著",
+      "source": "pg-58866",
+      "locator": "Merlinville-sur-Mer"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

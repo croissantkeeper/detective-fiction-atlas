@@ -1,0 +1,33 @@
+{
+  "id": 828,
+  "title": "老残游记",
+  "author": "刘鹗",
+  "year": 1903,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "晚清",
+    "游历",
+    "冤案"
+  ],
+  "intro": "摇串铃的江湖郎中老残一路行医，见识了自命清廉却滥用酷刑的官员。一桩毒杀冤案，让他也做了一回侦探。",
+  "keys": "刘鹗 劉鶚 老殘遊記 洪都百炼生 山东",
+  "detective": "老残",
+  "scenes": [
+    {
+      "place": "scene-828-老残行医途中",
+      "role": "沿途见闻与冤案",
+      "grade": "出版方",
+      "source": "zh-db-1119590",
+      "locator": "老残游记"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

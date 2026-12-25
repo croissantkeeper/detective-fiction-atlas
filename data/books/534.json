@@ -1,0 +1,33 @@
+{
+  "id": 534,
+  "title": "空幻之屋",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1946,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "庄园",
+    "婚姻",
+    "经典"
+  ],
+  "intro": "波洛应邀到乡间别墅午餐，看见泳池边有人倒在血泊里，还以为是故意演给他看。直到那人说出一个名字，断了气。",
+  "keys": "The Hollow 空谷幽魂",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "scene-534-空幻之屋（安格卡特尔家）",
+      "role": "泳池边",
+      "grade": "出版方",
+      "source": "christie-the-hollow",
+      "locator": "a mock murder beside the swimming pool"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

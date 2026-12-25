@@ -1,0 +1,32 @@
+{
+  "id": 633,
+  "title": "谜一样的眼睛",
+  "author": "Eduardo Sacheri",
+  "year": 2005,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "旧案",
+    "法院",
+    "历史"
+  ],
+  "intro": "退休的法院职员想写一部小说，写的是1968年布宜诺斯艾利斯的新娘命案。落笔之后他才明白，这案子从没真正结束。",
+  "keys": "El secreto de sus ojos 爱德华多·萨切里",
+  "scenes": [
+    {
+      "place": "3435910",
+      "role": "案发城市与法院",
+      "grade": "出版方",
+      "source": "apple-the-secret-in-their-eyes",
+      "locator": "a young bride in Buenos Aires"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

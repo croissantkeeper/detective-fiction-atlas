@@ -1,0 +1,33 @@
+{
+  "id": 937,
+  "title": "默读",
+  "author": "Priest",
+  "year": 2018,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "犯罪心理",
+    "刑警",
+    "搭档"
+  ],
+  "intro": "刑警骆闻舟和富家子费渡互相看不惯，却总在案子里碰头。他们追问凶手为何动手，也绕不开自己童年的阴影。",
+  "keys": "priest 默讀",
+  "detective": "骆闻舟、费渡",
+  "scenes": [
+    {
+      "place": "scene-937-刑侦队",
+      "role": "追索犯罪动机处",
+      "grade": "出版方",
+      "source": "zh-db-27608412",
+      "locator": "我们不断追溯与求索犯罪者的动机"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

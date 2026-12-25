@@ -1,0 +1,33 @@
+{
+  "id": 997,
+  "title": "隐蔽搜查",
+  "author": "今野敏",
+  "year": 2005,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "警察",
+    "社会派",
+    "职场"
+  ],
+  "intro": "龙崎是警察厅的精英官僚，凡事只认原则。连环命案牵出警界的丑闻，偏偏这时，他发现儿子也犯了法。",
+  "keys": "竜崎 警察厅 伊丹",
+  "detective": "龙崎伸也",
+  "scenes": [
+    {
+      "place": "scene-997-警察厅",
+      "role": "龙崎任职的机关",
+      "grade": "出版方",
+      "source": "apple-828435754",
+      "locator": "警察庁長官官房"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

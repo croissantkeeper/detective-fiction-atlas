@@ -1,0 +1,32 @@
+{
+  "id": 465,
+  "title": "Dying Gasp",
+  "author": "Leighton Gage",
+  "year": 2010,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "失踪",
+    "警探",
+    "雨林"
+  ],
+  "intro": "一位政界要人的孙女离家失踪，席尔瓦的小队一路追到亚马孙河畔的马瑙斯。那里有人拿年轻女孩做着可怕的生意。",
+  "keys": "Mario Silva Brazil Manaus Amazon",
+  "scenes": [
+    {
+      "place": "3663517",
+      "role": "亚马孙河畔的追查地",
+      "grade": "出版方",
+      "source": "soho-dying-gasp",
+      "locator": "find her in Manaus"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

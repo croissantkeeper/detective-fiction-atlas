@@ -1,0 +1,33 @@
+{
+  "id": 565,
+  "title": "813",
+  "author": "莫里斯·勒布朗",
+  "year": 1910,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "法国",
+  "tags": [
+    "怪盗",
+    "阴谋",
+    "经典"
+  ],
+  "intro": "钻石大王在巴黎皇宫酒店遇害，现场留着亚森·罗宾的名片。罗宾否认杀人，决定亲自抓凶手，线索只有一个数字。",
+  "keys": "813 之谜",
+  "detective": "亚森·罗宾",
+  "scenes": [
+    {
+      "place": "2988507",
+      "role": "皇宫酒店",
+      "grade": "原著",
+      "source": "pg-34758",
+      "locator": "the fourth floor of the Palace Hotel"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

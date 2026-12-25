@@ -1,0 +1,32 @@
+{
+  "id": 661,
+  "title": "The Silence of the Rain",
+  "author": "Luiz Alfredo Garcia-Roza",
+  "year": 1996,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "警探",
+    "都市",
+    "保险"
+  ],
+  "intro": "里约市中心的停车楼里，一名高管死在车中，看上去是抢劫。爱读书的埃斯皮诺萨探长却觉得，现场少了点什么。",
+  "keys": "Espinosa Rio de Janeiro O silêncio da chuva",
+  "scenes": [
+    {
+      "place": "3451190",
+      "role": "停车楼命案",
+      "grade": "出版方",
+      "source": "apple-the-silence-of-the-rain",
+      "locator": "center of Rio de Janeiro"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

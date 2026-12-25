@@ -1,0 +1,33 @@
+{
+  "id": 1104,
+  "title": "夜行",
+  "author": "横沟正史",
+  "year": 1948,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "本格",
+    "家族",
+    "连环案"
+  ],
+  "intro": "古神家的小姐接连收到怪信，说有人近期要来找她。预告应验之后，宅子里接连出现没有头的尸体。",
+  "keys": "八千代 古神家 无头",
+  "detective": "金田一耕助",
+  "scenes": [
+    {
+      "place": "scene-1104-古神家",
+      "role": "收到怪信之处",
+      "grade": "出版方",
+      "source": "zh-db-20428298",
+      "locator": "古神家族"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

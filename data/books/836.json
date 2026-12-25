@@ -1,0 +1,40 @@
+{
+  "id": 836,
+  "title": "黑曜馆事件",
+  "author": "时晨",
+  "year": 2015,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "密室",
+    "豪宅",
+    "数学家"
+  ],
+  "intro": "上海富商的豪宅宴会上，五位名流离奇身亡，主人当场疯癫。二十年后，他的儿子把数学家陈爝等人请回这座黑色宅子。",
+  "keys": "时晨 陳爝 韩晋",
+  "detective": "陈爝",
+  "scenes": [
+    {
+      "place": "1796236",
+      "role": "富商宴客旧案",
+      "grade": "出版方",
+      "source": "zh-db-36062708",
+      "locator": "上海富商古永辉"
+    },
+    {
+      "place": "scene-836-黑曜馆",
+      "role": "相隔二十年的案发处",
+      "grade": "出版方",
+      "source": "zh-db-36062708",
+      "locator": "豪宅内举行宴会"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

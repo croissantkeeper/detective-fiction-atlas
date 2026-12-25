@@ -1,0 +1,32 @@
+{
+  "id": 706,
+  "title": "动物园城市",
+  "author": "Lauren Beukes",
+  "year": 2010,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "南非",
+  "tags": [
+    "奇幻",
+    "寻人",
+    "都市"
+  ],
+  "intro": "在这个约翰内斯堡，犯过罪的人都会被一只动物跟着。背着树懒的津齐替人找东西，这回要找的是一个失踪的少女歌手。",
+  "keys": "Johannesburg 劳伦·布克斯",
+  "scenes": [
+    {
+      "place": "scene-706-动物园城",
+      "role": "罪人聚居的街区",
+      "grade": "出版方",
+      "source": "apple-zoo-city",
+      "locator": "out of Zoo City"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 936,
+  "title": "破云",
+  "author": "淮上",
+  "year": 2019,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "缉毒",
+    "刑警",
+    "身份"
+  ],
+  "intro": "缉毒行动总指挥江停在爆炸后昏迷三年，外界都当他死了。他醒来后隐去身份，与刑警严峫一起追查当年的真相。",
+  "keys": "淮上 破雲",
+  "detective": "江停、严峫",
+  "scenes": [
+    {
+      "place": "scene-936-恭州市",
+      "role": "缉毒行动爆炸处",
+      "grade": "出版方",
+      "source": "zh-db-34467283",
+      "locator": "恭州市的缉毒行动"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

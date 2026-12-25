@@ -1,0 +1,32 @@
+{
+  "id": 804,
+  "title": "Water Touching Stone",
+  "author": "Eliot Pattison",
+  "year": 2001,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国西藏",
+  "tags": [
+    "僧侣",
+    "边疆",
+    "连环案"
+  ],
+  "intro": "受人敬重的女教师遇害，她照顾的孤儿也一个个死去。隐居西藏的单离开山中，往北走进荒漠，去保护剩下的孩子。",
+  "keys": "Shan Tao Yun Xinjiang 新疆",
+  "scenes": [
+    {
+      "place": "scene-804-西藏的隐修地",
+      "role": "单的出发地",
+      "grade": "出版方",
+      "source": "apple-water-touching-stone",
+      "locator": "a remote Tibetan sanctuary"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

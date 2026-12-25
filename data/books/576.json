@@ -1,0 +1,32 @@
+{
+  "id": 576,
+  "title": "中殿谋杀案",
+  "author": "J.S.弗莱彻",
+  "year": 1919,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "记者",
+    "身份",
+    "法庭"
+  ],
+  "intro": "报社编辑深夜回家，在伦敦中殿巷口遇见刚发现的尸体。死者身上只有一张纸条，写着一位年轻律师的名字。",
+  "keys": "The Middle Temple Murder J. S. Fletcher",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "中殿巷",
+      "grade": "原著",
+      "source": "pg-10373",
+      "locator": "drew near to Middle Temple Lane"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

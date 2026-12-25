@@ -1,0 +1,32 @@
+{
+  "id": 631,
+  "title": "The Woman from Outside",
+  "author": "Hulbert Footner",
+  "year": 1921,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "荒野",
+    "骑警",
+    "古典"
+  ],
+  "intro": "西北荒原的贸易站来了一位年轻女子，要去上游寻找隐居的丈夫。皇家骑警斯通奉命护送，越往河上走，越觉得那人不对劲。",
+  "keys": "Swan River Royal North West Mounted Police 骑警",
+  "scenes": [
+    {
+      "place": "scene-631-恩特普赖斯堡",
+      "role": "西北贸易站",
+      "grade": "原著",
+      "source": "pg-25875",
+      "locator": "Fort Enterprise, Spirit River, Athabasca"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

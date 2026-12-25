@@ -1,0 +1,32 @@
+{
+  "id": 776,
+  "title": "La Mort nomade",
+  "author": "Ian Manook",
+  "year": 2016,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "蒙古",
+  "tags": [
+    "草原",
+    "跨国",
+    "警探"
+  ],
+  "intro": "辞职的叶鲁德尔格把蒙古包扎进戈壁，只想清静。两位骑马的女子先后来求助，把他拖进矿业公司与杀手的争斗。",
+  "keys": "Yeruldelgger Gobi 戈壁",
+  "scenes": [
+    {
+      "place": "Q42070",
+      "role": "退隐的营地",
+      "grade": "出版方",
+      "source": "apple-la-mort-nomade",
+      "locator": "désert de Gobi"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

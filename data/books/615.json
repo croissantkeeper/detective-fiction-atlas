@@ -1,0 +1,32 @@
+{
+  "id": 615,
+  "title": "Except the Dying",
+  "author": "Maureen Jennings",
+  "year": 1997,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "历史",
+    "刑警",
+    "都市"
+  ],
+  "intro": "1895年多伦多的寒冬，一名年轻女子冻死在小巷里，衣物全被剥走。代理警探默多克从她做女佣的人家查起。",
+  "keys": "默多克探案 Murdoch Mysteries Toronto",
+  "scenes": [
+    {
+      "place": "6167865",
+      "role": "案发城市",
+      "grade": "出版方",
+      "source": "apple-except-the-dying",
+      "locator": "cold Toronto winter of 1895"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

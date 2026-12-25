@@ -1,0 +1,32 @@
+{
+  "id": 506,
+  "title": "死亡终局",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1944,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "埃及",
+  "tags": [
+    "古埃及",
+    "家族",
+    "历史"
+  ],
+  "intro": "公元前两千年的埃及，祭司带回年轻的侍妾，一家人从此不得安宁。她死在悬崖下之后，女儿开始怀疑凶手就在家中。",
+  "keys": "Death Comes as the End Egypt",
+  "scenes": [
+    {
+      "place": "scene-506-古埃及",
+      "role": "祭司之家",
+      "grade": "出版方",
+      "source": "christie-death-comes-as-the-end",
+      "locator": "It is Egypt, 2000 BC"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

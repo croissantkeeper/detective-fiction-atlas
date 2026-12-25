@@ -1,0 +1,32 @@
+{
+  "id": 481,
+  "title": "Death of a Nationalist",
+  "author": "Rebecca Pawel",
+  "year": 2003,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "西班牙",
+  "tags": [
+    "内战",
+    "军警",
+    "历史"
+  ],
+  "intro": "1939年内战刚结束，马德里街头死了一名国民警卫队员。特哈达中士认定凶手就在眼前，很快发现自己判断得太急。",
+  "keys": "Tejada Madrid Spain",
+  "scenes": [
+    {
+      "place": "3117735",
+      "role": "主要舞台",
+      "grade": "出版方",
+      "source": "soho-death-of-a-nationalist",
+      "locator": "Madrid 1939"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

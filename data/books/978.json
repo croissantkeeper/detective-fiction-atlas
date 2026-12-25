@@ -1,0 +1,33 @@
+{
+  "id": 978,
+  "title": "络新妇之理",
+  "author": "京极夏彦",
+  "year": 1996,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "怪谈",
+    "连环案",
+    "校园"
+  ],
+  "intro": "女校里流传着咒杀的传说，城里有人专刺女人的双眼，豪门的继承人也接连死去。每条线都像蛛丝，通向同一个中心。",
+  "keys": "中禅寺秋彦 蜘蛛 女校",
+  "detective": "京极堂",
+  "scenes": [
+    {
+      "place": "scene-978-蜘蛛网公馆",
+      "role": "家族命案之地",
+      "grade": "出版方",
+      "source": "zh-db-4038672",
+      "locator": "蜘蛛网公馆"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

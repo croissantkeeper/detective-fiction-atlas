@@ -1,0 +1,32 @@
+{
+  "id": 445,
+  "title": "Lady Joker",
+  "author": "高村薰",
+  "year": 1997,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "社会派",
+    "绑架",
+    "群像"
+  ],
+  "intro": "五个失意的男人每周日在东京赛马场碰面，除了对生活的不满，他们几乎没有共同点。一个针对大企业的计划，就从闲谈里长了出来。",
+  "keys": "レディ・ジョーカー 高村薫",
+  "scenes": [
+    {
+      "place": "1850147",
+      "role": "赛马场上的聚会",
+      "grade": "出版方",
+      "source": "soho-lady-joker-volume-1",
+      "locator": "Tokyo, 1995. Five men meet at the racetrack"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

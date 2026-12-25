@@ -1,0 +1,33 @@
+{
+  "id": 958,
+  "title": "圣女的救赎",
+  "author": "东野圭吾",
+  "year": 2008,
+  "region": "日本",
+  "continent": "亚洲",
+  "country": "日本",
+  "tags": [
+    "本格",
+    "不可能犯罪",
+    "夫妻"
+  ],
+  "intro": "丈夫中毒身亡，妻子有动机，却看不出她能怎么动手。物理学家汤川学算来算去，觉得这道题只有“虚数解”。",
+  "keys": "神探伽利略 绫音 虚数解",
+  "detective": "汤川学",
+  "scenes": [
+    {
+      "place": "scene-958-真柴家",
+      "role": "夫妻的家",
+      "grade": "出版方",
+      "source": "zh-db-25866561",
+      "locator": "丈夫义孝"
+    }
+  ],
+  "meta": {
+    "batch": "第六批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

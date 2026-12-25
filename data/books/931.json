@@ -1,0 +1,33 @@
+{
+  "id": 931,
+  "title": "第十一根手指",
+  "author": "秦明",
+  "year": 2014,
+  "region": "中国",
+  "continent": "亚洲",
+  "country": "中国",
+  "tags": [
+    "法医",
+    "连环案",
+    "嫌疑人"
+  ],
+  "intro": "出租屋女尸身上留下的痕迹，竟属于法医秦明自己。他一边洗清嫌疑，一边追查那根不该出现的第十一根手指。",
+  "keys": "法医秦明",
+  "detective": "秦明",
+  "scenes": [
+    {
+      "place": "scene-931-出租屋",
+      "role": "女尸发现处",
+      "grade": "出版方",
+      "source": "zh-db-35015583",
+      "locator": "在出租屋里被发现的一具女尸"
+    }
+  ],
+  "meta": {
+    "batch": "第五批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 743,
+  "title": "Baghdad Central",
+  "author": "Elliott Colla",
+  "year": 2014,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "伊拉克",
+  "tags": [
+    "警探",
+    "战争",
+    "占领"
+  ],
+  "intro": "2003年9月的巴格达，军警系统已被解散，前警探哈法吉反倒被占领当局雇去重建警察。他还要找一位失踪的年轻女子。",
+  "keys": "Muhsin al-Khafaji Baghdad",
+  "scenes": [
+    {
+      "place": "98182",
+      "role": "绿区内外",
+      "grade": "出版方",
+      "source": "apple-baghdad-central",
+      "locator": "set in Baghdad"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

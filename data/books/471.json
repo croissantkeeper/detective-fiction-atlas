@@ -1,0 +1,32 @@
+{
+  "id": 471,
+  "title": "Clark and Division",
+  "author": "Naomi Hirahara",
+  "year": 2021,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "姐妹",
+    "移民",
+    "二战"
+  ],
+  "intro": "1944年，亚纪一家刚离开日裔拘留营来到芝加哥，就得知先到的姐姐死在地铁轨道上。她不信那是自杀，独自去找答案。",
+  "keys": "平原直美 Chicago Japanese American",
+  "scenes": [
+    {
+      "place": "4887398",
+      "role": "一家人迁入的城市",
+      "grade": "出版方",
+      "source": "soho-clark-and-division",
+      "locator": "Chicago, 1944"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

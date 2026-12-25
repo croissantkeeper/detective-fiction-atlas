@@ -1,0 +1,39 @@
+{
+  "id": 559,
+  "title": "白衣女人",
+  "author": "威尔基·柯林斯",
+  "year": 1860,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "阴谋",
+    "身份",
+    "经典"
+  ],
+  "intro": "画师夜里走回伦敦，路上被一个全身白衣的女子拦住问路。到了新雇主家，他发现那家的小姐与她长得惊人地相像。",
+  "keys": "The Woman in White",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "汉普斯特德的归途",
+      "grade": "原著",
+      "source": "pg-583",
+      "locator": "my mother's cottage at Hampstead"
+    },
+    {
+      "place": "scene-559-利默里奇庄园",
+      "role": "坎伯兰的雇主家",
+      "grade": "原著",
+      "source": "pg-583",
+      "locator": "Limmeridge House, Cumberland"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

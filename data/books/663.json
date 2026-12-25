@@ -1,0 +1,32 @@
+{
+  "id": 663,
+  "title": "Crimes of August",
+  "author": "Rubem Fonseca",
+  "year": 1990,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "历史",
+    "政治",
+    "警探"
+  ],
+  "intro": "1954年8月，巴西政局动荡，总统的卫队卷入刺杀。正直的马托斯警官在查一桩企业家命案，线索也指向总统府。",
+  "keys": "Agosto Getúlio Vargas 鲁本·丰塞卡",
+  "scenes": [
+    {
+      "place": "3451190",
+      "role": "当时的首都",
+      "grade": "出版方",
+      "source": "apple-crimes-of-august",
+      "locator": "Rio de Janeiro"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

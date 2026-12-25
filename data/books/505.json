@@ -1,0 +1,40 @@
+{
+  "id": 505,
+  "title": "死亡约会",
+  "author": "阿加莎·克里斯蒂",
+  "year": 1938,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "约旦",
+  "tags": [
+    "家族",
+    "旅行",
+    "经典"
+  ],
+  "intro": "佩特拉的红色山崖间，专横的老太太端坐着死去，手腕上只有一个针孔。波洛想起在耶路撒冷听见的一句话，限时一天破案。",
+  "keys": "Appointment with Death Petra",
+  "detective": "波洛",
+  "scenes": [
+    {
+      "place": "Q5788",
+      "role": "案发营地",
+      "grade": "出版方",
+      "source": "christie-appointment-with-death",
+      "locator": "towering red cliffs of Petra"
+    },
+    {
+      "place": "281184",
+      "role": "波洛听见谈话之处",
+      "grade": "出版方",
+      "source": "christie-appointment-with-death",
+      "locator": "overheard back in Jerusalem"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

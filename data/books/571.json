@@ -1,0 +1,33 @@
+{
+  "id": 571,
+  "title": "红拇指印",
+  "author": "R.奥斯汀·弗里曼",
+  "year": 1907,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "英国",
+  "tags": [
+    "科学侦查",
+    "指纹",
+    "法庭"
+  ],
+  "intro": "保险箱里的钻石不见了，留下一枚清晰的血指印，正好属于侄子。人人都信指纹不会骗人，桑代克医生偏要问一句。",
+  "keys": "The Red Thumb Mark",
+  "detective": "桑代克医生",
+  "scenes": [
+    {
+      "place": "2643743",
+      "role": "国王道的事务所",
+      "grade": "原著",
+      "source": "pg-11128",
+      "locator": "the upper end of King's Bench Walk"
+    }
+  ],
+  "meta": {
+    "batch": "第三批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 687,
+  "title": "马拉喀什黑色故事集",
+  "author": "Yassin Adnan 编",
+  "year": 2018,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "摩洛哥",
+  "tags": [
+    "短篇",
+    "都市",
+    "黑色小说"
+  ],
+  "intro": "马拉喀什以欢乐之城自居，古城门后却藏着旧日的冤屈。摩洛哥作家们写老城里的贫穷、骗术和暴力，也写幽默。",
+  "keys": "Marrakech Noir Akashic",
+  "scenes": [
+    {
+      "place": "2542997",
+      "role": "古城门内外",
+      "grade": "出版方",
+      "source": "apple-marrakech-noir",
+      "locator": "the city's ancient gates"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

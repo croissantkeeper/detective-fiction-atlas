@@ -1,0 +1,32 @@
+{
+  "id": 625,
+  "title": "别名格蕾丝",
+  "author": "Margaret Atwood",
+  "year": 1996,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "历史",
+    "女囚",
+    "心理"
+  ],
+  "intro": "1843年，十六岁的女仆格蕾丝因谋杀雇主被判终身监禁，她说自己什么都不记得。年轻医生一次次来听她讲往事，想分辨真假。",
+  "keys": "玛格丽特·阿特伍德 双面葛蕾斯 Alias Grace",
+  "scenes": [
+    {
+      "place": "scene-625-雇主的宅子",
+      "role": "1843年的命案现场",
+      "grade": "出版方",
+      "source": "apple-alias-grace",
+      "locator": "the vicious murders of her employer"
+    }
+  ],
+  "meta": {
+    "batch": "第四批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}
