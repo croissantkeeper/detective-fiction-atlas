@@ -21,7 +21,8 @@
       "role": "贝克街所在城市",
       "grade": "原著",
       "source": "Gutenberg",
-      "locator": "221B, Baker Street · L412"
+      "locator": "221B, Baker Street · L412",
+      "spot": "baker-street"
     }
   ],
   "meta": {

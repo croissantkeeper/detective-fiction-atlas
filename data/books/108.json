@@ -19,7 +19,8 @@
       "role": "黑衣修士桥",
       "grade": "二手",
       "source": "v2_P55",
-      "locator": "ロンドン・ テムズ川"
+      "locator": "ロンドン・ テムズ川",
+      "spot": "blackfriars-bridge"
     }
   ],
   "meta": {

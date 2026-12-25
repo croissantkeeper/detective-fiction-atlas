@@ -13,6 +13,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+ENGLISH = {}  # load() 读入的英文版文字，build() 合成 src/english.json
 DATA, OUT = ROOT / 'data', ROOT / 'exports'
 CONTINENTS = {'亚洲', '欧洲', '非洲', '北美洲', '南美洲', '大洋洲', '南极洲'}
 REGIONS = CONTINENTS | {'日本', '中国', '世界'}
@@ -26,6 +27,38 @@ OPTIONAL = {'detective', 'editions', 'en'}  # en 是通行英文书名
 
 def latin(s):
     return isinstance(s, str) and s == s.strip() != '' and not any('\u3000' <= c <= '\u9fff' for c in s)
+
+
+def check_english(e, books, places, names, topics):
+    """英文版要和中文数据一一对应：缺译、多余、混入中文都算错。"""
+    bad = []
+
+    def match(kind, need, have):
+        bad.extend(f'english/{kind}.json 缺 {x}' for x in sorted(need - set(have), key=str))
+        bad.extend(f'english/{kind}.json 多出 {x}' for x in sorted(set(have) - need, key=str))
+        bad.extend(f'english/{kind}.json 的 {k} 应为英文' for k, v in have.items() if isinstance(v, str) and not latin(v))
+
+    foreign = lambda xs: {x for x in xs if x and not latin(x)}
+    match('tags', foreign(t for b in books for t in b['tags']), e['tags'])
+    match('roles', foreign(s['role'] for b in books for s in b['scenes']), e['roles'])
+    match('kinds', {p['kind'] for p in places.values()}, e['kinds'])
+    match('countries', foreign(b['country'] for b in books), e['countries'])
+    match('books', {str(b['id']) for b in books}, e['books'])
+    match('topics', {t['id'] for t in topics}, e['topics'])
+    for b in books:
+        x = e['books'].get(str(b['id']), {})
+        if not latin(x.get('intro')):
+            bad.append(f'english/books.json 的 {b["id"]} 缺英文简介')
+        if ('title' in x) == bool(latin(b['title']) or b.get('en')) or not latin(x.get('title', 'x')):
+            bad.append(f'english/books.json 的 {b["id"]}：没有通行英译名（en）的才写暂译 title，且应为英文')
+        if not latin(b['author']) and not latin(names.get(b['author'])):
+            bad.append(f'names.json 缺作家 {b["author"]} 的西文名')
+    bad += [f'places.json 的 {p["name"]} 缺 en' for p in places.values() if not latin(p['name']) and not latin(p.get('en'))]
+    for t in topics:
+        x = e['topics'].get(t['id'])
+        if x and (len(x['text']) != len(t['text']) or len(x['scenes']) != len(t['scenes']) or {str(b['id']) for b in t['books']} != set(x['notes'])):
+            bad.append(f'english/topics.json 的 {t["id"]} 与专题条目对不上')
+    return bad
 
 
 def unique(pairs):
@@ -47,12 +80,12 @@ def load():
             errors.append(f'{path.relative_to(ROOT).as_posix()}：{e}')
             return {}
 
-    places, sources, aliases, names = (read(DATA / f'{n}.json') for n in ('places', 'sources', 'aliases', 'names'))
+    places, sources, aliases, names, spots = (read(DATA / f'{n}.json') for n in ('places', 'sources', 'aliases', 'names', 'spots'))
     for path in sorted(DATA.glob('books/*.json')):
         b = read(path)
         if b:
             books.append(b)
-            errors += [f'{path.name}：{e}' for e in check_book(b, path.stem, places, sources, aliases)]
+            errors += [f'{path.name}：{e}' for e in check_book(b, path.stem, places, sources, aliases, spots)]
     for field in ('id', 'title'):
         seen = set()
         for b in books:
@@ -95,6 +128,10 @@ def load():
     if errors:
         print('\n'.join('✗ ' + e for e in errors), file=sys.stderr)
         sys.exit(f'共 {len(errors)} 处问题，未生成任何文件')
+    english = {n: read(DATA / f'english/{n}.json') for n in ('books', 'roles', 'tags', 'kinds', 'countries', 'topics')}
+    if not errors:
+        errors += check_english(english, books, places, names, topics)
+    ENGLISH.update(english, places={p['name']: p['en'] for p in places.values() if p.get('en')})
     return sorted(books, key=lambda b: b['id']), places, sources, sorted(topics, key=lambda t: t['order'])
 
 
@@ -130,7 +167,7 @@ def check_topic(t, stem, ids):
     return bad
 
 
-def check_book(b, stem, places, sources, aliases):
+def check_book(b, stem, places, sources, aliases, spots):
     bad = [f'{k} 缺失或类型不对' for k, t in TYPES.items() if type(b.get(k)) is not t]
     bad += [f'未知字段 {k}' for k in b if k not in TYPES and k not in OPTIONAL]
     if bad:
@@ -161,6 +198,8 @@ def check_book(b, stem, places, sources, aliases):
             bad.append(f'places.json 里没有 {s.get("place")}')
         if s.get('grade') not in GRADES:
             bad.append(f'来源等级 {s.get("grade")} 不在允许范围内')
+        if 'spot' in s and spots.get(s['spot'], {}).get('city') != s.get('place'):
+            bad.append(f'spots.json 里没有 {s["spot"]}，或不在这座城市')
         if not s.get('role'):
             bad.append('场景缺少 role')
     for s in b['scenes'] + b.get('editions', []):
@@ -188,7 +227,7 @@ def build(books, places, sources, topics):
         for s in b['scenes']:
             p, url = places[s['place']], sources[s['source']]['url']
             scenes.append({'place': p['name'], **({'en': p['en']} if p.get('en') else {}), 'kind': p['kind'], 'lng': p['lng'], 'lat': p['lat'],
-                           'role': s['role'], 'grade': s['grade'], 'url': url, 'geo': p['geo']})
+                           'role': s['role'], 'grade': s['grade'], 'url': url, 'geo': p['geo'], **({'spot': s['spot']} if 'spot' in s else {})})
             evidence.append([b['id'], b['title'], b['author'], b['year'], b['continent'], b['country'], p['name'], p['kind'],
                              s['role'], s['grade'], s['locator'], url, p['lng'], p['lat'], p['geo'], b['meta']['batch']])
             if p['lng'] is not None and s['grade'] in MAPPED and s['place'] not in seen:
@@ -202,6 +241,7 @@ def build(books, places, sources, topics):
     mapped = {f['properties']['id'] for f in points}
     write_json(ROOT / 'src/books.json', web, separators=(',', ':'))
     write_json(ROOT / 'src/topics.json', topics, separators=(',', ':'))
+    write_json(ROOT / 'src/english.json', ENGLISH, separators=(',', ':'))
     write_json(OUT / '七洲地图.geojson', {'type': 'FeatureCollection', 'features': points})
     write_csv(OUT / '全部书目.csv', ['编号', '作品', '英文书名', '作家', '参考年', '大洲', '国家或地区', '批次', '场景', '进入主图', '简介'],
               [[b['id'], b['title'], b.get('en', ''), b['author'], b['year'], b['continent'], b['country'], b['meta']['batch'],

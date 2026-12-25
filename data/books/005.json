@@ -1,6 +1,7 @@
 {
   "id": 5,
   "title": "砂器",
+  "en": "Inspector Imanishi Investigates",
   "author": "松本清张",
   "year": 1961,
   "region": "日本",
@@ -19,14 +20,16 @@
       "role": "蒲田站所在城市",
       "grade": "出版方",
       "source": "J5",
-      "locator": "東京・蒲田駅の操車場"
+      "locator": "東京・蒲田駅の操車場",
+      "spot": "kamata"
     },
     {
       "place": "1850147",
       "role": "蒲田站所在城市",
       "grade": "二手",
       "source": "5",
-      "locator": "大田区 蒲田駅"
+      "locator": "大田区 蒲田駅",
+      "spot": "kamata"
     }
   ],
   "meta": {

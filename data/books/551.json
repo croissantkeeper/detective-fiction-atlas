@@ -21,7 +21,8 @@
       "role": "阿尔德盖特站外",
       "grade": "原著",
       "source": "pg-2346",
-      "locator": "just outside Aldgate Station"
+      "locator": "just outside Aldgate Station",
+      "spot": "aldgate"
     }
   ],
   "meta": {

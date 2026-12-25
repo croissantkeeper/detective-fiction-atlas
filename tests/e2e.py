@@ -82,8 +82,79 @@ def check_english(t):
     assert t.locator('nav .en').count() == 5
 
 
+def choose_language(t, name='中文'):
+    # 第一次打开先选语言
+    t.locator('.language button', has_text=name).click()
+    t.locator('.language').wait_for(state='detached')
+
+
+def check_city(t):
+    # 从伦敦作品的卡片进街区图：圆点与“只写到城市”的作品加起来对得上，能选、能退
+    t.locator('.logo').click()
+    t.locator('.street').click()
+    pins = t.locator('.town .pin')
+    pins.first.wait_for()
+    assert 'openstreetmap.org/copyright' in t.locator('.osm').get_attribute('href')
+    rows = [b for b in BOOKS if any(s['place'] == '伦敦' and s['grade'] in ('原著', '出版方') for s in b['scenes'])]
+    vague = [b for b in rows if not any(s.get('spot') for s in b['scenes'] if s['place'] == '伦敦' and s['grade'] in ('原著', '出版方'))]
+    assert f'{len(rows)} 部' in t.locator('.credit button').last.inner_text()
+    rest = t.locator('.leave button').last
+    assert f'另有 {len(vague)} 部' in rest.inner_text()
+    marked = sum(int(x) for x in t.locator('.town .pin > span').all_inner_texts())
+    assert marked >= len(rows) - len(vague), marked
+    t.locator('.town .chosen > span').click()
+    assert t.locator('.town .chosen > span').inner_text() + ' 部' in t.locator('aside .meta').inner_text()
+    rest.click()
+    assert f'{len(vague)} 部' in t.locator('aside .meta').inner_text()
+    t.locator('.leave button').first.click()
+    assert t.locator('.town').count() == 0 and pins.count() == 0
+    t.locator('.logo').click()
+
+
+def check_translation(browser, base, width, height):
+    # 英文版：选 English 后全是英文，刷新仍是英文，可以换回中文
+    t = browser.new_context(viewport={'width': width, 'height': height}, reduced_motion='reduce').new_page()
+    t.set_default_timeout(8000)
+    t.goto(base)
+    t.locator('.language button', has_text='English').click()
+    t.locator('.welcome .primary', has_text='Start exploring').click()
+    t.locator('.welcome').wait_for(state='detached')
+    chinese = r'''() => {
+        const w = document.createTreeWalker(document.getElementById('root'), NodeFilter.SHOW_TEXT), out = []
+        while (w.nextNode()) if (/[\u3040-\u30ff\u4e00-\u9fff]/.test(w.currentNode.data) && !w.currentNode.parentElement.closest('.lang,[lang=zh-CN]')) out.push(w.currentNode.data)
+        return out.slice(0, 9)}'''
+
+    def clean(where):
+        left = t.evaluate(chinese)
+        assert not left, (where, left)
+
+    clean('首页')
+    t.locator('.search').click()
+    while t.locator('.more').count():
+        t.locator('.more').click()
+    assert t.locator('.result').count() == len(BOOKS)
+    clean('书库')
+    t.locator('.field').fill('Baker Street')
+    t.locator('.result').first.click()
+    t.locator('section h1').wait_for()
+    clean('档案')
+    t.keyboard.press('Escape')
+    t.keyboard.press('Escape')
+    t.locator('.credit button').last.click()
+    clean('地图说明')
+    t.keyboard.press('Escape')
+    assert t.evaluate('document.body.scrollWidth') <= width
+    t.reload()
+    t.locator('aside h1').wait_for()
+    assert t.title() == 'Detective Fiction Atlas' and t.locator('.language').count() == 0
+    t.locator('.lang').click()
+    t.locator('.logo', has_text='推理小说地图').wait_for()
+    t.context.close()
+
+
 def check_welcome(t):
     # 第一次打开弹出功能简介，关掉后刷新不再弹；说明里可以重新打开
+    choose_language(t)
     intro = t.locator('.welcome')
     intro.locator('.primary').click()
     intro.wait_for(state='detached')
@@ -183,6 +254,7 @@ def check_backup(t, base):
     key = next(iter(books))
     other = t.context.browser.new_context(viewport={'width': 1400, 'height': 900}, reduced_motion='reduce').new_page()
     other.goto(base)
+    choose_language(other)
     other.locator('.welcome .primary').click()
     other.locator('.welcome').wait_for(state='detached')
     open_tab(other, '我的书房')
@@ -199,6 +271,7 @@ def check_backup(t, base):
         n, d = divmod(n, 36)
         code = '0123456789abcdefghijklmnopqrstuvwxyz'[d] + code
     third.goto(f'{base}#shelf={code}~')
+    choose_language(third)
     third.locator('.toast .primary').click()
     assert third.locator('section .result').count() == 1
     assert json.loads(third.evaluate('localStorage.mystery')) == {key: {'want': True}}
@@ -283,6 +356,7 @@ def main():
             t.locator('aside h1').wait_for()
             check_welcome(t)
             check_labels(t)
+            check_city(t)
             check_continents(t)
             check_search(t)
             check_english(t)
@@ -293,6 +367,7 @@ def main():
                 t.locator('.logo').click()
                 check_backup(t, f'http://127.0.0.1:{server.server_port}/')
             check_eras(t)
+            check_translation(browser, f'http://127.0.0.1:{server.server_port}/', width, height)
             check_motion(t)
             assert t.evaluate('document.body.scrollWidth') <= width
             assert not errors, errors

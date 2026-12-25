@@ -1,6 +1,7 @@
 {
   "id": 3,
   "title": "新参者",
+  "en": "Newcomer",
   "author": "东野圭吾",
   "year": 2009,
   "region": "日本",
@@ -19,14 +20,16 @@
       "role": "日本桥，街区参照日文资料",
       "grade": "出版方",
       "source": "J3",
-      "locator": "日本橋の片隅"
+      "locator": "日本橋の片隅",
+      "spot": "nihonbashi"
     },
     {
       "place": "1850147",
       "role": "日本桥小传马町所在城市",
       "grade": "二手",
       "source": "3",
-      "locator": "日本橋小伝馬町"
+      "locator": "日本橋小伝馬町",
+      "spot": "kodenmacho"
     }
   ],
   "meta": {

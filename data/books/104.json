@@ -21,7 +21,8 @@
       "role": "伦敦桥以东",
       "grade": "原著",
       "source": "v2_D",
-      "locator": "east of London Bridge · L4890"
+      "locator": "east of London Bridge · L4890",
+      "spot": "london-bridge"
     }
   ],
   "meta": {

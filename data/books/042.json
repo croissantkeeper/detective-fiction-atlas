@@ -20,7 +20,8 @@
       "role": "蒙马特街区所在城市",
       "grade": "出版方",
       "source": "P42",
-      "locator": "streets of Montmartre"
+      "locator": "streets of Montmartre",
+      "spot": "montmartre"
     }
   ],
   "meta": {

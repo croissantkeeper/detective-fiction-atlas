@@ -19,7 +19,8 @@
       "role": "玛黑区",
       "grade": "出版方",
       "source": "soho-murder-in-the-marais",
-      "locator": "Parisian private investigator"
+      "locator": "Parisian private investigator",
+      "spot": "marais"
     }
   ],
   "meta": {

@@ -19,7 +19,8 @@
       "role": "外滩公园",
       "grade": "出版方",
       "source": "v2_Q57",
-      "locator": "Shanghai’s beautiful Bund Park"
+      "locator": "Shanghai’s beautiful Bund Park",
+      "spot": "bund-park"
     }
   ],
   "meta": {

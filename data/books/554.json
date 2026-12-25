@@ -21,7 +21,8 @@
       "role": "大英博物馆附近的出租屋",
       "grade": "原著",
       "source": "pg-2345",
-      "locator": "Great Orme Street"
+      "locator": "Great Orme Street",
+      "spot": "british-museum"
     }
   ],
   "meta": {

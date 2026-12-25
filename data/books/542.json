@@ -21,7 +21,8 @@
       "role": "公园路427号",
       "grade": "原著",
       "source": "v2_R",
-      "locator": "427, Park Lane"
+      "locator": "427, Park Lane",
+      "spot": "park-lane"
     }
   ],
   "meta": {

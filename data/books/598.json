@@ -1,6 +1,7 @@
 {
   "id": 598,
   "title": "怪人二十面相",
+  "en": "The Fiend with Twenty Faces",
   "author": "江户川乱步",
   "year": 1936,
   "region": "日本",
@@ -20,7 +21,8 @@
       "role": "麻布的宅邸",
       "grade": "原著",
       "source": "aozora-57228_58735",
-      "locator": "麻布の、とあるやしき町"
+      "locator": "麻布の、とあるやしき町",
+      "spot": "azabu"
     }
   ],
   "meta": {

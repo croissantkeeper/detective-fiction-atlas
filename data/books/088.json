@@ -21,7 +21,8 @@
       "role": "贝克街收信",
       "grade": "原著",
       "source": "v2_R",
-      "locator": "waiting for Holmes at Baker Street · L6282"
+      "locator": "waiting for Holmes at Baker Street · L6282",
+      "spot": "baker-street"
     },
     {
       "place": "scene-88-萨塞克斯",

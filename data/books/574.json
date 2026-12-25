@@ -20,7 +20,8 @@
       "role": "弓区格洛弗街11号",
       "grade": "原著",
       "source": "pg-28164",
-      "locator": "11 Glover Street, Bow"
+      "locator": "11 Glover Street, Bow",
+      "spot": "bow"
     }
   ],
   "meta": {

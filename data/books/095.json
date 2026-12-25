@@ -28,7 +28,8 @@
       "role": "帕丁顿站附近",
       "grade": "原著",
       "source": "v2_D",
-      "locator": "distance from Paddington Station · L7949"
+      "locator": "distance from Paddington Station · L7949",
+      "spot": "paddington"
     }
   ],
   "meta": {

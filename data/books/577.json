@@ -20,14 +20,16 @@
       "role": "圣凯瑟琳码头",
       "grade": "原著",
       "source": "pg-59854",
-      "locator": "His goal was St. Katherine's Docks"
+      "locator": "His goal was St. Katherine's Docks",
+      "spot": "st-katharine-docks"
     },
     {
       "place": "2988507",
       "role": "木桶上的地址",
       "grade": "原著",
       "source": "pg-59854",
-      "locator": "Grenelle, Paris"
+      "locator": "Grenelle, Paris",
+      "spot": "grenelle"
     }
   ],
   "meta": {

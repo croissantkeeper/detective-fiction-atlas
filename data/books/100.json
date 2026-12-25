@@ -21,7 +21,8 @@
       "role": "贝克街起点",
       "grade": "原著",
       "source": "v2_V",
-      "locator": "those rooms on Baker Street · L3308"
+      "locator": "those rooms on Baker Street · L3308",
+      "spot": "baker-street"
     },
     {
       "place": "scene-100-萨塞克斯",

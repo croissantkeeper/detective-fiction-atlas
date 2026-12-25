@@ -21,7 +21,8 @@
       "role": "桑特监狱",
       "grade": "原著",
       "source": "pg-6133",
-      "locator": "No one ever escaped from the Santé"
+      "locator": "No one ever escaped from the Santé",
+      "spot": "sante"
     }
   ],
   "meta": {

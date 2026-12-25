@@ -20,7 +20,8 @@
       "role": "西区餐厅",
       "grade": "出版方",
       "source": "christie-sparkling-cyanide",
-      "locator": "fatally poisoned in a West End restaurant"
+      "locator": "fatally poisoned in a West End restaurant",
+      "spot": "west-end"
     }
   ],
   "meta": {

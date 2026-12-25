@@ -21,7 +21,8 @@
       "role": "贝克街",
       "grade": "原著",
       "source": "v2_D",
-      "locator": "centre of Baker Street · L9819"
+      "locator": "centre of Baker Street · L9819",
+      "spot": "baker-street"
     }
   ],
   "meta": {

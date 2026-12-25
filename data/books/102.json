@@ -21,7 +21,8 @@
       "role": "贝克街",
       "grade": "原著",
       "source": "v2_D",
-      "locator": "lodgings at Baker Street · L2175"
+      "locator": "lodgings at Baker Street · L2175",
+      "spot": "baker-street"
     }
   ],
   "meta": {

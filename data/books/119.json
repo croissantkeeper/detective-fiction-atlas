@@ -21,7 +21,8 @@
       "role": "奥尔德斯门地铁站",
       "grade": "原著",
       "source": "v2_D",
-      "locator": "Underground as far as Aldersgate · L1728"
+      "locator": "Underground as far as Aldersgate · L1728",
+      "spot": "aldersgate"
     }
   ],
   "meta": {

@@ -20,7 +20,8 @@
       "role": "里士满的住处",
       "grade": "原著",
       "source": "pg-34732",
-      "locator": "Carrados living at Richmond"
+      "locator": "Carrados living at Richmond",
+      "spot": "richmond"
     }
   ],
   "meta": {

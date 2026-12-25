@@ -1,6 +1,7 @@
 {
   "id": 846,
   "title": "租界",
+  "en": "French Concession",
   "author": "小白",
   "year": 2011,
   "region": "中国",
@@ -19,7 +20,8 @@
       "role": "各方争斗的租界",
       "grade": "出版方",
       "source": "zh-db-6009259",
-      "locator": "一九三一年的上海租界"
+      "locator": "一九三一年的上海租界",
+      "spot": "settlement"
     },
     {
       "place": "1819729",

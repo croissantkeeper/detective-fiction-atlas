@@ -1,6 +1,7 @@
 {
   "id": 4,
   "title": "点与线",
+  "en": "Points and Lines",
   "author": "松本清张",
   "year": 1958,
   "region": "日本",
@@ -26,7 +27,8 @@
       "role": "铁路场景",
       "grade": "二手",
       "source": "4",
-      "locator": "東京駅 の13番線"
+      "locator": "東京駅 の13番線",
+      "spot": "tokyo-station"
     },
     {
       "place": "1863967",

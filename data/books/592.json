@@ -1,6 +1,7 @@
 {
   "id": 592,
   "title": "两分铜币",
+  "en": "The Two-Sen Copper Coin",
   "author": "江户川乱步",
   "year": 1923,
   "region": "日本",
@@ -19,7 +20,8 @@
       "role": "芝区的工厂窃案",
       "grade": "原著",
       "source": "aozora-56647_58167",
-      "locator": "芝区のさる大きな電気工場"
+      "locator": "芝区のさる大きな電気工場",
+      "spot": "shiba"
     }
   ],
   "meta": {

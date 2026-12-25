@@ -1,6 +1,7 @@
 {
   "id": 599,
   "title": "银座幽灵",
+  "en": "The Ginza Ghost",
   "author": "大阪圭吉",
   "year": 1936,
   "region": "日本",
@@ -19,7 +20,8 @@
       "role": "银座后街",
       "grade": "原著",
       "source": "aozora-1269_28162",
-      "locator": "銀座裏の明るい一団"
+      "locator": "銀座裏の明るい一団",
+      "spot": "ginza"
     }
   ],
   "meta": {
