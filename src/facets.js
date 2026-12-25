@@ -8,6 +8,8 @@ export const facets={
  主角:{女侦探:tag(/女侦探|女警|女主角/),名侦探:b=>!!b.detective,记者与作家:tag(/记者|作家|媒体/),法医与技术:tag(/法医|科学侦查|痕迹|解剖/),少年与少女:tag(/少年|少女|童年|青春/),搭档:tag(/搭档|夫妻/)},
  年代:{'1900 年前':b=>b.year<1900,'1900–1929':b=>b.year>=1900&&b.year<1930,'1930–1959':b=>b.year>=1930&&b.year<1960,'1960–1989':b=>b.year>=1960&&b.year<1990,'1990–2009':b=>b.year>=1990&&b.year<2010,'2010 年后':b=>b.year>=2010}
 }
+// 只给有通行说法的术语配英文，显示在筛选面板里。
+export const terms={本格解谜:'Honkaku',社会派:'Social School',警察办案:'Police Procedural',私家侦探与硬汉:'Hardboiled',日常之谜:'Everyday Mystery',间谍与谍战:'Spy Fiction',法庭:'Courtroom',暴风雪山庄:'Closed Circle',密室:'Locked Room',不在场证明:'Alibi',旧案重启:'Cold Case'}
 const groups=Object.keys(facets)
 // picked 形如 {风格:['社会派'],年代:['1960–1989']}
 export const passes=(b,picked,skip)=>groups.every(g=>g===skip||!picked[g]?.length||picked[g].some(n=>facets[g][n](b)))
