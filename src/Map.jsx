@@ -39,7 +39,9 @@ export default function Atlas({towns,onEnter,still,points,selected,onPick,focus,
  if(!night)return raise(o)
  // 夜里底色深，山影改成浅色细纹
  const n=document.createElement('canvas');n.width=o.width;n.height=o.height;const c=n.getContext('2d');c.drawImage(o,0,0);c.globalCompositeOperation='source-in';c.fillStyle='#e6dccb';c.fillRect(0,0,n.width,n.height);raise(n)});return()=>{on=false}},[night])
- const [w,h]=size,mobile=w<=760,left=mobile?0:Math.max(360,Math.min(w*.3,396)),[cx,cy,span,tall]=presets[region]
+ const [w,h]=size,mobile=w<=760,left=mobile?0:Math.max(360,Math.min(w*.3,396)),[cx,mid,span,tall]=presets[region]
+ // 手机竖屏上下有富余，欧洲不必为斯瓦尔巴把中心上移那么多
+ const cy=mobile&&region==='欧洲'?52.5:mid
  const global=region==='全球'
  const base=[cx,cy,Math.min((w-left)/span,global?(h-155)/198:(h-130)/tall)]
  const ratio=global?Math.min(1.45,(h-155)/(150*base[2])):1.33
@@ -73,6 +75,9 @@ export default function Atlas({towns,onEnter,still,points,selected,onPick,focus,
  const over=(o,q)=>Math.max(0,Math.min(o[2],q[2])-Math.max(o[0],q[0]))*Math.max(0,Math.min(o[3],q[3])-Math.max(o[1],q[1]))
  const busy=o=>(o[0]<left+4||o[2]>w-4||o[1]<4?1e5:0)+boxes.reduce((n,q,i)=>groups[i]===g?n:n+over(o,q),0)+over(o,[g.x-48,g.y+16,g.x+48,g.y+(s>9&&!isEn?50:36)])+groups.reduce((n,q)=>n+20*over(o,[q.x-18,q.y-18,q.x+18,q.y+18]),0),box=at.reduce((a,o)=>busy(o)<busy(a)?o:a)
  boxes.push(box);doors.push({place:p.place,x:box[0],y:box[1],W})}
+ // 手机上地方小，先给海名留位，剪影再找空处；下面放地名时会自动跳过已放的
+ const nature=only=>{for(const [a,b,zh,en,level,kind] of names.nature)if((!only||kind===only)&&s>[0,3.6,6.5,12,30][level]&&s<[0,30,70,160,999][level])put(a,b,zh,s>8?en:'',kind,12,3,[0,0],en)}
+ if(mobile)nature('sea')
  // 名侦探的小剪影站在自己的城市旁边。优先完全空着的位置，挤不下就不画，全景里只在宽屏上画
  const cast=[],wide=g=>{const p=g.items[0];return 4+(isEn?placeName(p.place).length*3.4:(p.place.length+(g.items.length>1?1:0))*6.6)}
  if(!mobile||s>=4)for(const f of sleuths){
@@ -120,7 +125,7 @@ export default function Atlas({towns,onEnter,still,points,selected,onPick,focus,
  if(s>=4){for(const [a,b,k,zh,en,least,from,to] of sights)if(s>=least&&alive(year,from,to))stand(a,b,drawn[k],zh,en)
  for(const v of icons)if(alive(year,v.from,v.to))stand(v.a,v.b,v.d)}
  if(s>4)for(const r of routes)if(alive(year,r.from,r.to)){const m=r.at.length>>1,[p,q]=[r.at[m-1],r.at[m]];put((p[0]+q[0])/2,(p[1]+q[1])/2,r.name,'','line',11,3,[0,-11],r.en)}
- for(const [a,b,zh,en,level,kind] of names.nature)if(s>[0,3.6,6.5,12,30][level]&&s<[0,30,70,160,999][level])put(a,b,zh,s>8?en:'',kind,12,3,[0,0],en)
+ nature()
  for(const [a,b,zh,en,rank,from,to] of names.cities){if(s<[5,7,10,15,26][rank])break;if(alive(year,from,to))put(a,b,zh,s>20?en:'','city',11,6,[0,0],en)}
  useLayoutEffect(()=>{
  const canvas=ref.current,d=Math.min(2,window.devicePixelRatio)
