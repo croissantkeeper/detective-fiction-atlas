@@ -1,8 +1,30 @@
 # 推理小说地图 · Detective Fiction Atlas
 
+**中文** | [English](README.en.md)
+
 按故事发生地在世界地图上浏览推理小说。单页网站，可离线打开；使用 React、Vite 和 Canvas，没有后端。
 
 **在线使用：<https://croissantkeeper.github.io/detective-fiction-atlas/>**
+
+[![亚洲地图：各地圆点、侦探小剪影和《新参者》的卡片](docs/asia-zh.webp)](https://croissantkeeper.github.io/detective-fiction-atlas/)
+
+## 能做什么
+
+**牵红线**：选一位作家或侦探，把故事发生地就近连起来，不表示先后。
+
+![福尔摩斯的故事发生地用红线连起](docs/thread-zh.webp)
+
+**进街区**：伦敦、东京、巴黎、上海有街区图，只标原文或出版方写明街区的作品。
+
+![伦敦街区图](docs/london-zh.webp)
+
+**换年代**：拖动底部的河，国名、铁路、航线跟着年代变，也有夜间模式。
+
+![夜间的亚洲，年代调到 1935 年](docs/night-zh.webp)
+
+另外还能按风格、套路、舞台筛选，看专题和侦探档案，在“我的书房”记想读、已读和笔记。手机上也能用：
+
+<img src="docs/phone-zh.webp" width="240" alt="手机上的欧洲地图">
 
 ## 获取成品
 
@@ -14,6 +36,16 @@
 ## 数据
 
 `data/` 是唯一数据源。其余数据文件都由脚本生成，不提交，也不要手改。
+
+```mermaid
+flowchart LR
+  A["data/<br>一部作品一个文件，<br>另有地点与出处"] --> B{"data.py check<br>查引用、出处、译文"}
+  B -->|通过| C["npm run build"]
+  C --> D["dist/index.html<br>整个网站一个文件"]
+  C --> E["exports/<br>SQLite、CSV、GeoJSON"]
+  D --> F["浏览器测试<br>电脑、平板、手机"]
+  F -->|main 分支| G["GitHub Pages"]
+```
 
 | 位置 | 内容 |
 |---|---|
