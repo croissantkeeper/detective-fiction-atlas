@@ -1,0 +1,32 @@
+{
+  "id": 1191,
+  "title": "The People's Act of Love",
+  "author": "James Meek",
+  "year": 2005,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "俄罗斯",
+  "tags": [
+    "历史",
+    "铁路",
+    "小镇"
+  ],
+  "intro": "1919年，西伯利亚铁路旁的小镇被军队占据。陌生人从林中走来，自称逃出北极监狱，身后有个食人者；不久，镇上的萨满死了。",
+  "keys": "1919 萨马林 Samarin",
+  "scenes": [
+    {
+      "place": "Q5428",
+      "role": "军队占据的铁路小镇",
+      "grade": "出版方",
+      "source": "apple-390412019",
+      "locator": "1919, Siberia"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

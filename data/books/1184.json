@@ -1,0 +1,32 @@
+{
+  "id": 1184,
+  "title": "失踪少女之林",
+  "author": "June Hur",
+  "year": 2021,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "韩国",
+  "tags": [
+    "历史",
+    "失踪",
+    "姐妹"
+  ],
+  "intro": "1426年的朝鲜，十三名少女在济州岛的森林里失踪，前去查案的父亲也没了音讯。女儿焕伊回到故乡，与疏远的妹妹一起寻找。",
+  "keys": "June Hur 许俊 偷走女孩的森林 济州",
+  "scenes": [
+    {
+      "place": "Q29151",
+      "role": "少女接连失踪的森林",
+      "grade": "出版方",
+      "source": "apple-1533670390",
+      "locator": "the island of Jeju"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；中文书名暂译",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

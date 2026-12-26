@@ -1,0 +1,32 @@
+{
+  "id": 1186,
+  "title": "Kolymsky Heights",
+  "author": "Lionel Davidson",
+  "year": 1994,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "俄罗斯",
+  "tags": [
+    "间谍",
+    "极地",
+    "冒险"
+  ],
+  "intro": "西伯利亚深处藏着一座不存在于任何名册的地下研究站，进去的科学家永远不能离开。一天，有人设法从里面送出了求救信号。",
+  "keys": "Kolyma 科雷马 波特 Johnny Porter",
+  "scenes": [
+    {
+      "place": "Q5428",
+      "role": "冰原下的秘密研究站",
+      "grade": "出版方",
+      "source": "faber-kolymsky",
+      "locator": "A Siberian hell lost in endless night"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

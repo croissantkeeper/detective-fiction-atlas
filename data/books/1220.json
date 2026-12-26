@@ -1,0 +1,40 @@
+{
+  "id": 1220,
+  "title": "Bones Are Forever",
+  "author": "Kathy Reichs",
+  "year": 2012,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "法医",
+    "钻石",
+    "追踪"
+  ],
+  "intro": "法医人类学家布伦南追查一名与几具婴儿遗体有关的女子，从埃德蒙顿一路追到遥远的钻石之城黄刀镇，发现的事比预想更险恶。",
+  "keys": "Temperance Brennan 识骨寻踪 黄刀镇",
+  "detective": "布伦南",
+  "scenes": [
+    {
+      "place": "6185377",
+      "role": "追踪抵达的钻石之城",
+      "grade": "出版方",
+      "source": "apple-477112308",
+      "locator": "first to Edmonton and then to Yellowknife"
+    },
+    {
+      "place": "5946768",
+      "role": "追踪的第一站",
+      "grade": "出版方",
+      "source": "apple-477112308",
+      "locator": "first to Edmonton"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

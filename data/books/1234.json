@@ -1,0 +1,32 @@
+{
+  "id": 1234,
+  "title": "Forty Days Without Shadow",
+  "author": "Olivier Truc",
+  "year": 2012,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "挪威",
+  "tags": [
+    "极夜",
+    "原住民",
+    "失窃"
+  ],
+  "intro": "四十天极夜将尽，挪威北部小村丢了一面古老的萨米鼓，一名牧鹿人遇害。驯鹿警察克莱梅与年轻搭档尼娜在黑暗里追查。",
+  "keys": "Le dernier Lapon Klemet Nango Nina Nansen 萨米 驯鹿警察 凯于图凯努",
+  "scenes": [
+    {
+      "place": "779330",
+      "role": "极夜尽头的萨米村庄",
+      "grade": "出版方",
+      "source": "hachette-fortydays",
+      "locator": "polar night in Kautokeino"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": 1249,
+  "title": "The Arrow Collector",
+  "author": "Cristian Perfumo",
+  "year": 2017,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "考古",
+    "港口",
+    "法医"
+  ],
+  "intro": "巴塔哥尼亚的渔港小镇，一名男子遇害，近六千年前的蛋白石箭头不翼而飞。法医侦查员劳拉与死者曾有旧情，如今负责此案。",
+  "keys": "El coleccionista de flechas Laura Badía Patagonia 德塞阿多港",
+  "detective": "劳拉·巴迪亚",
+  "scenes": [
+    {
+      "place": "3840104",
+      "role": "箭头失窃的渔港",
+      "grade": "出版方",
+      "source": "perfumo-arrow",
+      "locator": "It starts in Puerto Deseado"
+    },
+    {
+      "place": "Q367943",
+      "role": "线索通向的冰川",
+      "grade": "出版方",
+      "source": "perfumo-arrow",
+      "locator": "the Perito Moreno Glacier"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

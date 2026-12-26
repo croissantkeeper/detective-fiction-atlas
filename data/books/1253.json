@@ -1,0 +1,33 @@
+{
+  "id": 1253,
+  "title": "El alemán de Atacama",
+  "author": "Roberto Ampuero",
+  "year": 1996,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "智利",
+  "tags": [
+    "私家侦探",
+    "沙漠",
+    "考古"
+  ],
+  "intro": "德国援助人员死在圣佩德罗-德阿塔卡马，案情不明。侦探布鲁莱来到沙漠，怀疑与毒品、文物走私或更大的利益有关。",
+  "keys": "Cayetano Brulé Atacama 阿塔卡马沙漠",
+  "detective": "布鲁莱",
+  "scenes": [
+    {
+      "place": "3871781",
+      "role": "德国人遇害的沙漠小镇",
+      "grade": "出版方",
+      "source": "penguin-atacama",
+      "locator": "El entorno es ahora San Pedro de Atacama"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

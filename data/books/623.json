@@ -13,9 +13,10 @@
   ],
   "intro": "因纽特女向导伊迪带队在埃尔斯米尔岛打猎，一名客人中枪身亡。长老会想当意外了结，另一名客人又消失在冰原上。",
   "keys": "Edie Kiglatuk Ellesmere Island Arctic 努纳武特",
+  "detective": "伊迪·基格拉图克",
   "scenes": [
     {
-      "place": "scene-623-加拿大北极地区",
+      "place": "Q764146",
       "role": "伊迪做向导的冰原",
       "grade": "出版方",
       "source": "apple-white-heat",

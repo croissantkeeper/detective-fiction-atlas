@@ -1,0 +1,33 @@
+{
+  "id": 1210,
+  "title": "A Varanda do Frangipani",
+  "en": "Under the Frangipani",
+  "author": "Mia Couto",
+  "year": 1996,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "莫桑比克",
+  "tags": [
+    "幻想",
+    "养老院",
+    "战后"
+  ],
+  "intro": "莫桑比克的圣尼古拉要塞早已不再驻兵，成了收留老人的地方。一桩案子在这里展开，战争与和平、现实与奇幻搅在一起。",
+  "keys": "米亚·科托 莫桑比克 要塞",
+  "scenes": [
+    {
+      "place": "scene-1210-圣尼古拉要塞",
+      "role": "改作养老院的旧要塞",
+      "grade": "出版方",
+      "source": "apple-1496779814",
+      "locator": "Fortaleza de S. Nicolau"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

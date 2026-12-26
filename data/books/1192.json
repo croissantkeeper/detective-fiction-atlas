@@ -1,0 +1,32 @@
+{
+  "id": 1192,
+  "title": "Finding Katarina M.",
+  "author": "Elisabeth Elo",
+  "year": 2019,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "俄罗斯",
+  "tags": [
+    "家族",
+    "间谍",
+    "女性"
+  ],
+  "intro": "美国医生娜塔莉一直以为外祖母死在劳改营，却得知她还活着。她来到西伯利亚，走进萨哈人的村庄与驯鹿营地，也卷进了间谍阴谋。",
+  "keys": "Yakutia 雅库特 Sakha 萨哈",
+  "scenes": [
+    {
+      "place": "Q6605",
+      "role": "驯鹿营地与萨哈村庄",
+      "grade": "出版方",
+      "source": "apple-6505085453",
+      "locator": "Sakha villages"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

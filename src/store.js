@@ -23,6 +23,9 @@ export function merge(mine,other){
 }
 export const view=()=>json(VIEW)
 export const keepView=v=>{try{localStorage[VIEW]=JSON.stringify(v)}catch{}}
+// 地图上慢慢动的火车、船和灯火，可以在目录里关掉
+export const still=()=>{try{return localStorage.mysteryStill==='1'}catch{return false}}
+export const keepStill=v=>{try{v?localStorage.mysteryStill='1':delete localStorage.mysteryStill}catch{}}
 export function save(store){
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'推理小说地图',saved:new Date().toISOString().slice(0,10),books:store},null,1)],{type:'application/json'}))
  a.download=tr('我的推理书房.json','my-mystery-study.json');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)

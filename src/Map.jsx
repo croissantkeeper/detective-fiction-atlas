@@ -4,9 +4,13 @@ import data from './geo.json'
 const paths=Object.fromEntries(Object.entries(data).map(([k,v])=>[k,new Path2D(v)]))
 import {glide,calm} from './motion'
 import {tr,en as isEn} from './lang'
-import {place as placeName} from './text'
+import {place as placeName,detective} from './text'
 import terrain from './terrain.json'
 import {eras,eraOf,labels,english,routes,vignettes} from './eras'
+import {shapes,sights} from './sights'
+import Life from './Life'
+import Threads from './Threads'
+import Figure from './Figure'
 import relief from './relief.json'
 import names from './gazetteer.json'
 import shadeUrl from './shade.webp'
@@ -17,16 +21,18 @@ const shade=new Promise(done=>{const img=new Image();img.onload=()=>{
  const p=c.getImageData(0,0,o.width,o.height),a=p.data;for(let i=0;i<a.length;i+=4){a[i+3]=a[i]>250?0:255-a[i];a[i]=a[i+1]=a[i+2]=40}
  c.putImageData(p,0,0);done(o)};img.onerror=()=>done(null);img.src=shadeUrl})
 const icons=vignettes.map(([a,b,d,from=0,to=9999])=>({a,b,from,to,d:new Path2D(d)}))
+const drawn=Object.fromEntries(Object.entries(shapes).map(([k,d])=>[k,new Path2D(d)]))
 // 地貌纹样，以落点为原点、约 10 像素见方
 const marks={engraved:{mountain:'M-5 3 0-5 5 3M1-3l1 5M2.5-1l1 3',desert:'M-4 0h.6M0 2h.6M3-1h.6M-1-3h.6',taiga:'M0 4V-5M0-4l-3 4M0-4l3 4M0 0l-4 4M0 0l4 4',jungle:'M0 4V-1M-3-1a3 3 0 1 1 6 0z',ice:'M-5 0h4M1 2h4'},
  hatched:{mountain:'M-5 3 0-4 5 3M0-4 2 3',desert:'M-4 1q2-3 4 0t4 0',taiga:'M0 4V2M-3 2 0-5 3 2z',jungle:'M-4 2q0-4 2-4 0-3 3-2 3 0 2 3 2 1 1 3z',ice:'M-5 0h4M1 2h4'},
  plain:{mountain:'M-4 3 0-3 4 3',desert:'M-3 0h.6M1 2h.6M2-2h.6',taiga:'M-2 3 0-4 2 3z',jungle:'M-2 0a2 2 0 1 0 4 0 2 2 0 0 0-4 0',ice:'M-4 0h8'}}
 const glyphs=Object.fromEntries(Object.entries(marks).map(([k,v])=>[k,Object.fromEntries(Object.entries(v).map(([n,d])=>[n,new Path2D(d)]))]))
+const ring=[44,58,74,92].flatMap(r=>[200,340,160,20,270,230,310,130,50,180,0,90].map(a=>[r*Math.cos(a*Math.PI/180),r*Math.sin(a*Math.PI/180)]))
 const alive=(y,from=0,to=9999)=>y>=from&&y<=to
 // 每个视野：中心经度、中心纬度、经度跨度、纵向跨度（像素比例按 1.33 拉伸前）
-const presets={全球:[10,-10,372],日本:[137,36,21,14],中国:[107,32,50,33],欧洲:[11,51,72,50],亚洲:[94,29,146,84],非洲:[15,1,78,106],北美洲:[-91,37,112,80],南美洲:[-57,-13,64,74],大洋洲:[163,-13,104,98],南极洲:[-36,-79,110,36]}
+const presets={全球:[10,-10,372],日本:[137,36,21,14],中国:[107,32,50,33],欧洲:[11,56,72,60],亚洲:[94,33,146,84],非洲:[15,1,78,106],北美洲:[-96,41,122,80],南美洲:[-57,-19,64,86],大洋洲:[163,-13,104,98],南极洲:[-36,-79,110,36]}
 const continent={亚洲:'Asia',欧洲:'Europe',非洲:'Africa',北美洲:'North America',南美洲:'South America',大洋洲:'Oceania',南极洲:'Antarctica'}
-export default function Atlas({towns,onEnter,points,selected,onPick,focus,region,night,year}){
+export default function Atlas({towns,onEnter,still,points,selected,onPick,focus,region,night,year,sleuths,onSleuth,thread}){
  const era=eraOf(year),next=eras[eras.indexOf(era)+1]
  const ref=useRef(),drag=useRef({}),layer=useRef({}),trip=useRef({}),[size,resize]=useState([1000,700]),[cam,set]=useState(null),[hills,raise]=useState(null)
  useLayoutEffect(()=>{let on=true;shade.then(o=>{if(!on||!o)return
@@ -46,7 +52,7 @@ export default function Atlas({towns,onEnter,points,selected,onPick,focus,region
  set([lon+(x-(w+left)/2)*(1/s-1/ns),lat-(y-h/2)*(1/s-1/ns)/ratio,ns])
  }
  useLayoutEffect(()=>{let ro=new ResizeObserver(([e])=>resize([e.contentRect.width,e.contentRect.height]));ro.observe(ref.current);return()=>ro.disconnect()},[])
- useLayoutEffect(()=>{travel();set(focus?[focus.lng,focus.lat,Math.max(12,(w-left)/17)]:null)},[focus,region,w])
+ useLayoutEffect(()=>{travel();if(thread&&!focus&&points.length>1)return fit(points,true);set(focus?[focus.lng,focus.lat,Math.max(12,(w-left)/17)]:null)},[focus,region,w,thread])
  let groups=[]
  for(let q of [...points].sort((a,b)=>Number(b.place===selected)-Number(a.place===selected))){
  const p={...q,lng:q.lng+360*Math.round((lon-q.lng)/360)}
@@ -57,7 +63,8 @@ export default function Atlas({towns,onEnter,points,selected,onPick,focus,region
  if(g){g.items.push(p);continue}groups.push({x,y,items:[p]})
  }
  // 地名：先放圆点，再依次放国名、线路、海与山、城市，放不下的不标。英文放大后才出现
- const boxes=groups.map(g=>[g.x-34,g.y-20,g.x+34,g.y+(s>9?50:36)]).concat([[w-72,h-190,w,h]],mobile?[[0,0,w,56],[w-150,0,w,110],[0,h-48,w*.65,h]]:[[w-250,h-50,w,h],[w-(isEn?310:230),0,w,88]]),texts=[]
+ const ui=[[w-72,h-190,w,h]].concat(mobile?[[0,0,w,56],[w-150,0,w,110],[0,h-48,w*.65,h]]:[[w-250,h-50,w,h],[w-(isEn?310:230),0,w,88]]),texts=[]
+ const boxes=groups.map(g=>[g.x-34,g.y-20,g.x+34,g.y+(s>9?50:36)]).concat(ui)
  // 有街区图的城市，放大后在圆点旁给一个入口：右、左、上等几处里挑最空的
  const doors=[]
  if(s>5)for(const g of groups){const p=g.items.find(q=>towns.includes(q.place));if(!p||g.x<left||g.x>w||g.y<60||g.y>h)continue
@@ -66,6 +73,22 @@ export default function Atlas({towns,onEnter,points,selected,onPick,focus,region
  const over=(o,q)=>Math.max(0,Math.min(o[2],q[2])-Math.max(o[0],q[0]))*Math.max(0,Math.min(o[3],q[3])-Math.max(o[1],q[1]))
  const busy=o=>(o[0]<left+4||o[2]>w-4||o[1]<4?1e5:0)+boxes.reduce((n,q,i)=>groups[i]===g?n:n+over(o,q),0)+over(o,[g.x-48,g.y+16,g.x+48,g.y+(s>9&&!isEn?50:36)])+groups.reduce((n,q)=>n+20*over(o,[q.x-18,q.y-18,q.x+18,q.y+18]),0),box=at.reduce((a,o)=>busy(o)<busy(a)?o:a)
  boxes.push(box);doors.push({place:p.place,x:box[0],y:box[1],W})}
+ // 名侦探的小剪影站在自己的城市旁边。优先完全空着的位置，挤不下就不画，全景里只在宽屏上画
+ const cast=[],wide=g=>{const p=g.items[0];return 4+(isEn?placeName(p.place).length*3.4:(p.place.length+(g.items.length>1?1:0))*6.6)}
+ if(!mobile||s>=4)for(const f of sleuths){
+ const g=groups.find(g=>g.items.some(q=>q.place===f.place&&q.books.some(b=>b.detective===f.name)));if(!g||g.x<left||g.x>w||g.y<50||g.y>h)continue
+ const small=s<4||mobile,W=small?30:40,H=small?33:43,label=isEn?detective(f.name):f.short||f.name.split('·').pop()
+ let at
+ // 由近到远转着圈找，先连名字一起放；离别的圆点更近的地方不站，免得认错城市
+ for(const named of s>=11?[true,false]:[false]){
+ const half=Math.max(W/2,named?label.length*(isEn?2.9:5.8):0)
+ for(const [i,j] of ring){
+ const x=g.x+i*(small?.85:1)+Math.sign(i)*(half-W/2)*.6,y=g.y+j*(small?.85:1),o=[x-half,y-H/2,x+half,y+H/2+(named?14:0)],hit=q=>o[0]<q[2]&&o[2]>q[0]&&o[1]<q[3]&&o[3]>q[1]
+ if(o[0]<left+4||o[2]>w-4||o[1]<56||o[3]>h-4||groups.some(q=>q!==g&&Math.hypot(q.x-x,q.y-y)<Math.hypot(g.x-x,g.y-y)))continue
+ if(boxes.some((q,n)=>groups[n]?hit([q[0]+17,q[1],q[2]-17,q[1]+36])||hit([groups[n].x-wide(groups[n]),q[1]+36,groups[n].x+wide(groups[n]),q[3]]):hit(q)))continue
+ at={x,y,o,named};break}
+ if(at)break}
+ if(at){boxes.push(at.o);cast.push({...f,...at,W,label})}}
  // 英文版只放英文，full 是无论缩放多少都取得到的英文名
  function put(a,b,zh,en,kind,size=12,gap=3,shift=[0,0],full=en){
  if(isEn){zh=full||zh;en=''}
@@ -80,6 +103,22 @@ export default function Atlas({towns,onEnter,points,selected,onPick,focus,region
  if(alive(year,from,to)&&(!mobile||s>3)&&(s>7||big||s>2&&/帝国|大清|民国|苏联|英属|^俄|^中国$/.test(n)))
  // 国名被圆点压住时往旁边挪一点
  for(const shift of big||s<7?[[0,0]]:[[0,0],[0,-26],[0,26],[52,0],[-52,0],[0,52],[0,-52]])if(put(a,b,n,s>(mobile?9:5)||big&&!mobile&&s>3.4?english[n]:'',big?'big':'state',14,3,shift,english[n]))break}
+ // 各地的小画：在原处附近找空位，找不到就不画。位置只看地图上的东西，免得拖动时跳来跳去；碰到界面的先藏起来
+ const art=[],grow=mobile?.95:Math.min(1.5,1.2+s/90)
+ function stand(a,b,d,zh='',en='',k=grow){
+ const x=ox+(a+360*Math.round((lon-a)/360))*s,y=oy-b*s*ratio;if(x<-60||x>w+60||y<-60||y>h+60)return
+ // 先带名字找位置，挤不下就只画图
+ for(const named of zh&&s>=11?[true,false]:[false]){
+ const half=Math.max(16*k,named?(isEn?en.length*2.900:Math.max(zh.length*5.700,en.length*2.700)):0)
+ for(const [i,j] of [[0,0],[0,-34],[40,0],[-40,0],[0,36],[36,-30],[-36,-30]]){
+ const o=[x+i-half,y+j-13*k,x+i+half,y+j+11*k+(named?isEn?17:30:0)],hit=q=>o[0]<q[2]+2&&o[2]>q[0]-2&&o[1]<q[3]+2&&o[3]>q[1]-2
+ if(boxes.some(q=>!ui.includes(q)&&hit(q)))continue
+ boxes.push(o)
+ if(o[0]<left+4||o[2]>w-4||o[1]<4||o[3]>h-4||ui.some(hit))return
+ art.push({x:x+i,y:y+j,k,d});if(named)texts.push({x:x+i,y:y+j+11*k+(isEn?10:16),zh:isEn?en:zh,en:isEn?'':en,kind:'sight',key:'sight'+zh})
+ return}}}
+ if(s>=4){for(const [a,b,k,zh,en,least,from,to] of sights)if(s>=least&&alive(year,from,to))stand(a,b,drawn[k],zh,en)
+ for(const v of icons)if(alive(year,v.from,v.to))stand(v.a,v.b,v.d)}
  if(s>4)for(const r of routes)if(alive(year,r.from,r.to)){const m=r.at.length>>1,[p,q]=[r.at[m-1],r.at[m]];put((p[0]+q[0])/2,(p[1]+q[1])/2,r.name,'','line',11,3,[0,-11],r.en)}
  for(const [a,b,zh,en,level,kind] of names.nature)if(s>[0,3.6,6.5,12,30][level]&&s<[0,30,70,160,999][level])put(a,b,zh,s>8?en:'',kind,12,3,[0,0],en)
  for(const [a,b,zh,en,rank,from,to] of names.cities){if(s<[5,7,10,15,26][rank])break;if(alive(year,from,to))put(a,b,zh,s>20?en:'','city',11,6,[0,0],en)}
@@ -153,9 +192,10 @@ export default function Atlas({towns,onEnter,points,selected,onPick,focus,region
  c.setLineDash({sail:[2,4],steam:[7,4],rail:[],air:[1,5]}[r.kind]);if(r.kind==='air')c.lineCap='round',c.lineWidth=1.6
  line();if(r.kind==='rail'){c.lineWidth=5;c.setLineDash([1,6]);line()}c.setLineDash([])
  }
- // 小图
+ // 小图与各地的小画
  c.lineCap='round';c.strokeStyle=ink;c.fillStyle=night?'#222':land
- for(const v of icons)if(alive(year,v.from,v.to))for(const turn of [-360,0,360]){const x=X(v.a+turn),y=Y(v.b),k=s<4?1:1.35
+ for(const o of art){c.save();c.globalAlpha=.92;c.translate(o.x,o.y);c.scale(o.k,o.k);c.lineWidth=1.15/o.k;c.stroke(o.d);c.restore()}
+ if(s<4)for(const v of icons)if(alive(year,v.from,v.to))for(const turn of [-360,0,360]){const x=X(v.a+turn),y=Y(v.b),k=1
  if(x<left+16||x>w-16||y<70||y>h-20||groups.some(g=>Math.abs(g.x-x)<46&&Math.abs(g.y-y)<44))continue
  c.save();c.globalAlpha=.72;c.translate(x,y);c.scale(k,k);c.lineWidth=1.1/k;c.stroke(v.d);c.restore()}
  if(year<1870){const x=X(-32),y=Y(-6);c.globalAlpha=.7;c.lineWidth=1;c.beginPath();c.arc(x,y,13,0,7);for(let i=0;i<8;i++){const r=i*Math.PI/4,k=i%2?8:17,e=.32;c.moveTo(x+Math.cos(r-e)*4,y+Math.sin(r-e)*4);c.lineTo(x+Math.cos(r)*k,y+Math.sin(r)*k);c.lineTo(x+Math.cos(r+e)*4,y+Math.sin(r+e)*4)}c.stroke()}
@@ -163,10 +203,10 @@ export default function Atlas({towns,onEnter,points,selected,onPick,focus,region
  if(from)t.run=glide(canvas,from.shot,from.view,view)
  },[w,h,s,ox,oy,night,ratio,year,points.length,hills])
  // 缩放到能同时看见圆点内全部地点
- function fit(items){
+ function fit(items,all=false){
  travel()
  const xs=items.map(q=>q.lng),ys=items.map(q=>q.lat),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys)
- set([(x0+x1)/2,(y0+y1)/2,Math.min(225,Math.max(s*1.5,Math.min((w-left)*.6/Math.max(.01,x1-x0),h*.5/ratio/Math.max(.01,y1-y0))))])
+ set([(x0+x1)/2,(y0+y1)/2,Math.min(all?60:225,Math.max(all?w/490:s*1.5,Math.min((w-left)*(all?.72:.6)/Math.max(.01,x1-x0),h*(all?.58:.5)/ratio/Math.max(.01,y1-y0))))])
  }
  function down(e){halt();e.currentTarget.setPointerCapture(e.pointerId);drag.current[e.pointerId]=[e.clientX,e.clientY]}
  function move(e){let old=drag.current[e.pointerId];if(!old)return
@@ -176,11 +216,14 @@ export default function Atlas({towns,onEnter,points,selected,onPick,focus,region
  drag.current[e.pointerId]=[e.clientX,e.clientY]}
  return <div className="atlas" data-era={era.from} style={night?undefined:{'--sea':era.sea}} onWheel={e=>{halt();zoom(e.deltaY<0?1.22:.82,e.clientX,e.clientY-ref.current.getBoundingClientRect().top)}}>
  <canvas ref={ref} onPointerDown={down} onPointerMove={move} onLostPointerCapture={e=>delete drag.current[e.pointerId]} onDoubleClick={e=>{travel();zoom(2,e.clientX,e.nativeEvent.offsetY)}}/>
+ <Life {...{ox,oy,s,ratio,w,h,left,year,night,still}}/>
+ {thread&&groups.length>1&&<Threads at={groups} name={thread} still={still}/>}
  {texts.map(t=><span key={t.key} className={'geo '+t.kind} style={{left:t.x,top:t.y}}>{t.zh}{t.en&&<i lang="en">{t.en}</i>}</span>)}
  <div className="era">{isEn?era.en:<>{era.name}<i lang="en">{era.en}</i></>}<small>{next?tr(`${era.from}–${next.from-1} 年的地图`,`Map of ${era.from}–${next.from-1}`):tr(`${era.from} 年至今的地图`,`Map since ${era.from}`)}</small></div>
  {groups.map(({x,y,items})=>{let p=items[0],active=p.place===selected,count=new Set(items.flatMap(q=>q.books.map(b=>b.id))).size
- return <button key={p.place} aria-label={items.map(q=>placeName(q.place)).join(tr('、',', '))+' · '+count+tr(' 部',count>1?' works':' work')} className={'pin '+(p.continent==='南极洲'?'voyage ':'')+(active?'chosen':'')} style={{left:x,top:y}} title={items.map(q=>placeName(q.place)).join(tr('、',', '))} onClick={()=>{onPick(p,items);if(items.length>1)fit(items)}}><span>{count}</span><em>{isEn?(items.length>1&&!active&&s<5&&items.length>=3?continent[p.continent]:placeName(p.place)+(items.length>1?' +'+(items.length-1):'')):items.length>1?(!active&&s<5&&items.length>=3?p.continent:p.place+'等'):p.place}{!isEn&&s>9&&p.en&&<i lang="en">{p.en}</i>}</em></button>})}
- {doors.map(o=><button key={o.place} className="door" style={{left:o.x,top:o.y,width:o.W}} title={tr('打开'+o.place+'街区图',placeName(o.place)+' street map')} aria-label={tr('打开'+o.place+'街区图',placeName(o.place)+' street map')} onClick={()=>onEnter(o.place)}><MapIcon/>{tr('街区图','Streets')}</button>)}
+ return <button key={p.place} aria-label={items.map(q=>placeName(q.place)).join(tr('、',', '))+' · '+count+tr(' 部',count>1?' works':' work')} className={'pin '+(thread&&groups.length>1?'tacked ':'')+(p.continent==='南极洲'?'voyage ':'')+(active?'chosen':'')} style={{left:x,top:y}} title={items.map(q=>placeName(q.place)).join(tr('、',', '))} onClick={()=>{onPick(p,items);if(items.length>1)fit(items)}}><span>{count}</span><em>{isEn?(items.length>1&&!active&&s<5&&items.length>=3?continent[p.continent]:placeName(p.place)+(items.length>1?' +'+(items.length-1):'')):items.length>1?(!active&&s<5&&items.length>=3?p.continent:p.place+'等'):p.place}{!isEn&&s>9&&p.en&&<i lang="en">{p.en}</i>}</em></button>})}
+ {cast.map(o=><button key={o.name} className={'sleuth'+(thread===o.name?' on':'')} data-name={o.name} style={{left:o.x,top:o.y,width:o.W}} title={detective(o.name)} aria-label={tr('侦探：','Detective: ')+detective(o.name)} onClick={()=>onSleuth(o.name)}><Figure of={o.figure}/>{o.named&&<i>{o.label}</i>}</button>)}
+ {doors.map(o=><button key={o.place} className="door" data-place={o.place} style={{left:o.x,top:o.y,width:o.W}} title={tr('打开'+o.place+'街区图',placeName(o.place)+' street map')} aria-label={tr('打开'+o.place+'街区图',placeName(o.place)+' street map')} onClick={()=>onEnter(o.place)}><MapIcon/>{tr('街区图','Streets')}</button>)}
  <div className="zoom"><button title={tr('放大','Zoom in')} onClick={()=>{travel();zoom(1.65)}}><Plus/></button><button title={tr('缩小','Zoom out')} onClick={()=>{travel();zoom(.61)}}><Minus/></button><button title={tr('复位','Reset view')} onClick={()=>{travel();set(null)}}><LocateFixed/></button></div>
  </div>
 }

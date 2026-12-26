@@ -1,0 +1,32 @@
+{
+  "id": 1201,
+  "title": "Tu ne perds rien pour attendre",
+  "author": "Janis Otsiemi",
+  "year": 2017,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "加蓬",
+  "tags": [
+    "警察",
+    "复仇",
+    "腐败"
+  ],
+  "intro": "让-马克十二岁时，一场车祸夺走了母亲和妹妹，肇事的部长之子从未受审。他当上利伯维尔的警察，每晚守在那人的别墅外。",
+  "keys": "Libreville Gabon 加蓬 奥齐米",
+  "scenes": [
+    {
+      "place": "2399697",
+      "role": "警察伺机复仇的城市",
+      "grade": "出版方",
+      "source": "apple-1208292872",
+      "locator": "Flic à Libreville, Jean-Marc"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

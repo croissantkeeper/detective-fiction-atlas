@@ -1,0 +1,32 @@
+{
+  "id": 1233,
+  "title": "Den døde i Barentsburg",
+  "author": "Monica Kristensen",
+  "year": 2011,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "挪威",
+  "tags": [
+    "极地",
+    "极夜",
+    "矿山"
+  ],
+  "intro": "斯瓦尔巴的俄国矿镇出了一桩“普通事故”，俄方却请挪威警官克努特来查。他不明白为什么找他，直到注意到一些细节。",
+  "keys": "Knut Fjeld Barentsburg Svalbard 巴伦支堡 斯瓦尔巴",
+  "scenes": [
+    {
+      "place": "Q690333",
+      "role": "冷战遗留的俄国矿镇",
+      "grade": "出版方",
+      "source": "press-barents",
+      "locator": "For Knut Fjeld er Barentsburg en gåte"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

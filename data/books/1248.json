@@ -1,0 +1,33 @@
+{
+  "id": 1248,
+  "title": "The Glacier Murders",
+  "author": "Cristian Perfumo",
+  "year": 2021,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "阿根廷",
+  "tags": [
+    "雪山",
+    "旧案",
+    "遗产"
+  ],
+  "intro": "巴塔哥尼亚最大的冰川里露出一具三十年前中枪的游客。巴塞罗那的你继承了一位陌生叔叔的房产，而他和死者有关。",
+  "keys": "Los crímenes del glaciar Laura Badía Patagonia 巴塔哥尼亚",
+  "detective": "劳拉·巴迪亚",
+  "scenes": [
+    {
+      "place": "6690180",
+      "role": "继承房产的雪山小镇",
+      "grade": "出版方",
+      "source": "apple-6742843427",
+      "locator": "a mysterious property in El Chaltén"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

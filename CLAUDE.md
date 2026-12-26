@@ -18,6 +18,7 @@
 - `keys` 只放检索词，不显示在有简介的卡片上。作家译名和侦探别名写进 `data/aliases.json`。
 
 - `en` 是中文书名对应的通行英文书名，要与出处页面或版权页核对，法语、西班牙语等作品也填英译名。日本、中国作品只在有正式英译本时填，没有的在 `data/english/books.json` 写暂译 `title`，英文版会注明是暂译。书名本来就是外文的不用填。作家西文名写进 `data/names.json`。
+- 韩语、俄语等作品没有中文版或中文书名拿不准的，书名用暂译，在 `meta.review` 写“中文书名暂译”，原文书名写进 `keys`。
 - 首发年要与作家年表或出处核对，豆瓣页上的年份多是中译本的年份。核对不到的，在 `meta.review` 写“首发年待核”。
 
 ## 英文版
@@ -53,4 +54,9 @@
 - 底部时间轴是 `src/River.jsx` 画的河，河面宽窄由各年作品数算出，加书后会自己变。
 - 首次进入的简介在 `src/Welcome.jsx`，看过后记在 `localStorage.mysteryWelcome`。加了新功能要顺手更新它。
 - 城市街区图在 `src/City.jsx`，底图 `src/cities.json` 由 `scripts/city.py` 从 OpenStreetMap 生成，不手改，图上必须留“© OpenStreetMap 贡献者”。街区坐标和出处写在 `data/spots.json`，作品场景用 `spot` 引用；只有原文或出版方写明街区的才加，没写明的不猜。
+- 放大后出现的地标、动物小画在 `src/sights.js`：单线、约 28 像素见方，由 `Map.jsx` 的 `stand()` 找空处放，挤不下就不画；有明确建成年份的要填起始年。
+- 名侦探的小剪影画在 `src/Figure.jsx`，名单、据点、外形说明与出处在 `data/detectives.json`。查得到的外形特征照画，查不到的衣帽按身份与时代画，不照影视形象；`look` 只写出处里有的内容；`place` 必须是他的作品已上图的地点。只写 `en` 的侦探没有剪影，但能按侦探筛选、连红线。名单要兼顾女性侦探和各大洲；顺序就是找位置的先后，男女穿插排。地图上的短名写 `short`。加侦探时，作品的 `detective`、`aliases.json` 也要对上。
+- 红线在 `src/Threads.jsx`：选中一位作家或侦探、且上图地点有两处以上时，把地点就近连起来，不表示先后，也不要写成“路线”。
+- 大地图与街区图之间的迷雾转场是 `src/motion.jsx` 的 `mist()`，由 `main.jsx` 的 `enter()` 调用。新地图立即就位，雾只盖在上面，不挡点击；关掉动效时直接切换。
+- 会动的火车、船、飞机和夜间灯火在 `src/Life.jsx`，单独一张画布，不触发底图重画。动作要慢、要少；“减少动态效果”或目录里的“地图动效”关掉时（`localStorage.mysteryStill`）只画静止的一幅。伦敦街区图的雾在 `style.css` 的 `.fog`。
 - `src/terrain.json` 由 `scripts/terrain.py` 从 Natural Earth 生成，不手改。全景底图先画好再平移，改 `Map.jsx` 的绘制后要试拖一下是否流畅。

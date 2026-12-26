@@ -1,0 +1,32 @@
+{
+  "id": 1219,
+  "title": "Purple Palette for Murder",
+  "author": "R. J. Harlick",
+  "year": 2017,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "原住民",
+    "家族",
+    "旧事"
+  ],
+  "intro": "丈夫因杀人罪在黄刀镇被捕，继女也命悬一线。梅格飞往北方，凭一幅古老刺绣的残片，找到了偏远的甸尼人狩猎营地。",
+  "keys": "Meg Harris Yellowknife 黄刀镇 Dene",
+  "scenes": [
+    {
+      "place": "6185377",
+      "role": "丈夫被关押的北方城市",
+      "grade": "出版方",
+      "source": "apple-1185735078",
+      "locator": "she flies to Yellowknife"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

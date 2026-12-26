@@ -1,0 +1,33 @@
+{
+  "id": 1189,
+  "title": "Archive 17",
+  "author": "Sam Eastland",
+  "year": 2012,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "俄罗斯",
+  "tags": [
+    "囚犯",
+    "历史",
+    "黄金"
+  ],
+  "intro": "1939年，斯大林急需沙皇遗失的黄金。佩卡拉重回自己当年服刑的西伯利亚劳改营，扮成囚犯，接近一群仍忠于沙皇的人。",
+  "keys": "Pekkala Borodok 古拉格",
+  "detective": "佩卡拉",
+  "scenes": [
+    {
+      "place": "Q5428",
+      "role": "佩卡拉重返的劳改营",
+      "grade": "出版方",
+      "source": "apple-442164109",
+      "locator": "Gulag known as Borodok"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

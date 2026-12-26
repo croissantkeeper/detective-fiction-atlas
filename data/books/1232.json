@@ -1,0 +1,32 @@
+{
+  "id": 1232,
+  "title": "Kullunge",
+  "author": "Monica Kristensen",
+  "year": 2008,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "挪威",
+  "tags": [
+    "极地",
+    "失踪",
+    "矿山"
+  ],
+  "intro": "朗伊尔城的幼儿园总有孩子不见，过一会儿又自己回来，不肯说去过哪里。后来一个小女孩没有回来，足迹通向废弃的煤矿。",
+  "keys": "Svalbard Longyearbyen 斯瓦尔巴 朗伊尔城",
+  "scenes": [
+    {
+      "place": "2729907",
+      "role": "孩子不见的幼儿园",
+      "grade": "出版方",
+      "source": "press-kullunge",
+      "locator": "barnehagen i Longyearbyen"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

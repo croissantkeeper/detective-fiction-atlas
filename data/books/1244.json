@@ -1,0 +1,33 @@
+{
+  "id": 1244,
+  "title": "Les Hamacs de carton",
+  "author": "Colin Niel",
+  "year": 2012,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "法属圭亚那",
+  "tags": [
+    "雨林",
+    "河流",
+    "警察"
+  ],
+  "intro": "马罗尼河畔的村子里，一个母亲和两个孩子像睡着一样死在吊床上。在圭亚那出生的宪兵上尉阿纳托前来调查，也走近自己的身世。",
+  "keys": "Anato Guyane Maroni 马罗尼河 卡宴",
+  "detective": "阿纳托",
+  "scenes": [
+    {
+      "place": "3382160",
+      "role": "上尉追查途经的首府",
+      "grade": "出版方",
+      "source": "rouergue-hamacs",
+      "locator": "De Cayenne aux rives du Suriname"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

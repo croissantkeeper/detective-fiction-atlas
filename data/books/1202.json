@@ -1,0 +1,32 @@
+{
+  "id": 1202,
+  "title": "Les voleurs de sexes",
+  "author": "Janis Otsiemi",
+  "year": 2015,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "加蓬",
+  "tags": [
+    "警察",
+    "都市",
+    "荒诞"
+  ],
+  "intro": "利伯维尔谣言四起，说有人一握手就能偷走男人的“命根子”。满城恐慌之中，警方追查劫案，宪兵则在找总统的不雅照片。",
+  "keys": "Libreville Gabon 加蓬",
+  "scenes": [
+    {
+      "place": "2399697",
+      "role": "谣言满城的首都",
+      "grade": "出版方",
+      "source": "apple-1121617107",
+      "locator": "À Libreville, une folle rumeur"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

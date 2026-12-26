@@ -150,6 +150,12 @@ def check_translation(browser, base, width, height):
     t.locator('.credit button').last.click()
     clean('地图说明')
     t.keyboard.press('Escape')
+    t.locator('.trace').click()
+    clean('红线')
+    t.locator('.scope').click()
+    t.locator('.sleuth').first.click() if t.locator('.sleuth').count() else None
+    clean('侦探')
+    t.keyboard.press('Escape')
     assert t.evaluate('document.body.scrollWidth') <= width
     t.reload()
     t.locator('aside h1').wait_for()
@@ -230,6 +236,39 @@ def open_tab(t, name):
     else:
         t.locator('header .mobile').click()
         t.locator('.result', has_text=name).click()
+
+
+def check_sleuths(t):
+    # 地图上的小剪影不压圆点；点开列出登场作品；红线连起地点，关掉后复原
+    people = json.loads((ROOT / 'data/detectives.json').read_text(encoding='utf-8'))
+    t.locator('.logo').click()
+    t.locator('.tools button', has_text='中国').click()
+    assert t.locator('.sleuth').count()
+    hits = t.evaluate('''() => {
+        const box = q => [...document.querySelectorAll(q)].map(e => e.getBoundingClientRect())
+        return box('.sleuth').flatMap(a => box('.pin > span').filter(b => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 2 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 2)).length}''')
+    assert not hits, hits
+    first = t.locator('.sleuth').first
+    name = first.get_attribute('data-name')
+    first.click()
+    assert name in t.locator('.dossier h1').inner_text()
+    assert f"· {sum(b.get('detective') == name for b in BOOKS)}" in t.locator('section h3').last.inner_text()
+    t.keyboard.press('Escape')
+    open_tab(t, '作家档案')
+    assert t.locator('.lineup button').count() == sum('figure' in d for d in people.values())
+    t.locator('.lineup button', has_text='福尔摩斯').click()
+    t.locator('section .primary').click()
+    cases = [b for b in BOOKS if b.get('detective') == '夏洛克·福尔摩斯']
+    assert f'{sum(map(mapped, cases))} 部' in t.locator('.credit button').last.inner_text()
+    assert t.locator('.thread').count() == t.locator('.pin').count() - 1 > 2
+    assert '福尔摩斯' in t.locator('.scope').inner_text()
+    t.locator('.scope').click()
+    assert t.locator('.thread, .scope').count() == 0
+    # 卡片上的按钮也能牵线；只写到一处的侦探没有红线
+    t.locator('.trace').click()
+    assert t.locator('.thread').count()
+    t.locator('.logo').click()
+    assert t.locator('.thread').count() == 0
 
 
 def check_topics(t):
@@ -324,6 +363,40 @@ def check_eras(t):
     t.locator('.slider input').press('End')
 
 
+def check_life(t):
+    # 地图动效：减少动态效果时静止，打开后会动，目录里可以关掉，刷新后仍是关的
+    frame = "document.querySelector('.life').toDataURL()"
+    t.locator('.logo').click()
+    t.locator('.tools button', has_text='欧洲').click()
+    still = t.evaluate(frame)
+    t.wait_for_timeout(500)
+    assert t.evaluate(frame) == still
+    t.emulate_media(reduced_motion='no-preference')
+    t.reload()
+    t.locator('aside h1').wait_for()
+    t.wait_for_timeout(1200)
+    before = t.evaluate(frame)
+    t.wait_for_timeout(800)
+    assert t.evaluate(frame) != before
+    t.locator('.credit button').last.click()
+    t.locator('.result', has_text='地图动效').click()
+    assert '已关' in t.locator('.result', has_text='地图动效').inner_text()
+    t.keyboard.press('Escape')
+    t.wait_for_timeout(500)
+    before = t.evaluate(frame)
+    t.wait_for_timeout(500)
+    assert t.evaluate(frame) == before
+    t.reload()
+    t.locator('aside h1').wait_for()
+    t.locator('.credit button').last.click()
+    row = t.locator('.result', has_text='地图动效')
+    assert '已关' in row.inner_text()
+    row.click()
+    assert '已开' in row.inner_text()
+    t.keyboard.press('Escape')
+    t.emulate_media(reduced_motion='reduce')
+
+
 def check_motion(t):
     # 其余检查都关掉动画；这里打开，确认转场走完后不留残影，返回列表停在原处
     t.emulate_media(reduced_motion='no-preference')
@@ -345,6 +418,15 @@ def check_motion(t):
     t.keyboard.press('Escape')
     t.wait_for_timeout(900)
     assert t.locator('.shade, .shot').count() == 0
+    # 进出街区图隔一阵雾，雾里新地图已经可用，散后不留残影
+    t.locator('.logo').click()
+    t.wait_for_timeout(900)
+    t.locator('.street').click()
+    assert t.locator('.mist').count() == 1
+    t.locator('.leave button').first.click()
+    assert t.locator('.mist').count() == 1
+    t.wait_for_timeout(2200)
+    assert t.locator('.mist, .town').count() == 0
     t.emulate_media(reduced_motion='reduce')
 
 
@@ -368,6 +450,7 @@ def main():
             check_search(t)
             check_english(t)
             check_filters(t)
+            check_sleuths(t)
             check_topics(t)
             if width > 760:
                 check_shelf(t)
@@ -375,6 +458,7 @@ def main():
                 check_backup(t, f'http://127.0.0.1:{server.server_port}/')
             check_eras(t)
             check_translation(browser, f'http://127.0.0.1:{server.server_port}/', width, height)
+            check_life(t)
             check_motion(t)
             assert t.evaluate('document.body.scrollWidth') <= width
             assert not errors, errors

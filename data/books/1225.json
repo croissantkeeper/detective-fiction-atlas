@@ -1,0 +1,33 @@
+{
+  "id": 1225,
+  "title": "The Boy in the Snow",
+  "author": "M. J. McGrath",
+  "year": 2012,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "北极",
+    "原住民",
+    "选举"
+  ],
+  "intro": "伊迪来阿拉斯加帮前夫参加狗拉雪橇大赛，却在雪地里发现一具带神秘记号的婴儿遗体。州长候选人急着把这事压下去。",
+  "keys": "Edie Kiglatuk Iditarod Alaska 阿拉斯加",
+  "detective": "伊迪·基格拉图克",
+  "scenes": [
+    {
+      "place": "5879400",
+      "role": "竞选州长的市长所在城市",
+      "grade": "出版方",
+      "source": "apple-520266431",
+      "locator": "Anchorage mayor Chuck Hillingberg"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

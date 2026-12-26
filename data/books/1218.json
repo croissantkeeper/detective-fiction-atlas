@@ -1,0 +1,32 @@
+{
+  "id": 1218,
+  "title": "The Whisper of Legends",
+  "author": "Barbara Fradkin",
+  "year": 2013,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "河流",
+    "失踪",
+    "荒野"
+  ],
+  "intro": "一艘空独木舟漂到纳汉尼河岸边，格林警探的女儿正在这条河上漂流。他一头扎进三万平方公里的荒野，才发现女儿没说实话。",
+  "keys": "Michael Green Nahanni 纳汉尼",
+  "scenes": [
+    {
+      "place": "Q1535066",
+      "role": "漂来空独木舟的河岸",
+      "grade": "出版方",
+      "source": "apple-542206745",
+      "locator": "the shore of the Nahanni River"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

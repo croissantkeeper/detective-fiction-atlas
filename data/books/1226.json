@@ -1,0 +1,32 @@
+{
+  "id": 1226,
+  "title": "White Sky, Black Ice",
+  "author": "Stan Jones",
+  "year": 1999,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "北极",
+    "原住民",
+    "骑警"
+  ],
+  "intro": "州警内森生在北极圈内的小村，由白人夫妇养大，如今被派回故乡。一周内两人“自杀”，他怀疑事情与铜矿有关。",
+  "keys": "Nathan Active Chukchi Alaska 阿拉斯加",
+  "scenes": [
+    {
+      "place": "scene-1226-楚科奇村",
+      "role": "北极圈以北的小村",
+      "grade": "出版方",
+      "source": "soho-whitesky",
+      "locator": "Chukchi, Alaska, north of the Arctic Circle"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1222,
+  "title": "Ptarmageddon",
+  "author": "Karen Dudley",
+  "year": 2006,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "环境",
+    "金矿",
+    "业余侦探"
+  ],
+  "intro": "独居育空研究雷鸟的学者惨死，生前却把笔记留给了素不相识的罗宾。笔记里的线索，通向一座废弃的金矿。",
+  "keys": "Robyn Devara Yukon 育空 雷鸟",
+  "scenes": [
+    {
+      "place": "Q2009",
+      "role": "雷鸟学者独居的荒野",
+      "grade": "出版方",
+      "source": "turnstone-ptarm",
+      "locator": "a trip to the Yukon"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

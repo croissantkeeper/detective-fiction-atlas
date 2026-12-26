@@ -73,6 +73,8 @@ const acacia='M0 9V-2M0 3l-5-5M0 1l5-4M-13-3q4-6 13-6t13 6z'
 const derrick='M-6 9-1-9h2L6 9M-4 3h8M-5 6 3-1M5 6-3-1M-2-3h4M-3-9h6'
 const cactus='M0 9V-9M0 3h-6v-6M0 0h6v-6M-9 9H9'
 const peaks='M-14 8-5-7l5 8 4-5 9 12M-8-2l3 2 2-2'
+// 沿线路移动的船与飞机
+export const movers={sail:sailship,steam:steamer,liner,plane}
 // 小图：经度、纬度、图形、起止年。离圆点太近时不画
 export const vignettes=[
  [-36,22,sailship,0,1879],[72,-24,sailship,0,1879],[-128,-22,sailship,0,1899],[-18,-46,sailship,0,1899],[165,-38,sailship,0,1879],[-158,38,steamer,1870,1929],[-36,29,steamer,1880,1929],[66,-2,steamer,1880,1929],

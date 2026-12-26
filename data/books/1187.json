@@ -1,0 +1,33 @@
+{
+  "id": 1187,
+  "title": "The Ice Curtain",
+  "author": "Robin White",
+  "year": 2002,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "俄罗斯",
+  "tags": [
+    "钻石",
+    "矿山",
+    "惊悚"
+  ],
+  "intro": "价值五亿美元的钻石原石，在西伯利亚矿山与莫斯科金库之间消失了。挚友遇害后，诺维克回到西伯利亚，追查冰幕背后的秘密。",
+  "keys": "Mirny 钻石矿 Gregori Nowek",
+  "detective": "诺维克",
+  "scenes": [
+    {
+      "place": "Q5428",
+      "role": "遥远北方的钻石矿",
+      "grade": "出版方",
+      "source": "prh-icecurtain",
+      "locator": "a curtain of ice in Siberia's far north"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

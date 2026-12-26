@@ -123,6 +123,7 @@ def load():
             errors += [f'topics/{path.name}：{e}' for e in check_topic(t, path.stem, ids)]
     authors = {b.get('author') for b in books}
     errors += [f'aliases.json：没有作家“{a}”' for a in aliases.get('authors', {}) if a not in authors]
+    errors += check_detectives(read(DATA / 'detectives.json'), books, places)
     errors += [f'names.json：没有作家“{a}”' for a in names if a not in authors]
     errors += [f'names.json：{a} 的西文名不对' for a, v in names.items() if not latin(v)]
     if errors:
@@ -133,6 +134,29 @@ def load():
         errors += check_english(english, books, places, names, topics)
     ENGLISH.update(english, places={p['name']: p['en'] for p in places.values() if p.get('en')})
     return sorted(books, key=lambda b: b['id']), places, sources, sorted(topics, key=lambda t: t['order'])
+
+
+def check_detectives(people, books, places):
+    bad, cast, have = [], (ROOT / 'src/Figure.jsx').read_text(encoding='utf-8'), {b.get('detective') for b in books}
+    for k, d in people.items():
+        if k not in have:
+            bad.append(f'detectives.json：没有作品的 detective 是“{k}”')
+        if not latin(d.get('en', '')):
+            bad.append(f'detectives.json：{k} 的 en 应为西文名')
+        if set(d) == {'en'}:
+            continue
+        # 有剪影的，外形描写要有出处，据点要有他的作品
+        if set(d) - {'short'} != {'en', 'place', 'figure', 'look', 'look_en', 'url'} or not all(d.values()):
+            bad.append(f'detectives.json：{k} 有剪影时要写齐 place、figure、look、look_en、url')
+            continue
+        if not d['url'].startswith('https://') or not latin(d['look_en']):
+            bad.append(f'detectives.json：{k} 的 url 应为 https 链接，look_en 应为英文')
+        if f"\n {d['figure']}:[" not in cast:
+            bad.append(f'src/Figure.jsx 里没有剪影 {d["figure"]}')
+        if not any(b.get('detective') == k and places.get(s.get('place'), {}).get('name') == d['place'] and s.get('grade') in MAPPED
+                   for b in books for s in b.get('scenes', [])):
+            bad.append(f'detectives.json：{k} 没有写到“{d["place"]}”的上图作品')
+    return bad
 
 
 def check_topic(t, stem, ids):

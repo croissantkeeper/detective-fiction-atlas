@@ -1,0 +1,40 @@
+{
+  "id": 1199,
+  "title": "Death of the Red Rider",
+  "author": "Yulia Yakovleva",
+  "year": 2017,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "历史",
+    "警察办案",
+    "极权"
+  ],
+  "intro": "列宁格勒的赛马场上，一名骑手与坐骑同时倒下。扎伊采夫被派往南方的骑兵学校查案，沿途看见的是饥荒与沉默。",
+  "keys": "Zaitsev 新切尔卡斯克 列宁格勒 骑兵学校",
+  "detective": "扎伊采夫",
+  "scenes": [
+    {
+      "place": "518970",
+      "role": "南方的骑兵学校",
+      "grade": "出版方",
+      "source": "apple-6445656263",
+      "locator": "cavalry school in Novocherkassk"
+    },
+    {
+      "place": "498817",
+      "role": "骑手倒下的赛马场",
+      "grade": "出版方",
+      "source": "apple-6445656263",
+      "locator": "a race in Leningrad"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

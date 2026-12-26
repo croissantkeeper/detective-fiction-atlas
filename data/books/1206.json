@@ -1,0 +1,32 @@
+{
+  "id": 1206,
+  "title": "The Girl Who Married an Eagle",
+  "author": "Tamar Myers",
+  "year": 2013,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "刚果民主共和国",
+  "tags": [
+    "殖民地",
+    "少女",
+    "逃亡"
+  ],
+  "intro": "独立前夕的比属刚果，美国姑娘朱莉娅来到一所女校教书，学生多是逃婚的童新娘。被抛下的酋长“鹰”找上门来，要讨回他的新娘。",
+  "keys": "Belgian Congo 比属刚果 Buakane",
+  "scenes": [
+    {
+      "place": "Q974",
+      "role": "收留逃婚女孩的寄宿学校",
+      "grade": "出版方",
+      "source": "apple-569197019",
+      "locator": "a mission to the Belgian Congo"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

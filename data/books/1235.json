@@ -1,0 +1,33 @@
+{
+  "id": 1235,
+  "title": "Sun Storm",
+  "author": "Åsa Larsson",
+  "year": 2003,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "瑞典",
+  "tags": [
+    "极地",
+    "律师",
+    "宗教"
+  ],
+  "intro": "斯德哥尔摩的律师丽贝卡回到阔别多年的北方矿城基律纳。好友的哥哥在教堂遇害，好友成了嫌疑人，而她当年正是黯然离开的。",
+  "keys": "Solstorm Rebecka Martinsson Kiruna The Savage Altar 基律纳",
+  "detective": "丽贝卡·马丁松",
+  "scenes": [
+    {
+      "place": "605155",
+      "role": "教堂发生命案的北方城市",
+      "grade": "出版方",
+      "source": "apple-421488585",
+      "locator": "heading home to Kiruna"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

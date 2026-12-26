@@ -1,0 +1,32 @@
+{
+  "id": 1215,
+  "title": "Queen's Park",
+  "author": "Garry Ryan",
+  "year": 2004,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "失踪",
+    "腐败",
+    "幽默"
+  ],
+  "intro": "卡尔加里的前市长带着一千三百万公款不见了，侄子还刚遭人毒打。擅长寻人的莱恩警探，这回要在一群怪人里找线索。",
+  "keys": "Detective Lane Calgary 卡尔加里",
+  "scenes": [
+    {
+      "place": "5913490",
+      "role": "前市长失踪的城市",
+      "grade": "出版方",
+      "source": "apple-484086611",
+      "locator": "through the streets of Calgary"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

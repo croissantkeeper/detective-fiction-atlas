@@ -1,0 +1,33 @@
+{
+  "id": 1239,
+  "title": "Before It Breaks",
+  "author": "Dave Warner",
+  "year": 2015,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "警察办案",
+    "旧案",
+    "海边"
+  ],
+  "intro": "婚姻破裂的警探克莱门特回到海边小城布鲁姆。钓鱼点出现一具尸体，不是鳄鱼干的；气旋逼近，命案还在增加。",
+  "keys": "Dan Clement Broome Kimberley 布鲁姆",
+  "detective": "克莱门特",
+  "scenes": [
+    {
+      "place": "2075720",
+      "role": "沙漠边的海滨小城",
+      "grade": "出版方",
+      "source": "fremantle-breaks",
+      "locator": "Clement is back in Broome"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

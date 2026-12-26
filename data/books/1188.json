@@ -1,0 +1,33 @@
+{
+  "id": 1188,
+  "title": "Siberian Light",
+  "author": "Robin White",
+  "year": 1997,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "俄罗斯",
+  "tags": [
+    "小镇",
+    "警察",
+    "腐败"
+  ],
+  "intro": "西伯利亚小镇的公寓里死了三个人，其中两个是正直的警察。镇长诺维克奉命调查，线索只有碎布、美国子弹和一块辨认不出的骨头。",
+  "keys": "Markovo Gregori Nowek",
+  "detective": "诺维克",
+  "scenes": [
+    {
+      "place": "Q5428",
+      "role": "镇长奉命查案的小镇",
+      "grade": "出版方",
+      "source": "prh-siblight",
+      "locator": "mayor of the small Siberian town"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

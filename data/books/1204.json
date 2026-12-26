@@ -1,0 +1,32 @@
+{
+  "id": 1204,
+  "title": "Congo Inc.",
+  "author": "In Koli Jean Bofane",
+  "year": 2014,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "刚果民主共和国",
+  "tags": [
+    "荒诞",
+    "腐败",
+    "网络游戏"
+  ],
+  "intro": "森林村庄里的伊索坎加迷上了一款争夺资源的网游，决心像游戏里那样发财。他来到金沙萨，结识了流浪儿、军阀和一个落魄的中国人。",
+  "keys": "Kinshasa 金沙萨 Isookanga",
+  "scenes": [
+    {
+      "place": "2314302",
+      "role": "少年来闯荡的首都",
+      "grade": "出版方",
+      "source": "apple-6504047771",
+      "locator": "the pulsating capital Kinshasa"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

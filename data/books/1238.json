@@ -1,0 +1,33 @@
+{
+  "id": 1238,
+  "title": "Moonlight Downs",
+  "author": "Adrian Hyland",
+  "year": 2006,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "原住民",
+    "沙漠",
+    "女侦探"
+  ],
+  "intro": "艾米莉在外漂泊多年，回到澳大利亚中部的故乡。不到一天，老朋友遇害。警察认准了一名原住民，她开始自己打听。",
+  "keys": "Diamond Dove Emily Tempest Northern Territory 北领地",
+  "detective": "艾米莉·坦佩斯特",
+  "scenes": [
+    {
+      "place": "Q18103669",
+      "role": "艾米莉长大的原住民社区",
+      "grade": "出版方",
+      "source": "text-diamond",
+      "locator": "away from Central Australia for a long time"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

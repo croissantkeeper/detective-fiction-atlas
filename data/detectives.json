@@ -1,0 +1,347 @@
+{
+ "夏洛克·福尔摩斯": {
+  "en": "Sherlock Holmes",
+  "place": "伦敦",
+  "figure": "holmes",
+  "look": "戴着有护耳的旅行帽，一张锐利而热切的脸。",
+  "look_en": "An ear-flapped travelling cap and a sharp, eager face.",
+  "url": "https://www.gutenberg.org/cache/epub/834/pg834.txt"
+ },
+ "马普尔小姐": {
+  "en": "Miss Marple",
+  "place": "伦敦",
+  "figure": "marple",
+  "look": "身材清瘦的老小姐，一双蓝眼睛闪着机灵。",
+  "look_en": "A slim elderly spinster with a twinkle in her blue eyes.",
+  "url": "https://www.agathachristie.com/en/characters/miss-marple"
+ },
+ "布朗神父": {
+  "en": "Father Brown",
+  "place": "伦敦",
+  "figure": "brown",
+  "look": "圆脸的矮个子神父，总带着一把破旧的大伞。",
+  "look_en": "A short, round-faced priest who carries a large, shabby umbrella.",
+  "url": "https://www.gutenberg.org/cache/epub/204/pg204.txt"
+ },
+ "艾梅·勒迪克": {
+  "en": "Aimée Leduc",
+  "short": "艾梅",
+  "place": "巴黎",
+  "figure": "leduc",
+  "look": "带点朋克劲儿的巴黎私家侦探，很讲究穿着。",
+  "look_en": "A Paris private investigator with a punk-rock streak and a sharp eye for fashion.",
+  "url": "https://en.wikipedia.org/wiki/Aim%C3%A9e_Leduc"
+ },
+ "波洛": {
+  "en": "Hercule Poirot",
+  "place": "布鲁塞尔",
+  "figure": "poirot",
+  "look": "比利时人。脑袋像鸡蛋，胡子硬挺，衣着一尘不染。",
+  "look_en": "A Belgian with an egg-shaped head, a stiff moustache and spotless clothes.",
+  "url": "https://www.gutenberg.org/cache/epub/863/pg863.txt"
+ },
+ "拉莫茨韦": {
+  "en": "Precious Ramotswe",
+  "place": "哈博罗内",
+  "figure": "ramotswe",
+  "look": "自称“传统身材”，开着一辆白色小货车。",
+  "look_en": "“Traditionally built”, by her own account, and the driver of a tiny white van.",
+  "url": "https://en.wikipedia.org/wiki/The_No._1_Ladies%27_Detective_Agency_(novel)"
+ },
+ "梅格雷": {
+  "en": "Jules Maigret",
+  "place": "巴黎",
+  "figure": "maigret",
+  "look": "身材宽厚，烟斗、圆顶礼帽，厚大衣配天鹅绒领。",
+  "look_en": "Broad and heavy, with a pipe, a bowler hat and a thick overcoat.",
+  "url": "https://en.wikipedia.org/wiki/Jules_Maigret"
+ },
+ "艾琳·胡斯": {
+  "en": "Irene Huss",
+  "short": "胡斯",
+  "place": "哥德堡",
+  "figure": "huss",
+  "look": "哥德堡重案组的女警探，前柔术冠军，两个女儿的母亲。",
+  "look_en": "A Gothenburg detective inspector, former ju-jitsu champion and mother of twins.",
+  "url": "https://www.penguinrandomhouse.com/series/IHI/an-irene-huss-investigation/"
+ },
+ "亚森·罗宾": {
+  "en": "Arsène Lupin",
+  "place": "埃特勒塔",
+  "figure": "lupin",
+  "look": "善于易容的怪盗，谁也说不准他的真面目。",
+  "look_en": "A gentleman thief and master of disguise. No one is sure what he looks like.",
+  "url": "https://en.wikipedia.org/wiki/Ars%C3%A8ne_Lupin"
+ },
+ "卡蒂·希尔谢": {
+  "en": "Kati Hirschel",
+  "short": "卡蒂",
+  "place": "伊斯坦布尔",
+  "figure": "hirschel",
+  "look": "在伊斯坦布尔开侦探小说书店的德国女子，三十多岁，说话直来直去。",
+  "look_en": "A blunt German in her thirties who owns Istanbul’s only crime bookshop.",
+  "url": "https://en.wikipedia.org/wiki/Esmahan_Aykol"
+ },
+ "凡多林": {
+  "en": "Erast Fandorin",
+  "place": "莫斯科",
+  "figure": "fandorin",
+  "look": "黑发蓝眼，年纪轻轻，两鬓已经斑白。",
+  "look_en": "Black hair and blue eyes, with temples that turned grey early.",
+  "url": "https://en.wikipedia.org/wiki/Erast_Fandorin"
+ },
+ "阿米莉亚·皮博迪": {
+  "en": "Amelia Peabody",
+  "short": "阿米莉亚",
+  "place": "开罗",
+  "figure": "peabody",
+  "look": "维多利亚时代的女学者，去埃及时带着一把结实的阳伞。",
+  "look_en": "A Victorian lady who takes a sturdy parasol to Egypt.",
+  "url": "https://en.wikipedia.org/wiki/Amelia_Peabody"
+ },
+ "埃勒里·奎因": {
+  "en": "Ellery Queen",
+  "place": "纽约",
+  "figure": "queen",
+  "look": "戴无框夹鼻眼镜，手里一根细手杖。",
+  "look_en": "Rimless pince-nez and a light stick.",
+  "url": "https://standardebooks.org/ebooks/ellery-queen/the-roman-hat-mystery/text/chapter-2"
+ },
+ "珀文·米斯特里": {
+  "en": "Perveen Mistry",
+  "short": "珀文",
+  "place": "孟买",
+  "figure": "mistry",
+  "look": "孟买的女律师，按帕西人的习惯披纱丽，提着公文包出庭。",
+  "look_en": "A Bombay lawyer who drapes her sari in the Parsi style and carries a briefcase.",
+  "url": "https://mysteriesandmore.blogspot.com/2019/10/parsi-gara-saris-in-mistry-mysteries.html"
+ },
+ "陈查理": {
+  "en": "Charlie Chan",
+  "place": "檀香山",
+  "figure": "chan",
+  "look": "身材圆胖，走起路来却很轻盈。",
+  "look_en": "Very stout, yet remarkably light on his feet.",
+  "url": "https://www.gutenberg.org/ebooks/73771"
+ },
+ "李阿姨": {
+  "en": "Aunty Lee",
+  "place": "新加坡",
+  "figure": "lee",
+  "look": "新加坡娘惹菜馆的老板娘，爱打听，也爱喂饱别人。",
+  "look_en": "The owner of a Peranakan restaurant in Singapore, as fond of prying as of feeding people.",
+  "url": "https://en.wikipedia.org/wiki/Aunty_Lee%27s_Delights"
+ },
+ "西里医生": {
+  "en": "Dr Siri Paiboun",
+  "place": "万象",
+  "figure": "siri",
+  "look": "七十二岁才被派去当验尸官的老医生。",
+  "look_en": "An elderly doctor, made national coroner at seventy-two.",
+  "url": "https://en.wikipedia.org/wiki/The_Coroner%27s_Lunch"
+ },
+ "裴玄静": {
+  "en": "Pei Xuanjing",
+  "place": "长安",
+  "figure": "pei",
+  "look": "中唐时的女神探，专解藏在诗文书画里的谜。",
+  "look_en": "A woman detective of the Tang dynasty who solves riddles hidden in poems and calligraphy.",
+  "url": "https://sj.qq.com/bookdetail/8280731"
+ },
+ "狄公": {
+  "en": "Judge Dee",
+  "place": "广州",
+  "figure": "dee",
+  "look": "身材高大，一把引以为傲的长须。",
+  "look_en": "Tall and powerfully built, and proud of his long beard.",
+  "url": "https://en.wikipedia.org/wiki/Judge_Dee"
+ },
+ "沈冰月": {
+  "en": "Shen Bingyue",
+  "place": "上海",
+  "figure": "shen",
+  "look": "上海一家咖啡馆的店员，别人放过的细节，她会多看一眼。",
+  "look_en": "A Shanghai café assistant who notices the details other people let pass.",
+  "url": "https://book.douban.com/subject/27118271/"
+ },
+ "福邇": {
+  "en": "Fu Er",
+  "place": "香港",
+  "figure": "fuer",
+  "look": "清末香港的满洲神探，留着长辫。",
+  "look_en": "A Manchu detective in late Qing Hong Kong, his hair in a long queue.",
+  "url": "https://www.eslite.com/product/10012010302682511301005"
+ },
+ "刘湖兰": {
+  "en": "Liu Hulan",
+  "place": "长江三峡",
+  "figure": "liu",
+  "look": "公安部的女警官，聪明而不守成规。",
+  "look_en": "An inspector at the Ministry of Public Security, brilliant and unorthodox.",
+  "url": "https://en.wikipedia.org/wiki/Flower_Net"
+ },
+ "鲁平": {
+  "en": "Lu Ping",
+  "place": "上海",
+  "figure": "luping",
+  "look": "永远系一条红领带，左耳有颗红痣。",
+  "look_en": "Always in a red tie, with a red mole on his left ear.",
+  "url": "https://www.chinanews.com.cn/hb/2013/05-20/4836646.shtml"
+ },
+ "篠川栞子": {
+  "en": "Shioriko Shinokawa",
+  "short": "栞子",
+  "place": "镰仓",
+  "figure": "shioriko",
+  "look": "旧书店的年轻店主，黑色长发，戴眼镜，极怕生。",
+  "look_en": "The young owner of a second-hand bookshop, very shy, with long black hair and glasses.",
+  "url": "https://zh.moegirl.org.cn/%E7%AF%A0%E5%B7%9D%E6%A0%9E%E5%AD%90"
+ },
+ "明智小五郎": {
+  "en": "Kogoro Akechi",
+  "place": "东京",
+  "figure": "akechi",
+  "look": "初登场时一头乱发，穿旧棉布和服。",
+  "look_en": "Tousled hair and an old cotton kimono, when we first meet him.",
+  "url": "https://www.ndl.go.jp/kaleido/entry/35/3.html"
+ },
+ "凯什·布莱克贝尔": {
+  "en": "Cash Blackbear",
+  "short": "凯什",
+  "place": "法戈",
+  "figure": "cash",
+  "look": "十九岁的原住民姑娘，白天开卡车，晚上打台球。",
+  "look_en": "A nineteen-year-old Native American who drives trucks by day and shoots pool by night.",
+  "url": "https://www.penguinrandomhouse.com/books/705605/murder-on-the-red-river-by-marcie-r-rendon/"
+ },
+ "金田一耕助": {
+  "en": "Kosuke Kindaichi",
+  "place": "濑户内海",
+  "figure": "kindaichi",
+  "look": "乱蓬蓬的头发、变形的旧帽子和皱巴巴的和服。",
+  "look_en": "A bird’s nest of hair, a shapeless hat and a crumpled kimono.",
+  "url": "https://www.kadokawa.co.jp/topics/9260/"
+ },
+ "维罗妮卡·罗森塔尔": {
+  "en": "Verónica Rosenthal",
+  "short": "维罗妮卡",
+  "place": "布宜诺斯艾利斯",
+  "figure": "rosenthal",
+  "look": "三十岁上下的女记者，父亲是有名的法官，自己胆子大、爱喝波本。",
+  "look_en": "A bold journalist of about thirty, a judge’s daughter with a taste for bourbon.",
+  "url": "https://www.publishersweekly.com/9781912242191"
+ },
+ "京极堂": {
+  "en": "Kyogokudo",
+  "place": "箱根",
+  "figure": "kyogokudo",
+  "look": "总穿和服、板着脸看书的旧书店老板。",
+  "look_en": "A second-hand bookseller, always in a kimono and always scowling over a book.",
+  "url": "https://dic.pixiv.net/a/%E4%B8%AD%E7%A6%85%E5%AF%BA%E7%A7%8B%E5%BD%A6"
+ },
+ "安妮·玛丽·拉沃": {
+  "en": "Anne Marie Laveaud",
+  "short": "拉沃",
+  "place": "皮特尔角城",
+  "figure": "laveaud",
+  "look": "在瓜德罗普任职十多年的女法官，法国与阿尔及利亚背景。",
+  "look_en": "A French-Algerian judge who has worked in Guadeloupe for more than a decade.",
+  "url": "https://sohopress.com/books/the-honest-folk-of-guadeloupe/"
+ },
+ "艾玛·詹": {
+  "en": "Emma Djan",
+  "short": "艾玛",
+  "place": "阿克拉",
+  "figure": "djan",
+  "look": "二十六岁的阿克拉侦探，看着温和，骨子里很硬。",
+  "look_en": "A twenty-six-year-old Accra investigator, mild on the surface and tough underneath.",
+  "url": "https://www.bookreporter.com/reviews/the-missing-american-the-first-emma-djan-investigation"
+ },
+ "加贺恭一郎": {
+  "en": "Kyoichiro Kaga"
+ },
+ "御手洗洁": {
+  "en": "Kiyoshi Mitarai"
+ },
+ "岛田洁": {
+  "en": "Kiyoshi Shimada"
+ },
+ "阿尔卡季·伦科": {
+  "en": "Arkady Renko"
+ },
+ "帕克·派恩": {
+  "en": "Parker Pyne"
+ },
+ "陈爝": {
+  "en": "Chen Jue"
+ },
+ "呼延云": {
+  "en": "Huyan Yun"
+ },
+ "汤米与塔彭丝": {
+  "en": "Tommy and Tuppence"
+ },
+ "丽贝卡·马丁松": {
+  "en": "Rebecka Martinsson"
+ },
+ "诺维克": {
+  "en": "Gregori Nowek"
+ },
+ "波尼": {
+  "en": "Napoleon Bonaparte"
+ },
+ "布鲁莱": {
+  "en": "Cayetano Brulé"
+ },
+ "雷科夫": {
+  "en": "Alexei Lykov"
+ },
+ "佩拉吉娅修女": {
+  "en": "Sister Pelagia"
+ },
+ "布伦南": {
+  "en": "Temperance Brennan"
+ },
+ "罗斯特尼科夫": {
+  "en": "Porfiry Rostnikov"
+ },
+ "马蒂西": {
+  "en": "Matteesie Kitologitak"
+ },
+ "马修·凯夫": {
+  "en": "Matthew Cave"
+ },
+ "席尔瓦": {
+  "en": "Mario Silva"
+ },
+ "乔安妮·基尔本": {
+  "en": "Joanne Kilbourn"
+ },
+ "伊迪·基格拉图克": {
+  "en": "Edie Kiglatuk"
+ },
+ "克莱门特": {
+  "en": "Dan Clement"
+ },
+ "佩卡拉": {
+  "en": "Inspector Pekkala"
+ },
+ "艾米莉·坦佩斯特": {
+  "en": "Emily Tempest"
+ },
+ "扎伊采夫": {
+  "en": "Vasily Zaitsev"
+ },
+ "埃雷迪亚": {
+  "en": "Heredia"
+ },
+ "劳拉·巴迪亚": {
+  "en": "Laura Badía"
+ },
+ "高真": {
+  "en": "Go Jin"
+ },
+ "阿纳托": {
+  "en": "André Anato"
+ }
+}

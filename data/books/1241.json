@@ -1,0 +1,33 @@
+{
+  "id": 1241,
+  "title": "The Widows of Broome",
+  "author": "Arthur W. Upfield",
+  "year": 1950,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "小镇",
+    "连环案",
+    "原住民"
+  ],
+  "intro": "西北海岸的小镇布鲁姆，人人都知道别人家的事。两位迷人的寡妇先后遇害，现场却没有一点线索。波尼警探刚着手调查，凶手又动手了。",
+  "keys": "Bony Napoleon Bonaparte 布鲁姆",
+  "detective": "波尼",
+  "scenes": [
+    {
+      "place": "2075720",
+      "role": "寡妇接连遇害的海边小镇",
+      "grade": "出版方",
+      "source": "apple-1515690483",
+      "locator": "Broome is a little sun-drenched town"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

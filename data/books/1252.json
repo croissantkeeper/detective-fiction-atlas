@@ -1,0 +1,33 @@
+{
+  "id": 1252,
+  "title": "Los fuegos del pasado",
+  "author": "Ramón Díaz Eterovic",
+  "year": 2016,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "智利",
+  "tags": [
+    "私家侦探",
+    "寻人",
+    "旧事"
+  ],
+  "intro": "不爱出门的埃雷迪亚受朋友所托，南下宁静的小城比亚里卡，追查一桩非法收养。唯一的线索是一位退休助产士，而她不肯开口。",
+  "keys": "Heredia Villarrica 比亚里卡",
+  "detective": "埃雷迪亚",
+  "scenes": [
+    {
+      "place": "3868158",
+      "role": "线索所在的南方小城",
+      "grade": "出版方",
+      "source": "lom-fuegos",
+      "locator": "hermosa ciudad de Villarrica"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}
