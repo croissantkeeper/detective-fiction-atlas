@@ -367,7 +367,9 @@ def check_life(t):
     # 地图动效：减少动态效果时静止，打开后会动，目录里可以关掉，刷新后仍是关的
     frame = "document.querySelector('.life').toDataURL()"
     t.locator('.logo').click()
-    t.locator('.tools button', has_text='欧洲').click()
+    # 亚洲有好几条铁路，画面里总有火车；欧洲如今只剩洲际航线，飞机常在画外
+    t.locator('.continents select').select_option('亚洲')
+    t.wait_for_timeout(200)
     still = t.evaluate(frame)
     t.wait_for_timeout(500)
     assert t.evaluate(frame) == still
