@@ -1,0 +1,32 @@
+{
+  "id": 1211,
+  "title": "The Dead of Midnight",
+  "author": "Catherine Hunter",
+  "year": 2001,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "书中书",
+    "社区",
+    "连环案"
+  ],
+  "intro": "温尼伯一家咖啡馆的读书会发现，她们爱读的推理小说里的情节，正在自己安静的街区一桩桩变成真的。",
+  "keys": "Winnipeg Wolseley 温尼伯",
+  "scenes": [
+    {
+      "place": "6183235",
+      "role": "读书会所在的安静街区",
+      "grade": "出版方",
+      "source": "turnstone-midnight",
+      "locator": "Mystery Au Lait Cafe in Winnipeg"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

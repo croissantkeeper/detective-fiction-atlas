@@ -1,0 +1,40 @@
+{
+  "id": 1190,
+  "title": "Murder on the Trans-Siberian Express",
+  "author": "Stuart M. Kaminsky",
+  "year": 2001,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "俄罗斯",
+  "tags": [
+    "列车",
+    "铁路",
+    "警察"
+  ],
+  "intro": "一大笔钱要送往符拉迪沃斯托克，换一份沙皇时代的神秘文件。罗斯特尼科夫登上东行列车，留在莫斯科的部下则要对付连环杀手与绑架案。",
+  "keys": "Rostnikov 西伯利亚铁路 海参崴",
+  "detective": "罗斯特尼科夫",
+  "scenes": [
+    {
+      "place": "2013348",
+      "role": "交易文件的铁路终点",
+      "grade": "出版方",
+      "source": "apple-565965654",
+      "locator": "from Odessa to Vladivostok"
+    },
+    {
+      "place": "524901",
+      "role": "部下留守查案的城市",
+      "grade": "出版方",
+      "source": "apple-565965654",
+      "locator": "his subordinates in Moscow"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

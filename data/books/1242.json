@@ -1,0 +1,33 @@
+{
+  "id": 1242,
+  "title": "Man of Two Tribes",
+  "author": "Arthur W. Upfield",
+  "year": 1956,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "列车",
+    "沙漠",
+    "失踪"
+  ],
+  "intro": "一名女子穿着睡衣和拖鞋，从横穿纳拉伯平原的列车上走下去，从此不见踪影。波尼带着两头骆驼和一条狗，走进荒漠去找她。",
+  "keys": "Bony Napoleon Bonaparte Nullarbor 纳拉伯",
+  "detective": "波尼",
+  "scenes": [
+    {
+      "place": "Q381050",
+      "role": "列车穿越的荒漠",
+      "grade": "出版方",
+      "source": "apple-1515697478",
+      "locator": "crosses the Nullarbor Plain"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1205,
+  "title": "The Catastrophist",
+  "author": "Ronan Bennett",
+  "year": 1998,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "刚果民主共和国",
+  "tags": [
+    "记者",
+    "革命党",
+    "爱情"
+  ],
+  "intro": "1959年，记者吉莱斯皮追随恋人来到利奥波德维尔。她全心投入刚果的独立运动，他本想置身事外，却一步步卷了进去。",
+  "keys": "Léopoldville 利奥波德维尔 卢蒙巴",
+  "scenes": [
+    {
+      "place": "2314302",
+      "role": "独立前夜的利奥波德维尔",
+      "grade": "出版方",
+      "source": "apple-381462880",
+      "locator": "a journalist, is in Léopoldville"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1185,
+  "title": "红色宫殿",
+  "author": "June Hur",
+  "year": 2022,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "韩国",
+  "tags": [
+    "历史",
+    "宫廷",
+    "女性"
+  ],
+  "intro": "1758年，宫中医女贤儿的恩师被指一夜杀了四名女子。她决心为老师洗清嫌疑，暗中查访，线索却指向王世子。",
+  "keys": "June Hur 思悼世子 医女",
+  "scenes": [
+    {
+      "place": "1835848",
+      "role": "朝鲜王朝的都城与王宫",
+      "grade": "出版方",
+      "source": "apple-1554872635",
+      "locator": "daughters in the capital city"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；中文书名暂译",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1208,
+  "title": "Instruments of Darkness",
+  "author": "Robert Wilson",
+  "year": 1995,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "贝宁",
+  "tags": [
+    "失踪",
+    "腐败",
+    "跨国"
+  ],
+  "intro": "英国人梅德韦在贝宁替人跑腿办事。叙利亚富商托他找一名失踪的同胞，他循着踪迹追去，撞上了比眼前麻烦更危险的阴谋。",
+  "keys": "Bruce Medway 贝宁 科托努",
+  "scenes": [
+    {
+      "place": "Q962",
+      "role": "梅德韦替人办事的国家",
+      "grade": "出版方",
+      "source": "apple-1517952435",
+      "locator": "West African country of Benin"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

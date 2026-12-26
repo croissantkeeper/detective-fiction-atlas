@@ -1,0 +1,33 @@
+{
+  "id": 1200,
+  "title": "Sister Pelagia and the Black Monk",
+  "author": "Boris Akunin",
+  "year": 2001,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "俄罗斯",
+  "tags": [
+    "修女",
+    "修道院",
+    "岛屿"
+  ],
+  "intro": "半夜，一名修士惊慌地来报：湖中修道院岛上出了怪事。主教不许女人前去，派去的人却接连出事，佩拉吉娅修女决定自己走一趟。",
+  "keys": "Pelagia New Ararat 新阿拉拉特",
+  "detective": "佩拉吉娅修女",
+  "scenes": [
+    {
+      "place": "scene-1200-新阿拉拉特修道院岛",
+      "role": "黑衣修士出没的修道院岛",
+      "grade": "出版方",
+      "source": "apple-421647525",
+      "locator": "island monastery of New Ararat"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

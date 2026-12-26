@@ -1,0 +1,32 @@
+{
+  "id": 1217,
+  "title": "One for the Rock",
+  "author": "Kevin Major",
+  "year": 2018,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "旅行团",
+    "海岸",
+    "幽默"
+  ],
+  "intro": "导游塞巴斯蒂安带团走圣约翰斯港口的悬崖，一名游客坠亡。凶手就在团里，而负责查案的警察正和他前妻交往。",
+  "keys": "Sebastian Synard Newfoundland 纽芬兰 圣约翰斯",
+  "scenes": [
+    {
+      "place": "6324733",
+      "role": "港口旁的悬崖步道",
+      "grade": "出版方",
+      "source": "apple-1455505136",
+      "locator": "the cliffs of St. John's harbour"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

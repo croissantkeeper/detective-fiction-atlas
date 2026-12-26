@@ -1,0 +1,33 @@
+{
+  "id": 1254,
+  "title": "The Ways of Evil Men",
+  "author": "Leighton Gage",
+  "year": 2014,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "雨林",
+    "原住民",
+    "毒杀"
+  ],
+  "intro": "帕拉州雨林里，四十一人的部落一下子死了三十九人，像是中毒。镇上没人在意，只有部落联络官在奔走，席尔瓦警长奉命赶来。",
+  "keys": "Mario Silva Awana Amazon 亚马孙",
+  "detective": "席尔瓦",
+  "scenes": [
+    {
+      "place": "Q39517",
+      "role": "部落居住的雨林",
+      "grade": "出版方",
+      "source": "soho-evilmen",
+      "locator": "the Brazilian state of Pará"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

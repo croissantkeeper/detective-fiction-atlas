@@ -1,0 +1,33 @@
+{
+  "id": 1247,
+  "title": "Sur le ciel effondré",
+  "author": "Colin Niel",
+  "year": 2018,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "法属圭亚那",
+  "tags": [
+    "原住民",
+    "河流",
+    "女警"
+  ],
+  "intro": "立过功的女宪兵昂热利克调回河流上游的故乡马里帕苏拉。她在这里长大，如今却像外人；这时，上游原住民村庄传来了坏消息。",
+  "keys": "Blakaman Anato Guyane Wayana 马里帕苏拉",
+  "detective": "阿纳托",
+  "scenes": [
+    {
+      "place": "3380994",
+      "role": "马罗尼河上游的故乡",
+      "grade": "出版方",
+      "source": "rouergue-ciel",
+      "locator": "un poste à Maripasoula"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

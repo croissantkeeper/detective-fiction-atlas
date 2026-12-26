@@ -22,6 +22,7 @@
 | `data/sources.json` | 出处链接与抓取记录，被场景引用 |
 | `data/aliases.json` | 作家和侦探的检索别名 |
 | `data/names.json` | 作家的西文名，显示在中文名旁，也用于英文版 |
+| `data/detectives.json` | 侦探的西文名；有小剪影的另写据点、外形说明与出处 |
 | `data/spots.json` | 城市街区图上的街区、坐标与出处，被场景的 `spot` 引用 |
 | `data/english/` | 英文版的简介、暂译书名、地点说明、标签和专题 |
 | `data/topics/名称.json` | 专题：导语、时代与风貌、书单，每次发布可添新 |

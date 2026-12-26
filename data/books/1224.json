@@ -1,0 +1,33 @@
+{
+  "id": 1224,
+  "title": "The Bone Seeker",
+  "author": "M. J. McGrath",
+  "year": 2014,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "北极",
+    "原住民",
+    "环境"
+  ],
+  "intro": "北极的夏天，太阳不落。代课老师伊迪在一片有毒的湖里发现自己学生的尸体，她答应女孩的因纽特家人，一定查出真相。",
+  "keys": "Edie Kiglatuk Inuit 因纽特",
+  "detective": "伊迪·基格拉图克",
+  "scenes": [
+    {
+      "place": "Q764146",
+      "role": "伊迪代课的北极小镇",
+      "grade": "出版方",
+      "source": "apple-731073399",
+      "locator": "summer school teacher in the Canadian arctic"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

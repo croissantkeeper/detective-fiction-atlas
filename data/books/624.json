@@ -13,9 +13,10 @@
   ],
   "intro": "一架小飞机在西北地区失踪，不久又有原住民活动家遇害。因纽特警探马蒂西怀疑，两件事出自同一伙人之手。",
   "keys": "Matteesie Northwest Territories Inuit",
+  "detective": "马蒂西",
   "scenes": [
     {
-      "place": "scene-624-加拿大西北地区",
+      "place": "Q2007",
       "role": "北极圈内",
       "grade": "出版方",
       "source": "apple-murder-in-a-cold-climate",

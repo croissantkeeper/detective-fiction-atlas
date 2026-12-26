@@ -1,0 +1,33 @@
+{
+  "id": 1166,
+  "title": "物种起源",
+  "en": "The Good Son",
+  "author": "丁柚井",
+  "year": 2016,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "韩国",
+  "tags": [
+    "心理悬疑",
+    "家庭",
+    "记忆"
+  ],
+  "intro": "清晨，二十六岁的有真被血腥味惊醒，在首尔的复式公寓里发现母亲遇害。他有癫痫病史，对昨夜几乎什么都不记得。",
+  "keys": "종의 기원 정유정 善良的儿子",
+  "scenes": [
+    {
+      "place": "1835848",
+      "role": "母亲遇害的复式公寓",
+      "grade": "出版方",
+      "source": "apple-1281341553",
+      "locator": "their stylish Seoul duplex"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

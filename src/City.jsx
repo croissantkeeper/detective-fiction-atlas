@@ -9,7 +9,7 @@ export {spots}
 export const cities=data
 const paths=Object.fromEntries(Object.entries(data).map(([k,v])=>[k,Object.fromEntries(['land','water','park','main','minor','rail'].filter(n=>v[n]).map(n=>[n,new Path2D(v[n])]))]))
 const both=(zh,e)=>en?e:<>{zh}<i lang="en">{e}</i></>
-export default function City({name,books,rest,spot,onPick,onRest,close,night,year}){
+export default function City({still,name,books,rest,spot,onPick,onRest,close,night,year}){
  const town=data[name],[x0,y0,x1,y1]=town.box,ratio=1/Math.cos((y0+y1)/2*Math.PI/180),era=eraOf(year)
  const ref=useRef(),drag=useRef({}),sheet=useRef({}),[[w,h],resize]=useState([1000,700]),[cam,set]=useState(null)
  const mobile=w<=760,left=mobile?0:Math.max(360,Math.min(w*.3,396))
@@ -64,6 +64,7 @@ export default function City({name,books,rest,spot,onPick,onRest,close,night,yea
  drag.current[e.pointerId]=[e.clientX,e.clientY]}
  return <div className="atlas town" onWheel={e=>zoom(e.deltaY<0?1.22:.82,e.clientX,e.clientY-ref.current.getBoundingClientRect().top)}>
  <canvas ref={ref} onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);drag.current[e.pointerId]=[e.clientX,e.clientY]}} onPointerMove={move} onLostPointerCapture={e=>delete drag.current[e.pointerId]} onDoubleClick={e=>zoom(2,e.clientX,e.nativeEvent.offsetY)}/>
+ {name==='伦敦'&&<div className={'fog'+(still?' still':'')} aria-hidden="true"><i/><i/></div>}
  {texts.map(m=><span key={m.zh+m.x} className={'geo '+({river:'river',park:'park'}[m.kind]||'line')} style={{left:m.x,top:m.y}}>{both(m.zh,m.e)}</span>)}
  <div className="era">{en?town.en:name}{!en&&<i lang="en">{town.en}</i>}<small>{tr('街道是今天的样子','Streets as they are today')}</small></div>
  {groups.map(({x,y,items,named})=>{const [k]=items[0],p=spots[k],all=[...new Set(items.flatMap(i=>i[1]))],title=items.map(i=>en?spots[i[0]].en:spots[i[0]].name).join(tr('、',', '))

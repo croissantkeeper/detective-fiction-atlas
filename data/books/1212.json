@@ -1,0 +1,32 @@
+{
+  "id": 1212,
+  "title": "A Criminal to Remember",
+  "author": "Michael Van Rooy",
+  "year": 2010,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "选举",
+    "幽默",
+    "骗局"
+  ],
+  "intro": "金盆洗手的蒙蒂在温尼伯带孩子，如今又出来竞选警务委员会主席。有人花钱要他输，有人花更多钱要他赢，家里还来了怪礼物。",
+  "keys": "Monty Haaviko Winnipeg 温尼伯",
+  "scenes": [
+    {
+      "place": "6183235",
+      "role": "前科犯参选的城市",
+      "grade": "出版方",
+      "source": "turnstone-criminal",
+      "locator": "Winnipeg's favourite househusband"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

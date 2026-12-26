@@ -1,0 +1,33 @@
+{
+  "id": 1176,
+  "title": "破果",
+  "en": "The Old Woman with the Knife",
+  "author": "具竝模",
+  "year": 2013,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "韩国",
+  "tags": [
+    "杀手",
+    "女性",
+    "黑色小说"
+  ],
+  "intro": "六十多岁的“爪角”当了四十多年杀手，身手和记性都不如从前，同行也不再把她当回事。可她心里，开始有了想守护的人。",
+  "keys": "파과 구병모 爪角 Hornclaw",
+  "scenes": [
+    {
+      "place": "scene-1176-杀手的晚年",
+      "role": "老去的女杀手独自生活",
+      "grade": "出版方",
+      "source": "aladin-337280601",
+      "locator": "60대 여성 킬러"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

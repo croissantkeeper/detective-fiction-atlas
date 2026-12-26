@@ -1,0 +1,33 @@
+{
+  "id": 1164,
+  "title": "七年之夜",
+  "en": "Seven Years of Darkness",
+  "author": "丁柚井",
+  "year": 2011,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "韩国",
+  "tags": [
+    "水库",
+    "父子",
+    "心理悬疑"
+  ],
+  "intro": "世灵湖那一夜之后，少年瑞元一直背着“杀人犯之子”的名声四处漂泊。七年过去，一只没有寄件人的箱子送到，里面的小说写着当晚的经过。",
+  "keys": "7년의 밤 정유정 世灵湖",
+  "scenes": [
+    {
+      "place": "scene-1164-世灵湖",
+      "role": "灾难发生的水库",
+      "grade": "出版方",
+      "source": "aladin-9886703",
+      "locator": "세령호의 재앙이라 불리는"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1237,
+  "title": "Gunshot Road",
+  "author": "Adrian Hyland",
+  "year": 2010,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "原住民",
+    "沙漠",
+    "女警"
+  ],
+  "intro": "艾米莉回到故乡当上原住民社区警察，头一件差事就是路边酒馆的命案。搭档认定案情清楚，她却不信父亲的那位老友会杀人。",
+  "keys": "Emily Tempest Northern Territory 北领地",
+  "detective": "艾米莉·坦佩斯特",
+  "scenes": [
+    {
+      "place": "Q18103669",
+      "role": "内陆公路旁的酒馆",
+      "grade": "出版方",
+      "source": "soho-gunshot",
+      "locator": "After leaving the Australian Outback"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

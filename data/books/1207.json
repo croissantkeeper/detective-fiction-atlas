@@ -1,0 +1,32 @@
+{
+  "id": 1207,
+  "title": "Tram 83",
+  "author": "Fiston Mwanza Mujila",
+  "year": 2014,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "刚果民主共和国",
+  "tags": [
+    "夜生活",
+    "矿山",
+    "音乐"
+  ],
+  "intro": "脱离国家的矿业城市里，只有一家夜总会“83号电车”。从欧洲归来的作家与做黑市买卖的老友在这里重逢，身边全是淘金客。",
+  "keys": "Lubumbashi 刚果 夜总会",
+  "scenes": [
+    {
+      "place": "scene-1207-83号电车夜总会",
+      "role": "矿城里唯一的夜总会",
+      "grade": "出版方",
+      "source": "apple-1018663249",
+      "locator": "the only nightclub, the Tram 83"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

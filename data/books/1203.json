@@ -1,0 +1,32 @@
+{
+  "id": 1203,
+  "title": "Bukavu Blues",
+  "author": "Peter Lewenstein",
+  "year": 2022,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "刚果民主共和国",
+  "tags": [
+    "连环案",
+    "矿山",
+    "战乱"
+  ],
+  "intro": "刚果东部接连有人被杀，死者都与稀有矿产的买卖有关。人权工作者帕特里斯追查下去，走进了撕裂国家的冲突中心。",
+  "keys": "Bukavu 布卡武 Patrice Le Congo",
+  "scenes": [
+    {
+      "place": "217831",
+      "role": "矿产买卖牵出的连环命案",
+      "grade": "出版方",
+      "source": "abc-bukavu",
+      "locator": "In Bukavu Blues, a series of killings in eastern Congo"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

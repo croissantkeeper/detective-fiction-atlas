@@ -1,0 +1,40 @@
+{
+  "id": 1240,
+  "title": "Clear to the Horizon",
+  "author": "Dave Warner",
+  "year": 2017,
+  "region": "大洋洲",
+  "continent": "大洋洲",
+  "country": "澳大利亚",
+  "tags": [
+    "冷案",
+    "失踪",
+    "私家侦探"
+  ],
+  "intro": "世纪之交，珀斯夜店外接连有三名女子失踪，案子一直没破。十七年后，私家侦探受托寻找失踪的矿业富商之女，在布鲁姆又碰上了当年的线索。",
+  "keys": "Snowy Lane Dan Clement Claremont 珀斯 布鲁姆",
+  "detective": "克莱门特",
+  "scenes": [
+    {
+      "place": "2063523",
+      "role": "三名女子失踪的夜店外",
+      "grade": "出版方",
+      "source": "apple-1260721415",
+      "locator": "the Perth suburb of Claremont"
+    },
+    {
+      "place": "2075720",
+      "role": "旧案线索重现之处",
+      "grade": "出版方",
+      "source": "apple-1260721415",
+      "locator": "the tropical town of Broome"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

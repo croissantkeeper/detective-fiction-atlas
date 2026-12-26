@@ -1,0 +1,33 @@
+{
+  "id": 1214,
+  "title": "Verdict in Blood",
+  "author": "Gail Bowen",
+  "year": 1998,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "法官",
+    "业余侦探",
+    "女性"
+  ],
+  "intro": "以重判闻名的女法官死在里贾纳的公园里。遇害前一晚，她还请乔安妮的老友评估自己的神志；如今，两份遗嘱该认哪一份成了难题。",
+  "keys": "Joanne Kilbourn Regina 里贾纳",
+  "detective": "乔安妮·基尔本",
+  "scenes": [
+    {
+      "place": "6119109",
+      "role": "法官陈尸的公园",
+      "grade": "出版方",
+      "source": "apple-423222269",
+      "locator": "visiting her in Regina, Saskatchewan"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

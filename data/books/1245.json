@@ -1,0 +1,33 @@
+{
+  "id": 1245,
+  "title": "Ce qui reste en forêt",
+  "author": "Colin Niel",
+  "year": 2013,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "法属圭亚那",
+  "tags": [
+    "雨林",
+    "科学侦查",
+    "黄金"
+  ],
+  "intro": "亚马孙雨林的科考站有人失踪，宪兵循着敲树声找到一具尸体，死者肺里却灌满了水。不远处，还有一处非法淘金的工地。",
+  "keys": "Anato Guyane 雨林 科考站",
+  "detective": "阿纳托",
+  "scenes": [
+    {
+      "place": "scene-1245-雅皮尼科考站",
+      "role": "雨林深处的科考站",
+      "grade": "出版方",
+      "source": "rouergue-foret",
+      "locator": "station scientifique de Japigny"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

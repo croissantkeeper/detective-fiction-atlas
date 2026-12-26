@@ -1,0 +1,33 @@
+{
+  "id": 1230,
+  "title": "Meurtres sur la Banquise",
+  "en": "Seven Graves, One Winter",
+  "author": "Christoffer Petersen",
+  "year": 2018,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "格陵兰（丹）",
+  "tags": [
+    "极地",
+    "警察",
+    "航海"
+  ],
+  "intro": "提早退休的警察马拉策搬到北极小村伊努苏克，一艘探险游艇却漂到冰缘，甲板上血迹成冰，舱里有三人昏迷，还有人不见了。",
+  "keys": "Maratse Greenland Inussuk 格陵兰 马拉策",
+  "scenes": [
+    {
+      "place": "scene-1230-伊努苏克村",
+      "role": "游艇漂来的北极小村",
+      "grade": "出版方",
+      "source": "apple-6471125706",
+      "locator": "village arctique isolé d'Inussuk"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

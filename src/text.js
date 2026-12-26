@@ -1,9 +1,11 @@
 // 按界面语言取文字。英文来自 data/english/，由 scripts/data.py 合成 src/english.json；缺英文时退回中文。
 import E from './english.json'
 import names from '../data/names.json'
+import sleuths from '../data/detectives.json'
 import {en} from './lang'
 const pick=k=>s=>en&&E[k][s]||s
 export const tag=pick('tags'),kind=pick('kinds'),country=pick('countries'),role=pick('roles'),place=pick('places'),author=a=>en&&names[a]||a
+export const detective=d=>en&&sleuths[d]?.en||d
 export const title=b=>en?b.en||E.books[b.id]?.title||b.title:b.title
 export const intro=b=>en&&E.books[b.id]?.intro||b.intro||b.keys
 // 没有查到正式英译本的，书名是本站暂译

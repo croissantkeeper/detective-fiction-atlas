@@ -1,0 +1,32 @@
+{
+  "id": 1227,
+  "title": "The Big Empty",
+  "author": "Stan Jones & Patricia Watts",
+  "year": 2018,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "美国",
+  "tags": [
+    "北极",
+    "飞机",
+    "小镇"
+  ],
+  "intro": "一架小飞机在布鲁克斯山脉上空耗尽燃油坠毁，机上的未婚夫妻双双遇难。内森原以为是意外，查下去才知道有人动了手脚。",
+  "keys": "Nathan Active Alaska 阿拉斯加",
+  "scenes": [
+    {
+      "place": "Q929910",
+      "role": "小飞机坠毁的山脊",
+      "grade": "出版方",
+      "source": "soho-bigempty",
+      "locator": "a flight over the Brooks Range"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

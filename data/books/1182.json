@@ -1,0 +1,33 @@
+{
+  "id": 1182,
+  "title": "晚安，妈妈",
+  "en": "The Only Child",
+  "author": "徐美爱",
+  "year": 2010,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "韩国",
+  "tags": [
+    "犯罪心理",
+    "连环案",
+    "家庭"
+  ],
+  "intro": "从不受访的连环杀手点名要见犯罪心理学者善京，而她从没见过他。同一时间，丈夫前妻的女儿夏英搬进了家门。",
+  "keys": "잘 자요 엄마 서미애 夏英",
+  "scenes": [
+    {
+      "place": "scene-1182-关押杀手的看守所",
+      "role": "杀手点名会面之处",
+      "grade": "出版方",
+      "source": "aladin-170131178",
+      "locator": "구치소에 수감중인"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

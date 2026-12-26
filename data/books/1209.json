@@ -1,0 +1,32 @@
+{
+  "id": 1209,
+  "title": "The Eye of the Leopard",
+  "author": "Henning Mankell",
+  "year": 1990,
+  "region": "非洲",
+  "continent": "非洲",
+  "country": "赞比亚",
+  "tags": [
+    "殖民地",
+    "心理",
+    "移民"
+  ],
+  "intro": "七十年代，瑞典人汉斯来到独立不久的赞比亚，本想短住，却留了下来。传言有人披着豹皮集结，脆弱的平静随时会破裂。",
+  "keys": "曼凯尔 Leopardens öga 赞比亚",
+  "scenes": [
+    {
+      "place": "Q953",
+      "role": "独立之初，瑞典人留下来的国家",
+      "grade": "出版方",
+      "source": "apple-395477334",
+      "locator": "Hans Olofson arrives in Zambia"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

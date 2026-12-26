@@ -1,0 +1,34 @@
+{
+  "id": 1250,
+  "title": "La oscura memoria de las armas",
+  "en": "Dark Echoes of the Past",
+  "author": "Ramón Díaz Eterovic",
+  "year": 2008,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "智利",
+  "tags": [
+    "私家侦探",
+    "独裁",
+    "记忆"
+  ],
+  "intro": "五十多岁的私家侦探埃雷迪亚没有案子可查，直到女友带来一桩命案：一个男人无缘无故被杀。他在圣地亚哥的酒吧间走访，碰到了独裁年代的旧伤。",
+  "keys": "Heredia Santiago 圣地亚哥",
+  "detective": "埃雷迪亚",
+  "scenes": [
+    {
+      "place": "3871336",
+      "role": "侦探走访的酒吧与旧旅馆",
+      "grade": "出版方",
+      "source": "lom-oscura",
+      "locator": "paseos por un Santiago"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

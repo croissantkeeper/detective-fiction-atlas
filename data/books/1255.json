@@ -1,0 +1,39 @@
+{
+  "id": 1255,
+  "title": "Longe de Manaus",
+  "author": "Francisco José Viegas",
+  "year": 2005,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "巴西",
+  "tags": [
+    "警探",
+    "跨国",
+    "移民"
+  ],
+  "intro": "波尔图的公寓里死了一个没人认识的男人。警探海梅·拉莫斯一路追查到巴西与安哥拉，马瑙斯只是其中一段遥远的回声。",
+  "keys": "Jaime Ramos Manaus 马瑙斯 波尔图",
+  "scenes": [
+    {
+      "place": "3663517",
+      "role": "追查抵达的雨林城市",
+      "grade": "出版方",
+      "source": "record-manaus",
+      "locator": "da Manaus contemporânea"
+    },
+    {
+      "place": "2735943",
+      "role": "发现无名死者的公寓",
+      "grade": "出版方",
+      "source": "record-manaus",
+      "locator": "num apartamento do Porto"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

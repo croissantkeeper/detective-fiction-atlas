@@ -13,9 +13,10 @@
   ],
   "intro": "去西伯利亚小镇查案的官员，自己反被冰锥刺死。罗斯特尼科夫奉命前往，上级却只许他查一桩，不许过问另一桩。",
   "keys": "Porfiry Rostnikov Siberia",
+  "detective": "罗斯特尼科夫",
   "scenes": [
     {
-      "place": "scene-733-西伯利亚小镇",
+      "place": "Q5428",
       "role": "官员遇刺处",
       "grade": "出版方",
       "source": "apple-a-cold-red-sunrise",

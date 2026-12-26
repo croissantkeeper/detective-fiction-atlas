@@ -1,0 +1,32 @@
+{
+  "id": 1231,
+  "title": "Hollendergraven",
+  "author": "Monica Kristensen",
+  "year": 2007,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "挪威",
+  "tags": [
+    "极地",
+    "小镇",
+    "旧事"
+  ],
+  "intro": "斯瓦尔巴一座古老的荷兰人墓里，多出一颗刚割下的头颅。岛上没有人失踪，于是人人都成了嫌疑人。",
+  "keys": "Svalbard Longyearbyen 斯瓦尔巴 朗伊尔城",
+  "scenes": [
+    {
+      "place": "2729907",
+      "role": "人人都有嫌疑的北极小城",
+      "grade": "出版方",
+      "source": "press-hollender",
+      "locator": "sysselmannskontoret i Longyearbyen"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处；首发年待核",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1167,
+  "title": "杀人者的记忆法",
+  "en": "Diary of a Murderer",
+  "author": "金英夏",
+  "year": 2013,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "韩国",
+  "tags": [
+    "杀手",
+    "记忆",
+    "心理悬疑"
+  ],
+  "intro": "退休多年的连环杀手得了阿尔茨海默病，记忆一天天消失。为了救女儿，他打算趁自己还记得，完成最后一次杀人。",
+  "keys": "살인자의 기억법 김영하",
+  "scenes": [
+    {
+      "place": "scene-1167-杀人者的记忆",
+      "role": "与遗忘赛跑的内心战场",
+      "grade": "出版方",
+      "source": "aladin-28596530",
+      "locator": "점점 사라져가는 기억과"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

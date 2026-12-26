@@ -1,0 +1,32 @@
+{
+  "id": 1216,
+  "title": "Fall from Grace",
+  "author": "Wayne Arthurson",
+  "year": 2011,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "记者",
+    "原住民",
+    "连环案"
+  ],
+  "intro": "埃德蒙顿的记者利奥嗜赌，几乎失去了一切。警察让他看了田里一具原住民少女的遗体，他追着写下去，发现失踪的女子不止她一个。",
+  "keys": "Leo Desroches Edmonton 埃德蒙顿 L’Automne de la disgrâce",
+  "scenes": [
+    {
+      "place": "5946768",
+      "role": "记者追查旧案的城市",
+      "grade": "出版方",
+      "source": "apple-6741597165",
+      "locator": "Edmonton Journal"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

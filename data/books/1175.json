@@ -1,0 +1,33 @@
+{
+  "id": 1175,
+  "title": "谋略者",
+  "en": "The Plotters",
+  "author": "金彦洙",
+  "year": 2010,
+  "region": "亚洲",
+  "continent": "亚洲",
+  "country": "韩国",
+  "tags": [
+    "杀手",
+    "黑色小说",
+    "幻想"
+  ],
+  "intro": "另一个首尔里，每桩暗杀背后都有一位“设计者”。在杀手图书馆长大的来生只管照做，直到他开始想知道是谁在下命令。",
+  "keys": "설계자들 김언수 设计者 来生",
+  "scenes": [
+    {
+      "place": "1835848",
+      "role": "杀手公会争夺的架空首尔",
+      "grade": "出版方",
+      "source": "apple-1381159260",
+      "locator": "set in an alternate Seoul"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

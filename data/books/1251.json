@@ -1,0 +1,33 @@
+{
+  "id": 1251,
+  "title": "Nadie sabe más que los muertos",
+  "author": "Ramón Díaz Eterovic",
+  "year": 1993,
+  "region": "南美洲",
+  "continent": "南美洲",
+  "country": "智利",
+  "tags": [
+    "私家侦探",
+    "独裁",
+    "寻人"
+  ],
+  "intro": "一对老夫妇想找回外孙：孩子生在独裁年代的拘押所里，母亲至今下落不明。侦探埃雷迪亚走上圣地亚哥街头，重翻国家的旧账。",
+  "keys": "Heredia Santiago 圣地亚哥 失踪者",
+  "detective": "埃雷迪亚",
+  "scenes": [
+    {
+      "place": "3871336",
+      "role": "寻找失踪孩子的城市",
+      "grade": "出版方",
+      "source": "lom-muertos",
+      "locator": "transita por las calles de Santiago"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

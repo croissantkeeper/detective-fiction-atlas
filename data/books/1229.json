@@ -1,0 +1,33 @@
+{
+  "id": 1229,
+  "title": "Cold Fear",
+  "author": "Mads Peder Nordbo",
+  "year": 2018,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "格陵兰（丹）",
+  "tags": [
+    "极地",
+    "实验",
+    "旧案"
+  ],
+  "intro": "妹妹失踪，只在废弃小屋里留下血迹。记者马修追查父亲当年的旧事：一名驻格陵兰的美国士兵，一项致命的秘密实验。",
+  "keys": "Kold angst Nuuk Greenland 努克 格陵兰",
+  "detective": "马修·凯夫",
+  "scenes": [
+    {
+      "place": "3421319",
+      "role": "图帕尔纳克赶回的城市",
+      "grade": "出版方",
+      "source": "text-coldfear",
+      "locator": "returns to Nuuk"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

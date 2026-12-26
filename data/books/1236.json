@@ -1,0 +1,32 @@
+{
+  "id": 1236,
+  "title": "Snow Angels",
+  "author": "James Thompson",
+  "year": 2010,
+  "region": "欧洲",
+  "continent": "欧洲",
+  "country": "芬兰",
+  "tags": [
+    "极夜",
+    "警察办案",
+    "婚姻"
+  ],
+  "intro": "圣诞前两周，芬兰拉普兰沉入极夜与严寒。雪地里发现一名索马里女子的尸体，而在这个惯于沉默的地方，警探瓦拉很难问出实话。",
+  "keys": "Kari Vaara Lumienkelit 拉普兰 芬兰",
+  "scenes": [
+    {
+      "place": "Q5700",
+      "role": "极夜里的雪原",
+      "grade": "出版方",
+      "source": "prh-snowangels",
+      "locator": "falls upon Finnish Lapland"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

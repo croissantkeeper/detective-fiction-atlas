@@ -80,12 +80,39 @@ export function glide(canvas,shot,a,b){
  canvas.after(shot)
  const runs=[canvas.animate(frames.map(f=>({transformOrigin:'0 0',transform:css(f.now)})),time),
  shot.animate(frames.map(f=>({transformOrigin:'0 0',transform:css(f.old),opacity:Math.max(0,Math.min(1,(end-f.p)/(end-start)))})),time)]
- for(const el of canvas.parentNode.querySelectorAll('.pin,.geo,.door')){
+ for(const el of canvas.parentNode.querySelectorAll('.pin,.geo,.door,.sleuth')){
  const x=parseFloat(el.style.left),y=parseFloat(el.style.top)
  runs.push(el.animate(frames.map(f=>({translate:`${f.now[0]*x+f.now[2]-x}px ${f.now[1]*y+f.now[3]-y}px`})),time))
  runs.push(el.animate([{opacity:0},{opacity:0,offset:.25},{}],time))
  }
+ // 红线跟着新画面一起推拉
+ for(const el of canvas.parentNode.querySelectorAll('.threads'))runs.push(el.animate(frames.map(f=>({transformOrigin:'0 0',transform:css(f.now)})),time))
  shot.run=runs[1] // 同一张旧画面可能被下一次推拉接着用，只由最后一次收走
  runs[1].finished.catch(()=>{}).then(()=>{if(shot.run===runs[1])shot.remove()})
  return{stop:()=>runs.forEach(r=>r.cancel())}
+}
+
+// 雾的纹理：两张分形噪声，只生成一次，放大后就是一缕一缕的
+const wisp=(seed,[r,g,b])=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320"><filter id="f" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".007 .015" numOctaves="4" seed="${seed}"/><feColorMatrix values="0 0 0 0 ${r} 0 0 0 0 ${g} 0 0 0 0 ${b} 4.200 0 0 0 -1.750"/></filter><rect width="480" height="320" filter="url(#f)"/></svg>`)}")`
+// 迷雾转场：在切换之前调用。给旧地图留一张影子，雾合拢时推近（返回时退远）并隐去，新地图在雾后面已经就位。
+export function mist(place){
+ const map=document.querySelector('main>.atlas');if(!map||calm())return
+ const main=map.parentNode,box=map.getBoundingClientRect(),into=!!place
+ for(const x of main.querySelectorAll(':scope>.mist'))x.remove()
+ const old=map.cloneNode(true),from=map.querySelectorAll('canvas');old.querySelectorAll('canvas').forEach((c,i)=>c.getContext('2d').drawImage(from[i],0,0))
+ old.querySelectorAll('.zoom,.leave,.shot').forEach(x=>x.remove())
+ // 朝要去的城市推近；画面里没有它时朝中间
+ const at=(into&&map.querySelector(`.door[data-place="${place}"]`)||map.querySelector('.pin.chosen'))?.getBoundingClientRect(),x=at?at.x+at.width/2-box.x:box.width*.6,y=at?at.y+at.height/2-box.y:box.height/2
+ const el=document.createElement('div');el.className='mist';el.inert=true;el.setAttribute('aria-hidden','true');el.append(old)
+ const night=!!main.closest('.night'),all=into?1700:1250,run=(o,frames,extra)=>o.animate(frames,{duration:all,fill:'both',easing:'linear',...extra})
+ old.style.height=box.height+'px';old.style.transformOrigin=`${x}px ${y}px`
+ run(old,[{scale:1,opacity:1,easing:'cubic-bezier(.5,0,.8,.6)'},{opacity:1,offset:.3},{scale:into?1.9:.82,opacity:0,offset:.44},{scale:into?1.9:.82,opacity:0}])
+ const layer=(name,frames,style={})=>{const o=document.createElement('i');o.className=name;Object.assign(o.style,style);el.append(o);run(o,frames);return o}
+ // 一圈雾先向城市合拢，满屏时换图，再从那里散开；两层深浅不同的雾缕一左一右飘过
+ const veil=layer('ring',[{scale:7,opacity:0,easing:'cubic-bezier(.2,.7,.5,1)'},{opacity:1,offset:.14},{scale:1,opacity:1,offset:.38},{scale:1,opacity:1,offset:.46,easing:'cubic-bezier(.5,0,.8,.5)'},{opacity:1,offset:.8},{scale:8,opacity:0}])
+ veil.style.setProperty('--x',x+'px');veil.style.setProperty('--y',y+'px');veil.style.transformOrigin=`${x}px ${y}px`
+ layer('haze',[{opacity:0},{opacity:0,offset:.24},{opacity:1,offset:.38},{opacity:1,offset:.46},{opacity:0,offset:.62},{opacity:0}])
+ for(const [seed,shade,side] of [[4,night?[.13,.14,.15]:[.72,.77,.79],1],[11,night?[.36,.38,.4]:[1,1,1],-1]])
+ layer('wisp',[{translate:`${side*30}% ${side*4}%`,scale:1.3,opacity:0,easing:'cubic-bezier(.3,.6,.5,1)'},{opacity:1,offset:.2},{translate:`${side*5}% 0`,scale:1.05,opacity:1,offset:.42,easing:'ease-in-out'},{opacity:.9,offset:.66},{translate:`${side*-26}% ${side*-5}%`,scale:into?1.8:1.4,opacity:0}],{backgroundImage:wisp(seed,shade)})
+ main.append(el);setTimeout(()=>el.remove(),all+60)
 }

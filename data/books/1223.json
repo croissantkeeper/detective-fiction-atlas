@@ -1,0 +1,33 @@
+{
+  "id": 1223,
+  "title": "The Shaman's Knife",
+  "author": "Scott Young",
+  "year": 1993,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "北极",
+    "原住民",
+    "骑警"
+  ],
+  "intro": "北极发生了一桩双重命案，唯一的目击者是骑警马蒂西的母亲。他自己也是因纽特人，这回要靠一位萨满帮忙，抢在凶手之前查清真相。",
+  "keys": "Matteesie Kitologitak Inuit 因纽特",
+  "detective": "马蒂西",
+  "scenes": [
+    {
+      "place": "Q764146",
+      "role": "双重命案发生的北方",
+      "grade": "出版方",
+      "source": "apple-819358997",
+      "locator": "the \"great brain of Arctic crime,\""
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

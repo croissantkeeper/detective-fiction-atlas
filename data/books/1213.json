@@ -1,0 +1,32 @@
+{
+  "id": 1213,
+  "title": "Polar Circus",
+  "author": "D. A. Barry",
+  "year": 2001,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "加拿大",
+  "tags": [
+    "极地",
+    "动物",
+    "封闭空间"
+  ],
+  "intro": "哈得孙湾边，科学家、摄影记者和电视主持挤在高脚木屋里等着拍北极熊。熊饿了几个月，屋里的人也渐渐反目。",
+  "keys": "Churchill Manitoba 丘吉尔镇 哈得孙湾",
+  "scenes": [
+    {
+      "place": "5922111",
+      "role": "研究站在小镇以东约五十公里",
+      "grade": "出版方",
+      "source": "turnstone-polarcircus",
+      "locator": "forty-nine kilometres east of Churchill, Manitoba"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}

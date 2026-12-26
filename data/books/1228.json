@@ -1,0 +1,33 @@
+{
+  "id": 1228,
+  "title": "The Girl Without Skin",
+  "author": "Mads Peder Nordbo",
+  "year": 2017,
+  "region": "北美洲",
+  "continent": "北美洲",
+  "country": "格陵兰（丹）",
+  "tags": [
+    "极地",
+    "记者",
+    "连环案"
+  ],
+  "intro": "冰盖边缘发现一具维京干尸，第二天它不见了，看守的警察却遭剥皮。记者马修发现，七十年代的努克也有过同样的命案。",
+  "keys": "Pigen uden hud Nuuk Greenland 努克 格陵兰",
+  "detective": "马修·凯夫",
+  "scenes": [
+    {
+      "place": "3421319",
+      "role": "七十年代旧案重现的城市",
+      "grade": "出版方",
+      "source": "text-girlskin",
+      "locator": "the remote town of Nuuk"
+    }
+  ],
+  "meta": {
+    "batch": "第七批扩充",
+    "review": "引文已比对出处",
+    "hint": "",
+    "wikidata": "",
+    "openlibrary": ""
+  }
+}
