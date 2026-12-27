@@ -1,6 +1,6 @@
 # 推理小说地图
 
-项目说明和数据结构见 README.md。英文版是 README.en.md，两份一起改；`docs/` 是 README 用的截图，界面大改后重拍。
+项目说明和数据结构见 README.zh.md。仓库首页默认显示英文版 README.md，两份一起改；`docs/` 是 README 用的截图，界面大改后重拍。
 
 ## 约定
 
