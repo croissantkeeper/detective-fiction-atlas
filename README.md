@@ -1,82 +1,109 @@
-# 推理小说地图 · Detective Fiction Atlas
+# Detective Fiction Atlas · 推理小说地图
 
-**中文** | [English](README.en.md)
+**English** | [中文](README.zh.md)
 
-按故事发生地在世界地图上浏览推理小说。单页网站，可离线打开；使用 React、Vite 和 Canvas，没有后端。
+Browse detective fiction on a world map, by where the stories take place. Close to a thousand works, from Baker Street to Siberia, with the whole site in both English and Chinese.
 
-**在线使用：<https://croissantkeeper.github.io/detective-fiction-atlas/>**
+**Open the atlas: <https://croissantkeeper.github.io/detective-fiction-atlas/?lang=en>**
 
-[![亚洲地图：各地圆点、侦探小剪影和《新参者》的卡片](docs/asia-zh.webp)](https://croissantkeeper.github.io/detective-fiction-atlas/)
+[![Map of Asia with numbered pins, small detective figures and a case card for Newcomer](docs/asia-en.webp)](https://croissantkeeper.github.io/detective-fiction-atlas/?lang=en)
 
-## 能做什么
+It is a single-page site with no back end, built with React, Vite and Canvas. It can also be downloaded and opened offline.
 
-**牵红线**：选一位作家或侦探，把故事发生地就近连起来，不表示先后。
+## What you can do
 
-![福尔摩斯的故事发生地用红线连起](docs/thread-zh.webp)
+### Follow a detective with red thread
 
-**进街区**：伦敦、东京、巴黎、上海有街区图，只标原文或出版方写明街区的作品。
+Pick an author or a detective whose stories have two or more places on the map, and the places are joined with red thread. The thread links nearby places. It does not show the order of events.
 
-![伦敦街区图](docs/london-zh.webp)
+![Sherlock Holmes's places joined with red thread, from Cornwall to London and Switzerland](docs/thread-en.webp)
 
-**换年代**：拖动底部的河，国名、铁路、航线跟着年代变，也有夜间模式。
+### Step down to street level
 
-![夜间的亚洲，年代调到 1935 年](docs/night-zh.webp)
+London, Tokyo, Paris and Shanghai have street maps. A work gets a pin on a street map only when its text or publisher names the neighbourhood.
 
-另外还能按风格、套路、舞台筛选，看专题和侦探档案，在“我的书房”记想读、已读和笔记。手机上也能用：
+![Street map of London with pins at Baker Street, Piccadilly Circus and London Bridge](docs/london-en.webp)
 
-<img src="docs/phone-zh.webp" width="240" alt="手机上的欧洲地图">
+### Travel through time
 
-## 获取成品
+Drag the river at the bottom to set the latest publication year. The map changes with it: country names, railways, shipping lines and air routes follow the period. There is a night mode too.
 
-每次推送后，GitHub Actions 会校验数据、构建并测试；main 分支通过后自动发布到上面的网址。需要离线版或数据文件时，在 Actions 里打开最近一次成功的运行，下载 `detective-fiction-atlas`：
+![Asia at night with the year set to 1935, showing period country names and city lights](docs/night-en.webp)
 
-- `dist/index.html`：直接打开即可浏览
-- `exports/`：`atlas.sqlite`、`全部书目.csv`、`作品与证据.csv`、`七洲地图.geojson`
+### And more
 
-## 数据
+<img src="docs/phone-en.webp" width="240" align="right" alt="The atlas on a phone, showing Europe">
 
-`data/` 是唯一数据源。其余数据文件都由脚本生成，不提交，也不要手改。
+- **Search and filter** by title, author, place, style, plot device or setting.
+- **Topics**: short curated tours, such as railway mysteries and snowbound mansions.
+- **Detectives**: small figures stand by their home cities, each with a profile and a list of cases.
+- **My Study**: mark works to read or finished, and keep notes. Everything stays in your browser. You can export a backup or copy a link to move your marks to another device.
+- **No spoilers**: summaries set up the case and leave out the culprit, the method and the ending.
+- **Phones** are supported.
+
+<br clear="right">
+
+## How it works
+
+`data/` is the only source of truth. Everything else is generated from it.
 
 ```mermaid
 flowchart LR
-  A["data/<br>一部作品一个文件，<br>另有地点与出处"] --> B{"data.py check<br>查引用、出处、译文"}
-  B -->|通过| C["npm run build"]
-  C --> D["dist/index.html<br>整个网站一个文件"]
-  C --> E["exports/<br>SQLite、CSV、GeoJSON"]
-  D --> F["浏览器测试<br>电脑、平板、手机"]
-  F -->|main 分支| G["GitHub Pages"]
+  A["data/<br>one JSON file per work,<br>plus places and sources"] --> B{"data.py check<br>references, sources,<br>translations"}
+  B -->|passes| C["npm run build"]
+  C --> D["dist/index.html<br>the whole site in one file"]
+  C --> E["exports/<br>SQLite, CSV, GeoJSON"]
+  D --> F["Browser tests<br>desktop, tablet, phone"]
+  F -->|main branch| G["GitHub Pages"]
 ```
 
-| 位置 | 内容 |
+### Evidence for each place
+
+Every scene is graded by its source, and the map is strict by default.
+
+| Grade | Source | On the map |
+|---|---|---|
+| 原著 Original text | The work itself | Yes, if it has coordinates |
+| 出版方 Publisher | The publisher's own description | Yes, if it has coordinates |
+| 目录 Catalogue | Library and book catalogues | Only when turned on in Filter |
+| 二手 Secondary | Encyclopedias and other second-hand accounts | Only when turned on in Filter |
+
+Works with no named city, or with an invented one, stay searchable but get no made-up coordinates.
+
+### Data files
+
+| Location | Contents |
 |---|---|
-| `data/books/编号.json` | 一部作品一个文件：书目、简介、场景与证据 |
-| `data/places.json` | 地点与坐标，被场景引用 |
-| `data/sources.json` | 出处链接与抓取记录，被场景引用 |
-| `data/aliases.json` | 作家和侦探的检索别名 |
-| `data/names.json` | 作家的西文名，显示在中文名旁，也用于英文版 |
-| `data/detectives.json` | 侦探的西文名；有小剪影的另写据点、外形说明与出处 |
-| `data/spots.json` | 城市街区图上的街区、坐标与出处，被场景的 `spot` 引用 |
-| `data/english/` | 英文版的简介、暂译书名、地点说明、标签和专题 |
-| `data/topics/名称.json` | 专题：导语、时代与风貌、书单，每次发布可添新 |
-| `data/research/` | 候选作品、核对记录等工作资料，不进入网页 |
+| `data/books/<id>.json` | One file per work: bibliography, summary, scenes and evidence |
+| `data/places.json` | Places and coordinates, referenced by scenes |
+| `data/sources.json` | Source links and retrieval records, referenced by scenes |
+| `data/aliases.json` | Search aliases for authors and detectives |
+| `data/names.json` | Authors' names in Latin script |
+| `data/detectives.json` | Detectives' names in Latin script; those with a figure also have a home city, description and source |
+| `data/spots.json` | Neighbourhoods on the street maps, with coordinates and sources |
+| `data/english/` | English summaries, provisional titles, place notes, tags and topics |
+| `data/topics/<name>.json` | Topics: introduction, period background and book list |
+| `data/research/` | Working notes such as candidate works and checks; not part of the site |
 
-来源等级分为原著、出版方、目录、二手。只有前两种且有坐标的场景默认上图，其余可在筛选中开启。
+### Adding a work
 
-### 新增一部作品
+1. Add any new places and sources to `data/places.json` and `data/sources.json`.
+2. Copy a similar file in `data/books/`. Use the highest existing number plus one, and give the file the same name.
+3. Add the English summary, place notes and any new tags in `data/english/`.
+4. Run `python scripts/data.py check`. It reports duplicates, broken references, missing sources and missing translations.
 
-1. 在 `data/places.json` 和 `data/sources.json` 补上要引用的地点和出处。
-2. 复制一个相近的 `data/books/*.json`，编号取现有最大值加一，文件名与编号一致。
-3. 运行 `python scripts/data.py check`。
+Data fields and tags are written in Chinese. The English version is a translation layer on top of them.
 
-网站有中英两版，新作品要在 `data/english/` 补上英文简介、地点说明和新标签，校验会提示缺哪些。
+## Downloads
 
-外国作品的 `title` 用中文名，另在 `en` 填通行的英文书名。标题字体在构建时按书名自动裁剪，不用另外处理。
+Each push is checked, built and tested by GitHub Actions, and `main` is then published to the address above. For an offline copy or the data, open the latest successful run under Actions and download `detective-fiction-atlas`:
 
-校验会拦下重复编号或书名、无效引用、无人使用的地点或出处、缺坐标出处、简介过短或过长等问题。
+- `dist/index.html`: open it directly in a browser
+- `exports/`: `atlas.sqlite`, two CSV tables and a GeoJSON map (file names are in Chinese)
 
-## 本地开发
+## Local development
 
-需要 Node 22.12+ 和 Python 3.9+。
+Requires Node 22.12+ and Python 3.9+.
 
 ```sh
 npm ci
@@ -85,12 +112,13 @@ npm run build
 pip install fonttools playwright && playwright install chromium && python tests/e2e.py
 ```
 
-## 说明
+## Notes and credits
 
-- 地点通常标在城市或附近城镇，不是精确街址。南极航迹是小说中的虚构船位。
-- 年份可能取自连载或不同语言版本。
-- 想读、已读和笔记自动存在浏览器本地，下次打开还在。换设备或清理浏览器前，可在“我的书房”导出备份，或复制书房链接（不含笔记）。
-- 底图、海深、山影、城区与山脉、沙漠等地貌取自 Natural Earth（公有领域）；城市的建城年份参考 Wikidata（CC0），改过名的城市按年代写旧名，年份为约数；年代地图的国名与线路为示意，不含历史疆界；坐标来自 Wikidata 和 GeoNames（CC BY 4.0），选取城市点并翻译。
-- 伦敦、东京、巴黎、上海街区图的街道、铁路、水面和绿地来自 © [OpenStreetMap](https://www.openstreetmap.org/copyright) 贡献者，按 ODbL 1.0 提供；精简后的 `src/cities.json` 同样以 ODbL 1.0 共享。
-- 标题字体由 Noto Serif SC（SIL OFL 1.1）裁剪而来，许可见 `fonts/OFL.txt`。
-- 公开上线前，需另行核对版权和地图合规要求。
+- Pins usually mark a city or a nearby town, not an exact address. The Antarctic track is a fictional ship's position from a novel.
+- Some years come from serialisation or from an edition in another language.
+- English titles marked as provisional are our own translations of works with no official English edition.
+- The base map, sea depth, hill shading, urban areas and landforms come from Natural Earth (public domain). Founding years of cities draw on Wikidata (CC0). Coordinates come from Wikidata and GeoNames (CC BY 4.0), with city points selected and names translated.
+- Period country names and routes are indicative. Historical borders are not shown.
+- Streets, railways, water and parks on the street maps are © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, under ODbL 1.0. The simplified `src/cities.json` is shared under the same licence.
+- The title font is subset from Noto Serif SC (SIL OFL 1.1). See `fonts/OFL.txt`.
+- Copyright and map compliance need a separate review before any formal public release.
